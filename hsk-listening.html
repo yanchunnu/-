@@ -14,7 +14,10 @@ function isHsk4Full(){return level.value==='4'&&hsk4FullSets.has(Number(set.valu
 const hsk4PartNames=['听力 第一部分','听力 第二部分','口语'];
 const hsk5FullSets = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
 function isHsk5Full(){return level.value==='5'&&hsk5FullSets.has(Number(set.value))}
-const hsk5PartNames=['听力 第一部分','听力 第二部分','口语'];\nconst hsk6FullSets = new Set([1]);\nfunction isHsk6Full(){return level.value==='6'&&hsk6FullSets.has(Number(set.value))}\nconst hsk6PartNames=['听力 第一部分','听力 第二部分','听力 第三部分','口语'];
+const hsk5PartNames=['听力 第一部分','听力 第二部分','口语'];
+const hsk6FullSets = new Set([1]);
+function isHsk6Full(){return level.value==='6'&&hsk6FullSets.has(Number(set.value))}
+const hsk6PartNames=['听力 第一部分','听力 第二部分','听力 第三部分','口语'];
 function fileUrl(file){return fullFile?file:base+file}
 function makeFiles(l,s){const n=String(s).padStart(2,'0');if(l===1)return (fullSets.has(s)?[1,2,3,4]:[1,2,3]).map(p=>'hsk1-set'+n+'-part'+p+'.mp3');if(l===2)return hsk2FullSets.has(s)?[1,2,3].map(p=>'hsk2-set'+n+'-part'+p+'.mp3'):['set-'+n+'.mp3'];if(l===3&&hsk3FullSets.has(s))return [1,2,3,4].map(p=>'hsk3-set'+n+'-part'+p+'.mp3');if(l===4&&hsk4FullSets.has(s))return [1,2,3].map(p=>'hsk4-set'+n+'-part'+p+'.mp3');if(l===5&&hsk5FullSets.has(s))return [1,2,3].map(p=>'hsk5-set'+n+'-part'+p+'.mp3');if(l===6&&hsk6FullSets.has(s))return [1,2,3,4].map(p=>'hsk6-set'+n+'-part'+p+'.mp3');if(l===6)return ['hsk6-set'+n+'-listen.mp3'];return (l===3?['l1','l2','l3']:['l1','l2']).map(p=>'hsk'+l+'-set'+n+'-'+p+'.mp3')}
 function load(i,play){playingFull=false;index=i;audio.src=fileUrl(files[i]);current.textContent=isHsk6Full()?hsk6PartNames[i]:isHsk5Full()?hsk5PartNames[i]:isHsk4Full()?hsk4PartNames[i]:isHsk3Full()&&i===3?'말하기':files.length===1?'듣기 전체':'듣기 제'+(i+1)+'부분 / '+files.length+'부분';status.textContent=play?'다음 부분을 재생합니다.':'재생 버튼을 눌러 주세요.';if(play)audio.play().catch(()=>status.textContent='재생 버튼을 누르면 이어서 들을 수 있습니다.')}
