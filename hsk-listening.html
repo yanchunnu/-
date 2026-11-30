@@ -15,7 +15,7 @@ const hsk4PartNames=['听力 第一部分','听力 第二部分','口语'];
 const hsk5FullSets = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
 function isHsk5Full(){return level.value==='5'&&hsk5FullSets.has(Number(set.value))}
 const hsk5PartNames=['听力 第一部分','听力 第二部分','口语'];
-const hsk6FullSets = new Set([1, 2, 3, 4, 5, 6, 7]);
+const hsk6FullSets = new Set([1, 2, 3, 4, 5, 6, 7, 8]);
 function isHsk6Full(){return level.value==='6'&&hsk6FullSets.has(Number(set.value))}
 const hsk6PartNames=['听力 第一部分','听力 第二部分','听力 第三部分','口语'];
 function fileUrl(file){return fullFile?file:base+file}
