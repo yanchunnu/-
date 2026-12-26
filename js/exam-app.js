@@ -61,6 +61,8 @@
     listenPart: 1,
     lastAudioTime: 0,
     switchingTrack: false,
+    segmentActive: false,
+    segmentEnd: null,
     timerId: 0,
     saveId: 0,
     recorder: null,
@@ -550,8 +552,8 @@
         const replay = document.createElement("button");
         replay.type = "button";
         replay.className = "btn btn-ghost";
-        replay.textContent = "重播本部分";
-        replay.onclick = function () { replayCurrentAudio(); };
+        replay.textContent = "重播本题";
+        replay.onclick = function () { playQuestionSegment(state.current); };
         banner.appendChild(replay);
       }
       els.question.appendChild(banner);
@@ -626,6 +628,7 @@
     persist();
     renderAll();
     els.nav.classList.remove("open");
+    if (state.practice && sid === "listening") playQuestionSegment(number);
   }
 
   function openSheet() {
@@ -773,15 +776,88 @@
     playTrack(track, resume ? state.lastAudioTime : 0);
   }
 
-  function replayCurrentAudio() {
-    const part = state.current >= 15 ? 2 : 1;
-    state.listenPart = part;
-    playTrack(trackByFilePart(part), 0);
+  function listeningTrackItems(partTrack) {
+    return state.items.filter(function (bundle) {
+      return bundle.section.id === "listening" && bundle.item.audio && bundle.item.audio.part_track === partTrack;
+    });
+  }
+
+  function questionSegment(number) {
+    const bundle = itemBundle(number);
+    if (!bundle || bundle.section.id !== "listening") return null;
+    const info = bundle.item.audio || {};
+    const partTrack = info.part_track || bundle.part.audio_track;
+    if (!partTrack) return null;
+    const peers = listeningTrackItems(partTrack);
+    const index = peers.findIndex(function (row) { return row.item.number === number; });
+    let start = info.part_track_start_sec;
+    if (start == null && index > 0) {
+      const prev = peers[index - 1].item.audio || {};
+      start = prev.part_track_start_sec;
+    }
+    if (start == null) start = 0;
+    let end = null;
+    if (index >= 0 && index + 1 < peers.length) {
+      const next = peers[index + 1].item.audio || {};
+      end = next.part_track_start_sec;
+      if (end == null && index + 2 < peers.length) {
+        end = (peers[index + 2].item.audio || {}).part_track_start_sec;
+      }
+    }
+    const partNumber = Number(String(partTrack).replace("part", "")) || 1;
+    const track = trackByFilePart(partNumber);
+    if (end == null && track && track.duration_sec) end = track.duration_sec;
+    return {
+      track: track,
+      partNumber: partNumber,
+      start: Number(start) || 0,
+      end: end == null ? null : Number(end)
+    };
+  }
+
+  async function playQuestionSegment(number) {
+    if (!state.practice) return;
+    const segment = questionSegment(number);
+    if (!segment || !segment.track) return;
+    state.segmentActive = true;
+    state.segmentEnd = segment.end;
+    state.listenPart = segment.partNumber;
+    state.audioPhase = "listening";
+    const src = Data.audioSrc(segment.track);
+    state.switchingTrack = true;
+    const currentSrc = audio.getAttribute("src") || "";
+    if (currentSrc.indexOf(src) === -1 && String(audio.src).indexOf(src) === -1) {
+      audio.src = src;
+      await new Promise(function (resolve) {
+        if (audio.readyState >= 1) resolve();
+        else audio.addEventListener("loadedmetadata", resolve, { once: true });
+      });
+    } else if (audio.readyState < 1) {
+      await new Promise(function (resolve) {
+        audio.addEventListener("loadedmetadata", resolve, { once: true });
+      });
+    }
+    try { audio.currentTime = segment.start; } catch (err) {}
+    state.lastAudioTime = segment.start;
+    state.switchingTrack = false;
+    try {
+      await audio.play();
+      els.overlay.classList.add("hidden");
+    } catch (err) {
+      els.overlay.classList.remove("hidden");
+      els.overlayBtn.onclick = function () { playQuestionSegment(number); };
+    }
   }
 
   audio.addEventListener("timeupdate", function () {
     if (state.practice) {
       state.lastAudioTime = audio.currentTime;
+      if (state.segmentActive && state.segmentEnd != null && audio.currentTime >= state.segmentEnd - 0.04) {
+        audio.pause();
+        try { audio.currentTime = state.segmentEnd; } catch (err) {}
+        state.segmentActive = false;
+        state.lastAudioTime = audio.currentTime;
+      }
     } else if (!state.switchingTrack && audio.currentTime + 0.8 < state.lastAudioTime) {
       audio.currentTime = state.lastAudioTime;
     } else {
