@@ -387,6 +387,10 @@ label.field select {
   gap: 8px;
 }
 
+.picture-row-many {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .picture-row .picture {
   width: 100%;
   max-height: 220px;

@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 8,
+ "level_name": "五级",
+ "set_name": "第八套",
+ "title": "HSK 3.0 五级 口语 模拟试题（八）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+  "duration_sec": 1393.89,
+  "meta_seconds": 1393.9,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test08.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+    "role": "口语",
+    "duration_sec": 1393.89,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "一个年轻人觉得自己没有价值，就去问一位老人。老人给了他一块石头，让他先拿到菜市场去问价，但是不能卖。在菜市场，有人愿意出五块钱。老人又让他拿到一家专门卖石头的商店去问，老板愿意出五千块。最后，他把石头拿到博物馆，专家居然愿意出五十万。老人说，同样一块石头，放在不同的地方，价值就完全不同，人也是这样。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "一个年轻人觉得自己没有价值，就去问一位老人。老人给了他一块石头，让他先拿到菜市场去问价，但是不能卖。在菜市场，有人愿意出五块钱。老人又让他拿到一家专门卖石头的商店去问，老板愿意出五千块。最后，他把石头拿到博物馆，专家居然愿意出五十万。老人说，同样一块石头，放在不同的地方，价值就完全不同，人也是这样。"
+       ],
+       "model_answers": [
+        "b64:5LiA5Liq5bm06L275Lq66KeJ5b6X6Ieq5bex5rKh5pyJ5Lu35YC844CC6ICB5Lq66K6p5LuW5ou/5LiA5Z2X55+z5aS05Y676Zeu5Lu377ya6I+c5biC5Zy655qE5Lq65Ye65LqU5Z2X77yM5Y2W55+z5aS055qE5ZWG5bqX5Ye65LqU5Y2D77yM5Y2a54mp6aaG55qE5LiT5a625Ye65LqU5Y2B5LiH44CC6ICB5Lq66K+077yM5ZCM5qC355qE55+z5aS05pS+5Zyo5LiN5ZCM55qE5Zyw5pa577yM5Lu35YC85a6M5YWo5LiN5ZCM77yM5Lq65Lmf5LiA5qC344CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+        "file": "HSK3_L5_Test08.mp3",
+        "prompt_start_sec": 50.7,
+        "prompt_end_sec": 97.33,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 187.7,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "“口袋公园”是指建在城市街道旁边的小公园。它们一般不大，有的只有一个篮球场那么大，但是离居民很近，走几分钟就能到。人们下班后可以在这里散步、锻炼、聊天。近几年，很多城市都利用街边的小块地方建了口袋公园，受到了市民的普遍欢迎。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "“口袋公园”是指建在城市街道旁边的小公园。它们一般不大，有的只有一个篮球场那么大，但是离居民很近，走几分钟就能到。人们下班后可以在这里散步、锻炼、聊天。近几年，很多城市都利用街边的小块地方建了口袋公园，受到了市民的普遍欢迎。"
+       ],
+       "model_answers": [
+        "b64:4oCc5Y+j6KKL5YWs5Zut4oCd5piv5Z+O5biC6KGX6YGT5peB6L6555qE5bCP5YWs5Zut77yM6Jm954S25LiN5aSn77yM5L2G56a75bGF5rCR5b6I6L+R77yM5Lq65Lus5Y+v5Lul5Zyo6YKj5YS/5pWj5q2l44CB6ZS754K844CC546w5Zyo5b6I5aSa5Z+O5biC6YO95Yip55So6KGX6L6555qE5bCP5Zyw5pa55bu66L+Z56eN5YWs5Zut77yM5biC5rCR6YO95b6I5qyi6L+O44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+        "file": "HSK3_L5_Test08.mp3",
+        "prompt_start_sec": 187.7,
+        "prompt_end_sec": 213.67,
+        "part_track_start_sec": 187.7,
+        "item_cue_sec": 187.7,
+        "next_cue_sec": 312.4,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.7
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5Lik5Liq5a2m55Sf5Y+C5Yqg56eR5oqA5q+U6LWb55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5Li65LqG5Y+C5Yqg5a2m5qCh55qE56eR5oqA5q+U6LWb77yM5bCP5Lic5ZKM5ZCM5a2m5LiA6LW35YGa5LqG5LiA6L6G6Z2g6Ziz5YWJ6LeR55qE5bCP5rG96L2m44CC5LuW5Lus5p+l5LqG5b6I5aSa6LWE5paZ77yM5q+P5aSp5pS+5a2m5Lul5ZCO6YO955WZ5Zyo5a6e6aqM5a6k6YeM77yM5b+Z5b6X6L+e6aWt6YO95b+Y5LqG5ZCD44CC56ys5LqM5byg5Zu+6YeM77yM56ys5LiA5qyh6K+V6aqM55qE5pe25YCZ77yM5bCP5rG96L2m5Yia6LeR5LqG5Yeg57Gz5bCx5YGc5LqG5LiL5p2l44CC5Lik5Liq5Lq65aSx5pyb5p6B5LqG77yM5bCP5Lic55Sa6Iez5oOz5pS+5byD5q+U6LWb44CC6L+Z5pe277yM6ICB5biI6LWw6L+H5p2l6byT5Yqx5LuW5Lus6K+077yM5aSx6LSl5piv5b6I5q2j5bi455qE77yM5YWz6ZSu5piv6KaB5om+5Yiw5Y6f5Zug44CC5LqO5piv77yM5LuW5Lus5Ya36Z2Z5LiL5p2l77yM5LiA5Liq5LiA5Liq5Zyw5qOA5p+l77yM57uI5LqO5Y+R546w6Zeu6aKY5Ye65Zyo55S15rGg5LiK77yM5o2i5LqG55S15rGg5Lul5ZCO77yM5bCP5rG96L2m5p6c54S26LeR5b6X5b6I6aG65Yip44CC56ys5LiJ5byg5Zu+6YeM77yM5q+U6LWb6YKj5aSp77yM5LuW5Lus55qE5bCP5rG96L2m5LiN5L2G6LeR5b6X5b+r77yM6ICM5LiU6LeR5b6X5pyA6L+c44CC5pyA5ZCO77yM5LuW5Lus5ou/5LqG56ys5LiA5ZCN77yM5Y+w5LiL55qE5ZCM5a2m5Lus6YO95Li65LuW5Lus6byT6LW35o6M5p2l44CC6L+Z5qyh57uP5Y6G6K6p5bCP5Lic5piO55m977yM5oiQ5Yqf55qE6Lev5LiK5bi45bi45Lya6YGH5Yiw5aSx6LSl77yM6YeN6KaB55qE5piv5LiN6KaB6L275piT5pS+5byD44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+        "file": "HSK3_L5_Test08.mp3",
+        "prompt_start_sec": 304.0,
+        "prompt_end_sec": 321.1,
+        "part_track_start_sec": 312.4,
+        "item_cue_sec": 312.4,
+        "next_cue_sec": 636.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 304.0
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为发展旅游会给一个地方带来哪些影响？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为发展旅游会给一个地方带来哪些影响？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5Y+R5bGV5peF5ri45a+55LiA5Liq5Zyw5pa55p2l6K+077yM5pei5piv5py65Lya77yM5Lmf5piv5oyR5oiY44CC5LuO57uP5rWO5pa56Z2i5p2l55yL77yM5ri45a6i5aSa5LqG77yM6aWt6aaG44CB6YWS5bqX44CB5ZWG5bqX55qE55Sf5oSP6YO95Lya5Y+Y5aW977yM5b2T5Zyw5Lq655qE5pS25YWl5Lmf5Lya5aKe5Yqg44CC5ZCM5pe277yM5peF5ri46L+Y6IO95o+Q5L6b5aSn6YeP55qE5bel5L2c5py65Lya77yM6K6p5bm06L275Lq65LiN55So56a75byA5a625Lmh5Lmf6IO95om+5Yiw5bel5L2c44CC5LuO5paH5YyW5pa56Z2i5p2l55yL77yM5peF5ri46IO96K6p5pu05aSa55qE5Lq65LqG6Kej5b2T5Zyw55qE5Y6G5Y+y5ZKM5paH5YyW77yM6K6p6L+Z5Liq5Zyw5pa55Y+Y5b6X5pu05pyJ5ZCN44CC5LiN6L+H77yM5peF5ri455qE5Y+R5bGV5Lmf5Lya5bim5p2l5LiA5Lqb6Zeu6aKY44CC6aaW5YWI77yM5ri45a6i5aSq5aSa5Lya57uZ546v5aKD5bim5p2l5b6I5aSn55qE5Y6L5Yqb77yM5q+U5aaC5Z6D5Zy+5aKe5Yqg44CB5rKz5rC06KKr5rGh5p+T562J44CC5YW25qyh77yM5pyJ55qE5Zyw5pa55Li65LqG5ZC45byV5ri45a6i77yM5oqK6ICB5oi/5a2Q6YO95ouG5LqG77yM5bu65LqG5b6I5aSa5LiA5qC355qE5paw5ZWG5bqX77yM5aSx5Y675LqG5Y6f5p2l55qE54m56Imy44CC5oiR5Y676L+H5LiA5Liq5pyJ5ZCN55qE6ICB5Z+O77yM5Y2B5bm05YmN6YKj6YeM6Z2e5bi45a6J6Z2Z77yM5Y+v5piv546w5Zyo5Yiw5aSE6YO95piv5Y2W5Lic6KW/55qE77yM5bey57uP5oSf6KeJ5LiN5Yiw5Y6f5p2l55qE5ZGz6YGT5LqG44CC5omA5Lul77yM5oiR6KeJ5b6X5Zyo5Y+R5bGV5peF5ri455qE5ZCM5pe277yM5LiA5a6a6KaB5rOo5oSP5L+d5oqk546v5aKD5ZKM5b2T5Zyw55qE54m56Imy44CC5Y+q5pyJ6L+Z5qC377yM5LiA5Liq5Zyw5pa555qE5peF5ri45omN6IO96ZW/5pyf5YGl5bq35Zyw5Y+R5bGV5LiL5Y6744CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+        "file": "HSK3_L5_Test08.mp3",
+        "prompt_start_sec": 627.0,
+        "prompt_end_sec": 645.64,
+        "part_track_start_sec": 636.1,
+        "item_cue_sec": 636.1,
+        "next_cue_sec": 1011.5,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为发展旅游会给一个地方带来哪些影响？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "中国有句话说：“远亲不如近邻。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "中国有句话说：“远亲不如近邻。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5L2P5b6X5b6I6L+c55qE5Lqy5oia77yM5b6A5b6A5LiN5aaC5L2P5Zyo6ZmE6L+R55qE6YK75bGF6IO95Y+K5pe257uZ5oiR5Lus5biu5Yqp44CC5a+55LqO6L+Z5Y+l6K+d77yM5oiR5piv6Z2e5bi46LWe5oiQ55qE44CC5LiH5LiA6YGH5Yiw57Sn5oCl55qE5LqL5oOF77yM5L2P5Zyo5aSW5Zyw55qE5Lqy5oia5Y2z5L2/5oOz5biu5b+Z77yM5Lmf5p2l5LiN5Y+K6LW26L+H5p2l44CC6ICM6YK75bGF5bCx5Zyo6Lqr6L6577yM5b6A5b6A6IO96ams5LiK6L+H5p2l5biu5b+Z44CC5Y675bm05Yas5aSp77yM5oiR5aaI5aaI5LiA5Liq5Lq65Zyo5a625pe256qB54S255Sf55eF5LqG77yM6YKj5pe25YCZ5oiR5q2j5Zyo5aSW5Zyw5Ye65beu44CC6L+Y5aW95L2P5Zyo5a+56Z2i55qE6YK75bGF5ZCs5Yiw5LqG5aOw6Z+z77yM56uL5Yi75Y+r5LqG5pWR5oqk6L2m77yM6L+Y6Zmq5aW55Y675LqG5Yy76Zmi44CC5Yy755Sf6K+077yM5aaC5p6c5YaN5pma5LiA54K55YS/77yM5ZCO5p6c5Lya5b6I5Lil6YeN44CC5LuO6YKj5Lul5ZCO77yM5oiR5Lus5Lik5a6255qE5YWz57O75Y+Y5b6X54m55Yir5aW977yM57uP5bi45LqS55u454Wn6aG+44CC5Y+v5piv546w5Zyo5Zyo5aSn5Z+O5biC6YeM77yM5b6I5aSa5Lq65L2P5LqG5aW95Yeg5bm077yM6L+e5a+56Z2i55qE6YK75bGF5aeT5LuA5LmI6YO95LiN55+l6YGT44CC5omA5Lul5oiR6KeJ5b6X77yM5oiR5Lus5bqU6K+l5Li75Yqo6Lef6YK75bGF5omT5oub5ZG844CB5aSa5Lqk5rWB77yM5Zug5Li65aW96YK75bGF5piv5oiR5Lus55Sf5rS75Lit6Z2e5bi45a6d6LS155qE5pyL5Y+L44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test08.mp3",
+        "file": "HSK3_L5_Test08.mp3",
+        "prompt_start_sec": 1011.5,
+        "prompt_end_sec": 1024.16,
+        "part_track_start_sec": 1011.5,
+        "item_cue_sec": 1011.5,
+        "next_cue_sec": 1393.89,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "中国有句话说：“远亲不如近邻。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 627.0
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

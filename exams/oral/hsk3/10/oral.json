@@ -1,0 +1,644 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 3,
+ "set": 10,
+ "level_name": "三级",
+ "set_name": "第十套",
+ "title": "HSK 3.0 三级 口语 模拟试题（十）",
+ "language": "zh",
+ "item_count": 15,
+ "oral_item_count": 15,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+  "duration_sec": 865.32,
+  "meta_seconds": 865.3,
+  "tracks": [
+   {
+    "file": "HSK3_L3_Test10.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+    "role": "口语",
+    "duration_sec": 865.32,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 15,
+   "item_range": [
+    1,
+    15
+   ],
+   "time": "全部考试约15分钟（含准备时间6分钟）。",
+   "instructions": [
+    "HSK（三级）口语分三部分，共15题：",
+    "1．听后重复（8题）",
+    "2．看图说话（5题）",
+    "3．回答问题（2题）",
+    "全部考试约15分钟（含准备时间6分钟）。",
+    "第一部分　听后重复（第1-8题）。每题你会听到一个句子，请在提示音以后重复这个句子。每题10秒。",
+    "第二部分　看图说话（第9-13题）。请看图片，在提示音以后，说一说图片的内容。每题15秒。",
+    "第三部分　回答问题（第14-15题）。请用汉语回答。每题准备时间3分钟，回答时间1.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后重复",
+     "item_range": [
+      1,
+      8
+     ],
+     "item_count": 8,
+     "instructions": "第1-8题：听后重复。每题你会听到一个句子，请在提示音以后重复这个句子。每题10秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "1.",
+       "prompt_text": "他是我的中文老师。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "他是我的中文老师。"
+       ],
+       "model_answers": [
+        "b64:5LuW5piv5oiR55qE5Lit5paH6ICB5biI44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 51.1,
+        "prompt_end_sec": 67.63,
+        "part_track_start_sec": 63.7,
+        "item_cue_sec": 63.7,
+        "next_cue_sec": 78.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "2.",
+       "prompt_text": "这个周末我要去看爷爷奶奶。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "这个周末我要去看爷爷奶奶。"
+       ],
+       "model_answers": [
+        "b64:6L+Z5Liq5ZGo5pyr5oiR6KaB5Y6755yL54i354i35aW25aW244CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 78.0,
+        "prompt_end_sec": 82.35,
+        "part_track_start_sec": 78.0,
+        "item_cue_sec": 78.0,
+        "next_cue_sec": 92.7,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "3.",
+       "prompt_text": "你的汉字写得真漂亮！",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "你的汉字写得真漂亮！"
+       ],
+       "model_answers": [
+        "b64:5L2g55qE5rGJ5a2X5YaZ5b6X55yf5ryC5Lqu77yB"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 92.7,
+        "prompt_end_sec": 96.85,
+        "part_track_start_sec": 92.7,
+        "item_cue_sec": 92.7,
+        "next_cue_sec": 107.2,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "4.",
+       "prompt_text": "我找了很长时间，终于找到了那本书。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我找了很长时间，终于找到了那本书。"
+       ],
+       "model_answers": [
+        "b64:5oiR5om+5LqG5b6I6ZW/5pe26Ze077yM57uI5LqO5om+5Yiw5LqG6YKj5pys5Lmm44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 107.2,
+        "prompt_end_sec": 112.65,
+        "part_track_start_sec": 107.2,
+        "item_cue_sec": 107.2,
+        "next_cue_sec": 123.0,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "5.",
+       "prompt_text": "你先休息一下，我马上就来。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "你先休息一下，我马上就来。"
+       ],
+       "model_answers": [
+        "b64:5L2g5YWI5LyR5oGv5LiA5LiL77yM5oiR6ams5LiK5bCx5p2l44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 123.0,
+        "prompt_end_sec": 127.67,
+        "part_track_start_sec": 123.0,
+        "item_cue_sec": 123.0,
+        "next_cue_sec": 138.0,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 6,
+       "oral_number": 6,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "6.",
+       "prompt_text": "这个电影我看过两遍了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "这个电影我看过两遍了。"
+       ],
+       "model_answers": [
+        "b64:6L+Z5Liq55S15b2x5oiR55yL6L+H5Lik6YGN5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 138.0,
+        "prompt_end_sec": 142.29,
+        "part_track_start_sec": 138.0,
+        "item_cue_sec": 138.0,
+        "next_cue_sec": 152.6,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 7,
+       "oral_number": 7,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "7.",
+       "prompt_text": "弟弟一会儿看书，一会儿看电视。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "弟弟一会儿看书，一会儿看电视。"
+       ],
+       "model_answers": [
+        "b64:5byf5byf5LiA5Lya5YS/55yL5Lmm77yM5LiA5Lya5YS/55yL55S16KeG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 152.6,
+        "prompt_end_sec": 157.39,
+        "part_track_start_sec": 152.6,
+        "item_cue_sec": 152.6,
+        "next_cue_sec": 167.7,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 8,
+       "oral_number": 8,
+       "type": "听后重复",
+       "stem": "请听一个句子，然后重复这个句子。",
+       "printed_stem": "8.",
+       "prompt_text": "对我来说，早上六点起床一点儿也不难。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "对我来说，早上六点起床一点儿也不难。"
+       ],
+       "model_answers": [
+        "b64:5a+55oiR5p2l6K+077yM5pep5LiK5YWt54K56LW35bqK5LiA54K55YS/5Lmf5LiN6Zq+44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 10,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 167.7,
+        "prompt_end_sec": 173.49,
+        "part_track_start_sec": 167.7,
+        "item_cue_sec": 167.7,
+        "next_cue_sec": 196.5,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 10
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 51.1
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      9,
+      13
+     ],
+     "item_count": 5,
+     "instructions": "第9-13题：看图说话。请看图片，在提示音以后，说一说图片的内容。每题15秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 9,
+       "oral_number": 9,
+       "type": "看图说话",
+       "stem": "请看图片，说一说图片的内容。",
+       "printed_stem": "9.",
+       "prompt_text": "请看图片，说一说图片的内容。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q9.jpg"
+       ],
+       "picture_labels": [
+        "图1"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:5LiA5Liq5aWz5a2p5YS/5Zyo5ZSx5q2M44CC5aW55ZSx5b6X5b6I5aW95ZCs44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 15,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 183.8,
+        "prompt_end_sec": 198.33,
+        "part_track_start_sec": 196.5,
+        "item_cue_sec": 196.5,
+        "next_cue_sec": 213.7,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 15
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 10,
+       "oral_number": 10,
+       "type": "看图说话",
+       "stem": "请看图片，说一说图片的内容。",
+       "printed_stem": "10.",
+       "prompt_text": "请看图片，说一说图片的内容。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q10.jpg"
+       ],
+       "picture_labels": [
+        "图1"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:5LiA5Liq55S35Lq65Zyo6aOe5py65LiK55yL5aSW6Z2i44CC5aSW6Z2i55qE5aSp5b6I6JOd44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 15,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 213.7,
+        "prompt_end_sec": 215.57,
+        "part_track_start_sec": 213.7,
+        "item_cue_sec": 213.7,
+        "next_cue_sec": 230.9,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 15
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 11,
+       "oral_number": 11,
+       "type": "看图说话",
+       "stem": "请看图片，说一说图片的内容。",
+       "printed_stem": "11.",
+       "prompt_text": "请看图片，说一说图片的内容。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q11.jpg"
+       ],
+       "picture_labels": [
+        "图1"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:5LiA5Liq55S35a2p5YS/5Zyo5biu5aW25aW25ou/5Lic6KW/44CC5aW25aW256yR5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 15,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 230.9,
+        "prompt_end_sec": 232.95,
+        "part_track_start_sec": 230.9,
+        "item_cue_sec": 230.9,
+        "next_cue_sec": 248.3,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 15
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 12,
+       "oral_number": 12,
+       "type": "看图说话",
+       "stem": "请看图片，说一说图片的内容。",
+       "printed_stem": "12.",
+       "prompt_text": "请看图片，说一说图片的内容。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q12.jpg"
+       ],
+       "picture_labels": [
+        "图1"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:5LiA5Liq5aWz5a2p5YS/5Yia6LW35bqK44CC5aW56L+Y5oOz552h6KeJ44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 15,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 248.3,
+        "prompt_end_sec": 250.29,
+        "part_track_start_sec": 248.3,
+        "item_cue_sec": 248.3,
+        "next_cue_sec": 265.6,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 15
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 13,
+       "oral_number": 13,
+       "type": "看图说话",
+       "stem": "请看图片，说一说图片的内容。",
+       "printed_stem": "13.",
+       "prompt_text": "请看图片，说一说图片的内容。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q13.jpg"
+       ],
+       "picture_labels": [
+        "图1"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:5Lik5Liq5Lq65Zyo54Gr6L2m56uZ5Lmw56Wo44CC5Lmw56Wo55qE5Lq65b6I5aSa44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 15,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 265.6,
+        "prompt_end_sec": 267.69,
+        "part_track_start_sec": 265.6,
+        "item_cue_sec": 265.6,
+        "next_cue_sec": 292.1,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 15
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 183.8
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      14,
+      15
+     ],
+     "item_count": 2,
+     "instructions": "第14-15题：回答问题。请用汉语回答。每题准备时间3分钟，回答时间1.5分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 14,
+       "oral_number": 14,
+       "type": "回答问题",
+       "stem": "学习汉语的时候，你觉得什么最难？你怎么学？",
+       "printed_stem": "14.",
+       "prompt_text": "学习汉语的时候，你觉得什么最难？你怎么学？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a2m5Lmg5rGJ6K+t55qE5pe25YCZ77yM5oiR6KeJ5b6X6K+05pyA6Zq+44CC5Zug5Li66K+055qE5pe25YCZ6KaB5oOz5b6I5aSa77yM5bi45bi46K+06ZSZ44CC5omA5Lul5oiR5q+P5aSp5pep5LiK6K+75Y2K5Liq5bCP5pe26K++5paH44CC5oiR6L+Y5bi45bi45om+5Lit5Zu95pyL5Y+L57uD5Lmg6K+05rGJ6K+t44CC546w5Zyo5oiR6K+05b6X5q+U5Lul5YmN5aW95aSa5LqG44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 283.0,
+        "prompt_end_sec": 301.98,
+        "part_track_start_sec": 292.1,
+        "item_cue_sec": 292.1,
+        "next_cue_sec": 577.8,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "学习汉语的时候，你觉得什么最难？你怎么学？"
+      },
+      {
+       "number": 15,
+       "oral_number": 15,
+       "type": "回答问题",
+       "stem": "请说说你小时候的一件事。",
+       "printed_stem": "15.",
+       "prompt_text": "请说说你小时候的一件事。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR5bCP5pe25YCZ5L2P5Zyo5aW25aW25a6244CC5pyJ5LiA5qyh77yM5oiR5LiA5Liq5Lq65Y675rKz6L65546p5YS/77yM5om+5LiN5Yiw5Zue5a6255qE6Lev5LqG44CC5oiR5b6I5a6z5oCV77yM5bCx5Zyo6Lev6L655ZOt5LqG6LW35p2l44CC5ZCO5p2l77yM5LiA5L2N5Y+U5Y+U5oqK5oiR6YCB5Zue5LqG5aW25aW25a6244CC6L+Z5Lu25LqL5oiR5Yiw546w5Zyo6L+Y6K6w5b6X44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level3/HSK3_L3_Test10.mp3",
+        "file": "HSK3_L3_Test10.mp3",
+        "prompt_start_sec": 577.8,
+        "prompt_end_sec": 585.62,
+        "part_track_start_sec": 577.8,
+        "item_cue_sec": 577.8,
+        "next_cue_sec": 865.32,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "请说说你小时候的一件事。"
+      }
+     ],
+     "audio_start_sec": 283.0
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

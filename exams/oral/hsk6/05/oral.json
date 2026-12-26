@@ -1,0 +1,282 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 6,
+ "set": 5,
+ "level_name": "六级",
+ "set_name": "第五套",
+ "title": "HSK 3.0 六级 口语 模拟试题（五）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+  "duration_sec": 1409.57,
+  "meta_seconds": 1409.6,
+  "tracks": [
+   {
+    "file": "HSK3_L6_Test05.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+    "role": "口语",
+    "duration_sec": 1409.57,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（六级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "有两家鞋厂分别派了一名销售人员去一个海岛了解市场。两个人到了岛上以后发现，那里的人一向都不穿鞋。第一个人马上给公司发消息说：“这里没有人穿鞋，根本没有市场，我明天就回去。”第二个人却兴奋地说：“太好了！这里的人都还没有鞋，市场大得很，请赶快把鞋运过来！”同样的情况，不同的人看到的却是完全不同的机会。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "有两家鞋厂分别派了一名销售人员去一个海岛了解市场。两个人到了岛上以后发现，那里的人一向都不穿鞋。第一个人马上给公司发消息说：“这里没有人穿鞋，根本没有市场，我明天就回去。”第二个人却兴奋地说：“太好了！这里的人都还没有鞋，市场大得很，请赶快把鞋运过来！”同样的情况，不同的人看到的却是完全不同的机会。"
+       ],
+       "model_answers": [
+        "b64:5Lik5a626Z6L5Y6C5YiG5Yir5rS+5Lq65Y675LiA5Liq5rW35bKb5LqG6Kej5biC5Zy677yM5Y+R546w6YKj6YeM55qE5Lq66YO95LiN56m/6Z6L44CC56ys5LiA5Liq5Lq66K+05qC55pys5rKh5pyJ5biC5Zy677yM6KaB6ams5LiK5Zue5Y6777yb56ys5LqM5Liq5Lq65Y205b6I5YW05aWL77yM6K6k5Li65biC5Zy66Z2e5bi45aSn77yM6K6p5YWs5Y+46LW25b+r6L+Q6Z6L6L+H5p2l44CC5ZCM5qC355qE5oOF5Ya177yM5LiN5ZCM55qE5Lq655yL5Yiw5LqG5a6M5YWo5LiN5ZCM55qE5py65Lya44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+        "file": "HSK3_L6_Test05.mp3",
+        "prompt_start_sec": 50.8,
+        "prompt_end_sec": 95.63,
+        "part_track_start_sec": 63.2,
+        "item_cue_sec": 63.2,
+        "next_cue_sec": 186.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "过去，中国北方的一些地区每到春天就常常刮大风，风里带着大量的沙子，沙漠也在一年年地扩大。为了改变这种状况，几十年来，当地人在沙漠的边上种下了大量的树和草。这些植物的根可以把沙子固定住，让风刮不起来。经过几代人的努力，不少地方的沙漠面积明显减少了，有的地方甚至变成了绿色的草原和种着水果的树林。这不仅改善了环境，还给当地居民带来了新的收入。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "过去，中国北方的一些地区每到春天就常常刮大风，风里带着大量的沙子，沙漠也在一年年地扩大。为了改变这种状况，几十年来，当地人在沙漠的边上种下了大量的树和草。这些植物的根可以把沙子固定住，让风刮不起来。经过几代人的努力，不少地方的沙漠面积明显减少了，有的地方甚至变成了绿色的草原和种着水果的树林。这不仅改善了环境，还给当地居民带来了新的收入。"
+       ],
+       "model_answers": [
+        "b64:5Lit5Zu95YyX5pa55LiA5Lqb5Zyw5Yy66L+H5Y675pil5aSp5bi45Yiu5bim552A5rKZ5a2Q55qE5aSn6aOO77yM5rKZ5ryg5LiN5pat5omp5aSn44CC5Yeg5Y2B5bm05p2l77yM5b2T5Zyw5Lq65Zyo5rKZ5ryg6L655LiK56eN5LqG5aSn6YeP55qE5qCR5ZKM6I2J77yM55So5qSN54mp55qE5qC55oqK5rKZ5a2Q5Zu65a6a5L2P44CC57uP6L+H5Yeg5Luj5Lq655qE5Yqq5Yqb77yM5rKZ5ryg6Z2i56ev5piO5pi+5YeP5bCR77yM5pyJ55qE5Zyw5pa55Y+Y5oiQ5LqG6I2J5Y6f5ZKM5qCR5p6X77yM5pei5pS55ZaE5LqG546v5aKD77yM5Y+I5aKe5Yqg5LqG5pS25YWl44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+        "file": "HSK3_L6_Test05.mp3",
+        "prompt_start_sec": 186.0,
+        "prompt_end_sec": 225.17,
+        "part_track_start_sec": 186.0,
+        "item_cue_sec": 186.0,
+        "next_cue_sec": 328.1,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.8
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据这组图片说一段话。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据这组图片说一段话。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg",
+        "images/q3_panel4.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3",
+        "图4"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5L2N5aSp5paH54ix5aW96ICF5bim5bGx6YeM55qE5a2p5a2Q55yL5pif5pif55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bCP5ZSQ5piv5LiA5ZCN5aSn5a2m6ICB5biI77yM5bmz5pe254m55Yir5Zac5qyi6KeC5a+f5pif5pif44CC5pqR5YGH55qE5pe25YCZ77yM5aW554m55Zyw6IOM552A5LiA5Y+w6IO955yL5riF5pyI5Lqu5ZKM5pif5pif55qE5aSp5paH5Luq5Zmo77yM5p2l5Yiw5LqG5LiA5omA5bGx5Yy65bCP5a2m44CC5a2p5a2Q5Lus5LuO5p2l5rKh5pyJ6KeB6L+H6L+Z56eN5Lic6KW/77yM5aW95aWH5Zyw5Zu0552A5aW56Zeu6L+Z6Zeu6YKj44CC56ys5LqM5byg5Zu+6YeM77yM5bCP5ZSQ5Zyo5pWZ5a6k6YeM57uZ5a2p5a2Q5Lus6K6y5YWz5LqO5pyI5Lqu5ZKM5pif5pif55qE55+l6K+G44CC5aW55Y+R546w77yM6L+Z6YeM55qE5a2p5a2Q6Jm954S25p2h5Lu26L6D5beu77yM5L2G5a+555+l6K+G55qE54Ot5oOF5LiA54K55YS/5Lmf5LiN5q+U5Z+O6YeM55qE5a2p5a2Q5bCR44CC56ys5LiJ5byg5Zu+6YeM77yM5Yiw5LqG5pma5LiK77yM5aSp5LiK5LiA54mH5LqR5Lmf5rKh5pyJ77yM5bCP5ZSQ5bim552A5a2p5a2Q5Lus5p2l5Yiw5pON5Zy677yM6K6p5aSn5a626L2u5rWB55So6L+Z5Y+w5Luq5Zmo55yL5pyI5Lqu44CC5LiA5Liq55S35a2p56ys5LiA5qyh55yL5riF5pyI5Lqu6KGo6Z2i55qE5qC35a2Q5pe277yM5LiN56aB5aSn5aOw5ZaK6YGT77ya4oCc5Y6f5p2l5pyI5Lqu5LiK5piv6L+Z5Liq5qC35a2Q55qE77yB4oCd6YKj5aSp5pma5LiK77yM5a2p5a2Q5Lus5LiA55u055yL5Yiw5Y2B54K55aSa77yM6LCB5Lmf5LiN5oS/5oSP5Zue5Y67552h6KeJ44CC56ys5Zub5byg5Zu+6YeM77yM5Y2B5bm06L+H5Y675LqG44CC5LiA5aSp77yM5bCP5ZSQ5pS25Yiw5LqG5LiA5bCB5L+h44CC5YaZ5L+h55qE5q2j5piv5b2T5bm06YKj5Liq55S35a2p77yM5LuW5ZGK6K+J5bCP5ZSQ77yM6Ieq5bex5bey57uP6ICD5LiK5LqG5aSn5a2m77yM5a2m55qE5bCx5piv5aSp5paH5LiT5Lia44CC5LuW6K+077yM5q2j5piv6YKj5aSp5pma5LiK55qE57uP5Y6G77yM6K6p5LuW56ys5LiA5qyh55+l6YGT5LqG5aSW6Z2i55qE5LiW55WM5pyJ5aSa5aSn44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM5pyJ5pe25YCZ5LiA5qyh5bCP5bCP55qE5biu5Yqp77yM5bCx5Y+v6IO95pS55Y+Y5LiA5Liq5a2p5a2Q55qE5LiA55Sf44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+        "file": "HSK3_L6_Test05.mp3",
+        "prompt_start_sec": 315.5,
+        "prompt_end_sec": 335.9,
+        "part_track_start_sec": 328.1,
+        "item_cue_sec": 328.1,
+        "next_cue_sec": 650.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 315.5
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "为了解决堵车问题，你认为城市应该多修路，还是应该鼓励人们坐公共交通？",
+       "printed_stem": "4.",
+       "prompt_text": "为了解决堵车问题，你认为城市应该多修路，还是应该鼓励人们坐公共交通？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM6Kej5Yaz5aC16L2m6Zeu6aKY77yM6byT5Yqx5Lq65Lus5Z2Q5YWs5YWx5Lqk6YCa5q+U5aSa5L+u6Lev5pu05pyJ5pWI44CC5pyJ5Lq66K6k5Li677yM6Lev5aSa5LqG44CB5a695LqG77yM6L2m6Ieq54S25bCx6LeR5b6X5b+r5LqG44CC5Y+v5a6e6ZmF5oOF5Ya15b6A5b6A5LiN5piv6L+Z5qC377yM5b6I5aSa5Z+O5biC5L+u5LqG5paw6Lev5Lul5ZCO77yM5rKh6L+H5Yeg5bm05Y+I5aC15b6X5b6I5Y6J5a6z44CC5Y6f5Zug5piv77yM6Lev5L+u5b6X6LaK5pa55L6/77yM5Lmw6L2m44CB5byA6L2m55qE5Lq65bCx6LaK5aSa77yM57uT5p6c6L2m6L6G5aKe5Yqg55qE6YCf5bqm5oC75piv5q+U5L+u6Lev55qE6YCf5bqm5b+r44CC6ICM5LiU77yM5Z+O5biC55qE5Zyf5Zyw5piv5pyJ6ZmQ55qE77yM6Lev5LiN5Y+v6IO95LiA55u05L+u5LiL5Y6744CC55u45q+U5LmL5LiL77yM5YWs5YWx5Lqk6YCa6IO955So6L6D5bCR55qE56m66Ze06L+Q6YCB5pu05aSa55qE5Lq677yM5LiA6L6G5YWs5YWx5rG96L2m6IO95Z2Q5Yeg5Y2B5Liq5Lq677yM5Y205Y+q5Y2g5Lik5LiJ6L6G5bCP5rG96L2m55qE5L2N572u44CC5omA5Lul77yM5Z+O5biC5bqU6K+l5oqK5pu05aSa55qE6ZKx55So5Zyo5Zyw6ZOB5ZKM5YWs5Lqk5LiK77yM6K6p5YWs5YWx5Lqk6YCa5Y+Y5b6X5Y+I5b+r5Y+I5pa55L6/44CC5q+U5aaC77yM5Y+v5Lul57uZ5YWs5Lqk6L2m6K6+56uL5LiT6Zeo55qE6L2m6YGT77yM6K6p5a6D5LiN5YaN6Lef5bCP5rG96L2m5LiA6LW35aC15Zyo6Lev5LiK44CC5b2T54S277yM5L+u6Lev5Lmf5bm25LiN5piv5a6M5YWo5rKh5pyJ5b+F6KaB77yM5Zyo5Lqk6YCa5LiN5Y+R6L6+55qE5paw5Yy677yM6K+l5L+u55qE6Lev6L+Y5piv6KaB5L+u44CC5oC755qE5p2l6K+077yM5Z+O5biC6KaB5oOz55yf5q2j5LiN5YaN5aC16L2m77yM5YWz6ZSu6L+Y5piv6KaB5pS55Y+Y5Lq65Lus55qE5Ye66KGM5Lmg5oOv44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+        "file": "HSK3_L6_Test05.mp3",
+        "prompt_start_sec": 641.7,
+        "prompt_end_sec": 663.26,
+        "part_track_start_sec": 650.9,
+        "item_cue_sec": 650.9,
+        "next_cue_sec": 1029.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "为了解决堵车问题，你认为城市应该多修路，还是应该鼓励人们坐公共交通？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“性格决定命运”，你赞成这个观点吗？请说明理由。",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“性格决定命运”，你赞成这个观点吗？请说明理由。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a+55LqO6L+Z5Liq6KeC54K577yM5oiR5Y+q6IO95ZCM5oSP5LiA5Y2K44CC5oiR5om/6K6k77yM5oCn5qC85a+55LiA5Liq5Lq655qE5Y+R5bGV56Gu5a6e5pyJ5b6I5aSn55qE5b2x5ZON44CC5q+U5aaC77yM5LiA5Liq5LmQ6KeC55qE5Lq66YGH5Yiw5Zuw6Zq+5pe25LiN5a655piT5pS+5byD77yM5b6A5b6A5pu05a655piT5oiQ5Yqf77yb6ICM5LiA5Liq6IS+5rCU5oCl55qE5Lq677yM5Y+v6IO95Zug5Li65LiA5pe255Sf5rCU5YGa5Ye66ZSZ6K+v55qE5Yaz5a6a44CC5L2G5piv77yM6K+05oCn5qC84oCc5Yaz5a6a4oCd5ZG96L+Q77yM5oiR6KeJ5b6X5pyJ54K55YS/5aSq57ud5a+55LqG44CC6aaW5YWI77yM5LiA5Liq5Lq655qE5ZG96L+Q6L+Y5Y+X5Yiw5b6I5aSa5YW25LuW5Zug57Sg55qE5b2x5ZON77yM5q+U5aaC5a625bqt546v5aKD44CB5pWZ6IKy5py65Lya77yM55Sa6Iez5pe25Luj55qE5Y+Y5YyW44CC5YW25qyh77yM5oCn5qC85bm25LiN5piv5rC46L+c5LiN5Y+Y55qE77yM5a6D5Y+v5Lul6YCa6L+H57uP5Y6G5ZKM5Yqq5Yqb5oWi5oWi5pS55Y+Y44CC5oiR5bCP5pe25YCZ5oCn5qC86Z2e5bi45a6z576e77yM5Zyo5Lq65aSa55qE5Zyw5pa56L+e6K+d6YO95LiN5pWi6K+044CC5ZCO5p2l5Li65LqG5pS55Y+Y6Ieq5bex77yM5oiR54m55oSP5Y+C5Yqg5LqG5a2m5qCh55qE5ryU6K6y5q+U6LWb77yM5LiA5qyh5Y+I5LiA5qyh5Zyw57uD5Lmg77yM546w5Zyo5bey57uP6IO95Zyo5Yeg55m+5Lq66Z2i5YmN6Ieq54S25Zyw6K6y6K+d5LqG44CC5omA5Lul5oiR6K6k5Li677yM5LiO5YW26K+05oCn5qC85Yaz5a6a5ZG96L+Q77yM5YCS5LiN5aaC6K+05LiA5Liq5Lq65a+55b6F6Ieq5bex5oCn5qC855qE5oCB5bqm77yM5Zyo5b6I5aSn56iL5bqm5LiK5b2x5ZON552A5LuW55qE5pyq5p2l44CC5oiR5Lus5LiN5bqU6K+l5oqK5aSx6LSl6YO95o6o57uZ5oCn5qC877yM6ICM5bqU6K+l5Li75Yqo5Zyw5pS55Y+Y6Ieq5bex44CB5o+Q6auY6Ieq5bex44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test05.mp3",
+        "file": "HSK3_L6_Test05.mp3",
+        "prompt_start_sec": 1029.1,
+        "prompt_end_sec": 1039.84,
+        "part_track_start_sec": 1029.1,
+        "item_cue_sec": 1029.1,
+        "next_cue_sec": 1409.57,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“性格决定命运”，你赞成这个观点吗？请说明理由。"
+      }
+     ],
+     "audio_start_sec": 641.7
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

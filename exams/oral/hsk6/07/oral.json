@@ -1,0 +1,282 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 6,
+ "set": 7,
+ "level_name": "六级",
+ "set_name": "第七套",
+ "title": "HSK 3.0 六级 口语 模拟试题（七）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+  "duration_sec": 1409.61,
+  "meta_seconds": 1409.6,
+  "tracks": [
+   {
+    "file": "HSK3_L6_Test07.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+    "role": "口语",
+    "duration_sec": 1409.61,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（六级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "三国时期，有人送给曹操一头大象。曹操想知道大象有多重，可是当时没有那么大的工具能称它，大臣们你看看我，我看看你，谁也想不出办法。这时，曹操只有六七岁的儿子曹冲说：“把大象牵到船上，在船边水面的位置画一条线。然后把大象牵下来，往船上装石头，一直装到船沉到画线的地方为止。最后称一称这些石头，就知道大象有多重了。”曹操听了非常高兴。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "三国时期，有人送给曹操一头大象。曹操想知道大象有多重，可是当时没有那么大的工具能称它，大臣们你看看我，我看看你，谁也想不出办法。这时，曹操只有六七岁的儿子曹冲说：“把大象牵到船上，在船边水面的位置画一条线。然后把大象牵下来，往船上装石头，一直装到船沉到画线的地方为止。最后称一称这些石头，就知道大象有多重了。”曹操听了非常高兴。"
+       ],
+       "model_answers": [
+        "b64:5pyJ5Lq66YCB57uZ5pu55pON5LiA5aS05aSn6LGh77yM5pu55pON5oOz55+l6YGT5a6D5pyJ5aSa6YeN77yM5aSn6Iej5Lus6YO95oOz5LiN5Ye65Yqe5rOV44CC5YWt5LiD5bKB55qE5pu55Yay6K+077yM5YWI5oqK5aSn6LGh54m15Yiw6Ii55LiK77yM5Zyo5rC06Z2i55qE5L2N572u55S757q/77yM5YaN5oqK5aSn6LGh54m15LiL5p2l77yM5b6A6Ii55LiK6KOF55+z5aS077yM55u05Yiw6Ii55rKJ5Yiw57q/55qE5L2N572u77yM5pyA5ZCO56ew55+z5aS077yM5bCx55+l6YGT5aSn6LGh5pyJ5aSa6YeN5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+        "file": "HSK3_L6_Test07.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 102.05,
+        "part_track_start_sec": 63.2,
+        "item_cue_sec": 63.2,
+        "next_cue_sec": 192.4,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "近年来，越来越多的年轻人开始养宠物，并把它们当作家庭成员。随着这种变化，“宠物经济”发展得非常快。除了宠物食品和宠物医院，给宠物洗澡、拍照的服务，甚至专门的宠物酒店也纷纷出现了。有调查显示，不少年轻人每个月在宠物身上花的钱，甚至超过了花在自己身上的钱。专家认为，这反映出现在的年轻人对感情陪伴的需要。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "近年来，越来越多的年轻人开始养宠物，并把它们当作家庭成员。随着这种变化，“宠物经济”发展得非常快。除了宠物食品和宠物医院，给宠物洗澡、拍照的服务，甚至专门的宠物酒店也纷纷出现了。有调查显示，不少年轻人每个月在宠物身上花的钱，甚至超过了花在自己身上的钱。专家认为，这反映出现在的年轻人对感情陪伴的需要。"
+       ],
+       "model_answers": [
+        "b64:6LaK5p2l6LaK5aSa55qE5bm06L275Lq65YW75a6g54mp77yM5oqK5a6D5Lus5b2T5L2c5a625Lq677yM4oCc5a6g54mp57uP5rWO4oCd5Y+R5bGV5b6I5b+r77yM5a6g54mp6aOf5ZOB44CB5Yy76Zmi44CB5rSX5r6h5ouN54Wn5pyN5Yqh5ZKM5a6g54mp6YWS5bqX6YO95Ye6546w5LqG44CC5pyJ55qE5bm06L275Lq65Zyo5a6g54mp6Lqr5LiK6Iqx55qE6ZKx5q+U6Iqx5Zyo6Ieq5bex6Lqr5LiK6L+Y5aSa77yM5LiT5a626K6k5Li66L+Z6K+05piO5bm06L275Lq66ZyA6KaB5oSf5oOF5LiK55qE6Zmq5Ly044CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+        "file": "HSK3_L6_Test07.mp3",
+        "prompt_start_sec": 192.4,
+        "prompt_end_sec": 225.93,
+        "part_track_start_sec": 192.4,
+        "item_cue_sec": 192.4,
+        "next_cue_sec": 328.9,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据这组图片说一段话。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据这组图片说一段话。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg",
+        "images/q3_panel4.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3",
+        "图4"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5bCP5a2Z5LiA5a625o6l5b6F5LiA5L2N5aSW5Zu955WZ5a2m55Sf55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bCP5a2Z5LiA5a625oql5ZCN5Y+C5Yqg5LqG5a2m5qCh55qE4oCc5a625bqt5o6l5b6F4oCd5rS75Yqo44CC6L+Z5aSp77yM5LuW5Lus54m55Zyw5Yiw5py65Zy65Y675o6l5LiA5L2N5Y+r5a6J5aic55qE55WZ5a2m55Sf44CC5a6J5aic5piv56ys5LiA5qyh5p2l5Lit5Zu977yM5LiL5LqG6aOe5py65pi+5b6X5pyJ54K55YS/57Sn5byg77yM55yL5Yiw5bCP5a2Z5omL6YeM55qE6bKc6Iqx77yM6IS45LiK5omN5pyJ5LqG56yR5a6544CC56ys5LqM5byg5Zu+6YeM77yM5q2j5aW95b+r5Yiw5pil6IqC5LqG77yM5bCP5a2Z55qE5aaI5aaI5pWZ5a6J5aic5YyF6aW65a2Q44CC5a6J5aic5YyF55qE6aW65a2Q6KaB5LmI5aSq5aSn77yM6KaB5LmI5LiA5LiL6ZSF5bCx56C05LqG77yM5aSn5a6255yL5LqG6YO956yR5b6X5LiN5b6X5LqG44CC5LiN6L+H5aW55LiA54K55YS/5Lmf5LiN552A5oCl77yM5YyF552A5YyF552A77yM57uI5LqO5YyF5Ye65LqG5LiA5Liq5ryC5Lqu55qE6aW65a2Q44CC56ys5LiJ5byg5Zu+6YeM77yM5Yiw5LqG5pil6IqC5YmN5LiA5aSp55qE5pma5LiK77yM5LiA5a625Lq65ZKM5a6J5aic5LiA6LW35Zyo6Zmi5a2Q6YeM5oyC6LW35LqG5LiA5Liq5Liq57qi54Gv56y877yM6Zmi5a2Q6YeM5LiA5LiL5a2Q54Ot6Ze55LqG6LW35p2l44CC5a6J5aic6K+077yM5Lul5YmN5aW55Y+q5Zyo5Lmm5LiK6K+75Yiw6L+H5Lit5Zu955qE5pil6IqC77yM6L+Z5qyh6Ieq5bex57uP5Y6G5LqG77yM5omN55yf5q2j5oSf5Y+X5Yiw5LqG6IqC5pel55qE54Ot6Ze55ZKM5a625bqt55qE5rip5pqW44CC56ys5Zub5byg5Zu+6YeM77yM5LiA5bm05Lul5ZCO77yM5bCP5a2Z5Yiw5a6J5aic55qE5Zu95a625peF5ri477yM5a6J5aic5pep5pep5Zyw5bCx5Zyo6L2m56uZ562J552A5LuW5LqG44CC5Lik5Liq5Lq65LiA6KeB6Z2i5bCx57Sn57Sn5Zyw5oqx5Zyo5LqG5LiA6LW377yM5a6J5aic6L+Y55So5rWB5Yip55qE5Lit5paH57uZ5LuW5b2T5a+85ri444CC5bCP5a2Z6K+077yM5paH5YyW6Jm954S25LiN5ZCM77yM5L2G55yf6K+a55qE5Y+L6LCK5piv5LiN5YiG5Zu95a6255qE44CC6L+Z5Liq5pWF5LqL6K+05piO77yM6Z2i5a+56Z2i55qE5Lqk5rWB77yM5piv5aKe6L+b5LiN5ZCM5Zu95a6255qE5Lq65LmL6Ze055u45LqS5LqG6Kej55qE5pyA5aW95pa55byP44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+        "file": "HSK3_L6_Test07.mp3",
+        "prompt_start_sec": 316.3,
+        "prompt_end_sec": 336.66,
+        "part_track_start_sec": 328.9,
+        "item_cue_sec": 328.9,
+        "next_cue_sec": 651.7,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 316.3
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "有人认为保护野生动物会影响当地的经济发展，你怎么看？",
+       "printed_stem": "4.",
+       "prompt_text": "有人认为保护野生动物会影响当地的经济发展，你怎么看？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5L+d5oqk6YeO55Sf5Yqo54mp5ZKM5Y+R5bGV57uP5rWO5LmL6Ze05bm25LiN5piv5a6M5YWo55+b55u+55qE44CC5b2T54S277yM5oiR5Lmf55CG6Kej5pyJ5Lqb5Lq655qE5ouF5b+D44CC5q+U5aaC77yM5Li65LqG5L+d5oqk5Yqo54mp77yM5pyJ55qE5Zyw5pa55LiN6IO96ZqP5L6/56CN5qCR44CB5byA5Y+R5Zyf5Zyw77yM5b2T5Zyw5bGF5rCR55qE5pS25YWl5Y+v6IO95Lya5Zug5q2k5Y+X5Yiw5b2x5ZON44CC5L2G5piv5LuO6ZW/6L+c5p2l55yL77yM6Z2g56C05Z2P6Ieq54S25o2i5p2l55qE5Y+R5bGV5piv5LiN5Y+v6IO95oyB57ut55qE44CC5LiA5pem5p+Q56eN5Yqo54mp5raI5aSx5LqG77yM5bCx5YaN5Lmf5peg5rOV5oGi5aSN77yM6L+Z56eN5o2f5aSx5piv5aSa5bCR6ZKx5Lmf5o2i5LiN5Zue5p2l55qE44CC6ICM5LiU77yM5L+d5oqk5aW96Ieq54S2546v5aKD77yM5pys6Lqr5Lmf6IO95bim5p2l5pS25YWl44CC5oiR5pu+57uP5Y676L+H5LiA5Liq6Ieq54S25L+d5oqk5Yy677yM6YKj6YeM55qE5bGF5rCR5Lul5YmN6Z2g56CN5qCR5Y2W5pyo5aS055Sf5rS777yM546w5Zyo5aSn6YO95YGa6LW35LqG5peF5ri455Sf5oSP77yM5pyJ55qE5b2T5a+85ri477yM5pyJ55qE5byA6aWt6aaG77yM5pS25YWl5Y+N6ICM5q+U5Lul5YmN6auY5LqG44CC55Sx5q2k5Y+v6KeB77yM5Y+q6KaB5pa55rOV5ZCI6YCC77yM5L+d5oqk5ZKM5Y+R5bGV5a6M5YWo5Y+v5Lul5ZCM5pe25a6e546w44CC6Iez5LqO5pS/5bqc77yM5bqU6K+l57uZ5Y+X5Yiw5b2x5ZON55qE5bGF5rCR5o+Q5L6b5LiA5a6a55qE6KGl5YG/5ZKM5Z+56K6t77yM5biu5Yqp5LuW5Lus5om+5Yiw5paw55qE5pS25YWl5p2l5rqQ44CC5oC75LmL77yM5L+d5oqk5Yqo54mp5bCx5piv5L+d5oqk5oiR5Lus6Ieq5bex55qE5pyq5p2l77yM6L+Z5Lu25LqL5YC85b6X5oiR5Lus5LuY5Ye65LiA5a6a55qE5Luj5Lu344CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+        "file": "HSK3_L6_Test07.mp3",
+        "prompt_start_sec": 642.5,
+        "prompt_end_sec": 662.26,
+        "part_track_start_sec": 651.7,
+        "item_cue_sec": 651.7,
+        "next_cue_sec": 1028.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人认为保护野生动物会影响当地的经济发展，你怎么看？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“走自己的路，让别人去说吧”，你赞成这个观点吗？请说明理由。",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“走自己的路，让别人去说吧”，你赞成这个观点吗？请说明理由。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d6K+05Ye65LqG5b6I5aSa5Lq65b+D6YeM55qE5oOz5rOV77yM5aSn6YOo5YiG5oOF5Ya15LiL5oiR5piv5ZCM5oSP55qE44CC5a6D55qE5oSP5oCd5piv77yM5YGa5LqL6KaB5pyJ6Ieq5bex55qE5oOz5rOV77yM5LiN6KaB5aSq5Zyo5LmO5Yir5Lq655qE6K+E5Lu344CC5Zyo55Sf5rS75Lit77yM5oiR5Lus5bi45bi45Lya5ZCs5Yiw5ZCE56eN5ZCE5qC355qE5aOw6Z+z44CC5q+U5aaC77yM6YCJ5LiT5Lia55qE5pe25YCZ77yM5pyJ5Lq66K+06L+Z5Liq5LiT5Lia5LiN5aW95om+5bel5L2c77yb5o2i5bel5L2c55qE5pe25YCZ77yM5Y+I5pyJ5Lq66K+05L2g5LiN5aSf56iz5a6a44CC5aaC5p6c5oiR5Lus5LqL5LqL6YO95oyJ5Yir5Lq66K+055qE5Y675YGa77yM5pyA5ZCO5Y+v6IO95Lya5rS75oiQ5Yir5Lq65biM5pyb55qE5qC35a2Q77yM6ICM5LiN5piv6Ieq5bex5oOz6KaB55qE5qC35a2Q44CC5oiR55qE5LiA5L2N5pyL5Y+L5aSn5a2m5a2m55qE5piv57uP5rWO77yM5q+V5Lia5ZCO5Y205pS+552A6ZO26KGM55qE5bel5L2c5LiN5YGa77yM5Y675a2m5LqG5YGa6I+c44CC5b2T5pe25b6I5aSa5Lq66YO96K+05aW55YK777yM5Y+v5aW55Z2a5oyB5LqG5LiL5p2l77yM546w5Zyo5bey57uP5byA5LqG6Ieq5bex55qE6aSQ5Y6F77yM55Sf5oSP5aW95b6X5b6I44CC5LiN6L+H77yM4oCc6K6p5Yir5Lq65Y676K+04oCd5bm25LiN562J5LqO5a6M5YWo5LiN5ZCs5Yir5Lq655qE5oSP6KeB44CC5a+55LqO6YKj5Lqb55yf5q2j5Li65oiR5Lus5aW944CB5Y+I5pyJ6YGT55CG55qE5bu66K6u77yM5oiR5Lus6L+Y5piv5bqU6K+l6K6k55yf6ICD6JmR77yM6Jma5b+D5o6l5Y+X44CC5omA5Lul5oiR6K6k5Li677yM5oiR5Lus5pei6KaB5Z2a5oyB6Ieq5bex55qE5pa55ZCR77yM5Lmf6KaB5a2m5Lya5Yik5pat5ZOq5Lqb6K+d5YC85b6X5ZCs77yM5ZOq5Lqb6K+d5Y+v5Lul5LiN55CG44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test07.mp3",
+        "file": "HSK3_L6_Test07.mp3",
+        "prompt_start_sec": 1028.1,
+        "prompt_end_sec": 1039.88,
+        "part_track_start_sec": 1028.1,
+        "item_cue_sec": 1028.1,
+        "next_cue_sec": 1409.61,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“走自己的路，让别人去说吧”，你赞成这个观点吗？请说明理由。"
+      }
+     ],
+     "audio_start_sec": 642.5
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

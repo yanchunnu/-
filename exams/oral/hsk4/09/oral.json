@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 9,
+ "level_name": "四级",
+ "set_name": "第九套",
+ "title": "HSK 3.0 四级 口语 模拟试题（九）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+  "duration_sec": 1203.65,
+  "meta_seconds": 1203.6,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test09.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+    "role": "口语",
+    "duration_sec": 1203.65,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "上个月我去外地出差，没想到航班推迟了三个小时。我只好在机场找了个安静的地方，打开电脑开始工作。等到上飞机的时候，我已经把第二天要用的材料都准备好了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "上个月我去外地出差，没想到航班推迟了三个小时。我只好在机场找了个安静的地方，打开电脑开始工作。等到上飞机的时候，我已经把第二天要用的材料都准备好了。"
+       ],
+       "model_answers": [
+        "b64:5LuW5LiK5Liq5pyI5Ye65beu55qE5pe25YCZ77yM6Iiq54+t5o6o6L+f5LqG5LiJ5Liq5bCP5pe277yM5LuW5Y+q5aW95Zyo5py65Zy65bel5L2c77yM5LiK6aOe5py65YmN5bey57uP5oqK56ys5LqM5aSp6KaB55So55qE5p2Q5paZ5YeG5aSH5aW95LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+        "file": "HSK3_L4_Test09.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.77,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 121.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "我家附近有一条河，每年冬天都会飞来很多鸟。来看鸟的人越来越多，不过大家都很注意，说话的声音很小，也不随便给鸟喂东西，怕打扰它们。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我家附近有一条河，每年冬天都会飞来很多鸟。来看鸟的人越来越多，不过大家都很注意，说话的声音很小，也不随便给鸟喂东西，怕打扰它们。"
+       ],
+       "model_answers": [
+        "b64:5aW55a626ZmE6L+R55qE5rKz6L655q+P5bm05Yas5aSp6YO95pyJ5b6I5aSa6bif77yM5p2l55yL6bif55qE5Lq66LaK5p2l6LaK5aSa77yM5L2G5aSn5a626YO95b6I5rOo5oSP77yM6K+06K+d5aOw6Z+z5b6I5bCP77yM5Lmf5LiN6ZqP5L6/5ZaC6bif77yM5oCV5omT5omw5a6D5Lus44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+        "file": "HSK3_L4_Test09.mp3",
+        "prompt_start_sec": 121.1,
+        "prompt_end_sec": 136.81,
+        "part_track_start_sec": 121.1,
+        "item_cue_sec": 121.1,
+        "next_cue_sec": 185.5,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5Liq5aWz5a2p5YS/5Y+C5Yqg5ZSx5q2M5q+U6LWb55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bCP5p6X5Zyo5oi/6Ze06YeM6K6k55yf5Zyw57uD5Lmg5ZSx5q2M77yM5peB6L6555qE55S16ISR6YeM5pS+552A6Z+z5LmQ44CC5Li65LqG6L+Z5qyh5q+U6LWb77yM5aW55bey57uP5q+P5aSp57uD5Lmg5LqG5LiA5Liq5aSa5pyI44CC56ys5LqM5byg5Zu+6YeM77yM5q+U6LWb5byA5aeL5LqG77yM5bCP5p6X56uZ5Zyo5Y+w5LiK77yM55yL5Yiw5LiL6Z2i5Z2Q5ruh5LqG5Lq677yM5b+D6YeM57Sn5byg5p6B5LqG44CC5LiN6L+H77yM6Z+z5LmQ5LiA5ZON77yM5aW55bCx5b+Y5LqG57Sn5byg77yM6LaK5ZSx6LaK5aW944CC5ZSx5a6M5Lul5ZCO77yM5LiL6Z2i55qE5Lq66YO95Li65aW55ouN5omL44CC5pyA5ZCO5LiA5byg5Zu+6YeM77yM5bCP5p6X5b6X5LqG56ys5LiA5ZCN77yM5ou/552A5aWW5byA5b+D5Zyw56yR5LqG44CC5aW56KeJ5b6X77yM5Y+q6KaB6K6k55yf5YeG5aSH77yM5Y2z5L2/57Sn5byg77yM5Lmf5LiA5a6a6IO95YGa5aW944CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+        "file": "HSK3_L4_Test09.mp3",
+        "prompt_start_sec": 177.1,
+        "prompt_end_sec": 194.24,
+        "part_track_start_sec": 185.5,
+        "item_cue_sec": 185.5,
+        "next_cue_sec": 509.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 177.1
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "如果有机会去外国工作一年，你愿意去吗？为什么？",
+       "printed_stem": "4.",
+       "prompt_text": "如果有机会去外国工作一年，你愿意去吗？为什么？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5aaC5p6c5pyJ6L+Z5qC355qE5py65Lya77yM5oiR6Z2e5bi45oS/5oSP5Y6744CC6aaW5YWI77yM5Zyo5aSW5Zu95bel5L2c5Y+v5Lul5o+Q6auY5oiR55qE5aSW6K+t5rC05bmz44CC5q+P5aSp6YO955So5aSW6K+t6Lef5Lq65Lqk5rWB77yM5aSW6K+t5LiA5a6a5Lya5o+Q6auY5b6X5b6I5b+r44CC5YW25qyh77yM5oiR5Y+v5Lul5LqG6Kej5Y+m5LiA5Liq5Zu95a6255qE5paH5YyW77yM55yL55yL6YKj6YeM55qE5Lq65piv5oCO5LmI55Sf5rS744CB5oCO5LmI5bel5L2c55qE44CC6L+Z5Lqb57uP6aqM5a+55oiR5Lul5ZCO55qE5bel5L2c5Lmf5b6I5pyJ5biu5Yqp44CC5b2T54S277yM5Y675aSW5Zu95bel5L2c5Lmf5Lya6YGH5Yiw5LiA5Lqb5Zuw6Zq+77yM5q+U5aaC5Yia5byA5aeL5Y+v6IO95Lya5LiN5Lmg5oOv6YKj6YeM55qE6I+c77yM5Lmf5Lya5oOz5a6244CC5LiN6L+H5oiR6KeJ5b6X77yM5LiA5bm055qE5pe26Ze05bm25LiN6ZW/77yM6L+Z5Lqb5Zuw6Zq+6YO95piv5Y+v5Lul6Kej5Yaz55qE44CC6ICM5LiU546w5Zyo5Y+v5Lul55So5omL5py66Lef5a625Lq66KeG6aKR77yM5Y2z5L2/56a75b6X5b6I6L+c77yM5Lmf6IO95q+P5aSp6KeB6Z2i44CC5omA5Lul77yM6KaB5piv5pyJ6L+Z5qC355qE5py65Lya77yM5oiR5LiA5a6a5Lya5Y676K+V6K+V44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+        "file": "HSK3_L4_Test09.mp3",
+        "prompt_start_sec": 500.1,
+        "prompt_end_sec": 519.48,
+        "part_track_start_sec": 509.3,
+        "item_cue_sec": 509.3,
+        "next_cue_sec": 855.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "如果有机会去外国工作一年，你愿意去吗？为什么？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "你认为什么样的生活习惯是健康的？",
+       "printed_stem": "5.",
+       "prompt_text": "你认为什么样的生活习惯是健康的？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5YGl5bq355qE55Sf5rS75Lmg5oOv5Li76KaB5pyJ5LiJ5Liq5pa56Z2i44CC56ys5LiA5piv5ZCD6aWt44CC5q+P5aSp6KaB5oyJ5pe25ZCD5LiJ6aG/6aWt77yM5aSa5ZCD5rC05p6c77yM5bCR5ZCD5aSq5ZK444CB5aSq55Sc55qE5Lic6KW/44CC56ys5LqM5piv6L+Q5Yqo44CC5q+P5Liq5pif5pyf5pyA5aW96L+Q5Yqo5LiJ5qyh5bem5Y+z77yM5q+P5qyh5LiJ5Y2B5YiG6ZKf5Lul5LiK44CC6L+Q5Yqo5LiN5LuF6IO96K6p6Lqr5L2T5pu05aW977yM6L+Y6IO96K6p5Lq65b+D5oOF5oSJ5b+r44CC56ys5LiJ5piv552h6KeJ44CC5b6I5aSa5bm06L275Lq65pma5LiK546p5YS/5omL5py6546p5YS/5Yiw5b6I5pma77yM56ys5LqM5aSp5LiK54+t55qE5pe25YCZ57Sv5b6X5LiN6KGM44CC5oiR6KeJ5b6X5q+P5aSp6Iez5bCR5bqU6K+l552h5LiD5Liq5bCP5pe244CC5Y+m5aSW77yM5bCR5Zad6YWS44CB5LiN5ZC454Of5Lmf5piv6Z2e5bi46YeN6KaB55qE44CC5aW955qE5Lmg5oOv5LiN5piv5LiA5Lik5aSp5bCx6IO95pyJ55qE77yM5L2G5piv5Y+q6KaB5Z2a5oyB5LiL5Y6777yM6Lqr5L2T5LiA5a6a5Lya6LaK5p2l6LaK5aW944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test09.mp3",
+        "file": "HSK3_L4_Test09.mp3",
+        "prompt_start_sec": 855.3,
+        "prompt_end_sec": 863.88,
+        "part_track_start_sec": 855.3,
+        "item_cue_sec": 855.3,
+        "next_cue_sec": 1203.65,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为什么样的生活习惯是健康的？"
+      }
+     ],
+     "audio_start_sec": 500.1
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

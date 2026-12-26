@@ -1,0 +1,282 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 6,
+ "set": 9,
+ "level_name": "六级",
+ "set_name": "第九套",
+ "title": "HSK 3.0 六级 口语 模拟试题（九）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+  "duration_sec": 1406.07,
+  "meta_seconds": 1406.1,
+  "tracks": [
+   {
+    "file": "HSK3_L6_Test09.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+    "role": "口语",
+    "duration_sec": 1406.07,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（六级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "一位盖了一辈子房子的老师傅准备退休了。老板很舍不得他，就请他在离开之前再盖一座房子。老师傅答应了，可是他的心早已不在工作上，用的材料也不好，做得也很随便。房子盖好以后，老板把钥匙交给他说：“这是送给你的礼物。”老师傅一下子呆住了，心里后悔得不得了：早知道是给自己盖房子，他一定会用最好的材料，做得最认真。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "一位盖了一辈子房子的老师傅准备退休了。老板很舍不得他，就请他在离开之前再盖一座房子。老师傅答应了，可是他的心早已不在工作上，用的材料也不好，做得也很随便。房子盖好以后，老板把钥匙交给他说：“这是送给你的礼物。”老师傅一下子呆住了，心里后悔得不得了：早知道是给自己盖房子，他一定会用最好的材料，做得最认真。"
+       ],
+       "model_answers": [
+        "b64:5LiA5L2N6ICB5biI5YKF6YCA5LyR5YmN77yM6ICB5p2/6K+35LuW5YaN55uW5LiA5bqn5oi/5a2Q44CC5LuW5b+D5bey57uP5LiN5Zyo5bel5L2c5LiK77yM5p2Q5paZ5LiN5aW977yM5Lmf5YGa5b6X5b6I6ZqP5L6/44CC5oi/5a2Q55uW5aW95ZCO77yM6ICB5p2/6K+06L+Z5piv6YCB57uZ5LuW55qE56S854mp44CC6ICB5biI5YKF6Z2e5bi45ZCO5oKU77yM5pep55+l6YGT5piv57uZ6Ieq5bex55uW55qE77yM5LuW5LiA5a6a5Lya5YGa5b6X5pyA6K6k55yf44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+        "file": "HSK3_L6_Test09.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 96.83,
+        "part_track_start_sec": 63.2,
+        "item_cue_sec": 63.2,
+        "next_cue_sec": 187.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "2022年北京冬奥会以后，冰雪运动在中国越来越受欢迎。以前，滑雪被很多人看作是只有在北方才能玩的运动，而现在，南方的不少城市也建起了室内滑雪场，一年四季都能滑雪。每到周末，很多家长会带孩子去学滑冰、滑雪。有关专家表示，冰雪运动的普及不仅让人们多了一种锻炼方式，也带动了旅游、服装等相关行业的发展。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "2022年北京冬奥会以后，冰雪运动在中国越来越受欢迎。以前，滑雪被很多人看作是只有在北方才能玩的运动，而现在，南方的不少城市也建起了室内滑雪场，一年四季都能滑雪。每到周末，很多家长会带孩子去学滑冰、滑雪。有关专家表示，冰雪运动的普及不仅让人们多了一种锻炼方式，也带动了旅游、服装等相关行业的发展。"
+       ],
+       "model_answers": [
+        "b64:5YyX5Lqs5Yas5aWl5Lya5Lul5ZCO77yM5Yaw6Zuq6L+Q5Yqo5Zyo5Lit5Zu96LaK5p2l6LaK5Y+X5qyi6L+O44CC5Lul5YmN5Lq65Lus6KeJ5b6X5Y+q5pyJ5YyX5pa55omN6IO95ruR6Zuq77yM546w5Zyo5Y2X5pa55b6I5aSa5Z+O5biC5Lmf5pyJ5LqG5a6k5YaF5ruR6Zuq5Zy677yM5LiA5bm05Zub5a2j6YO96IO95ruR44CC5b6I5aSa5a626ZW/5ZGo5pyr5bim5a2p5a2Q5a2m5ruR5Yaw5ruR6Zuq44CC5Yaw6Zuq6L+Q5Yqo5LiN5LuF5aSa5LqG5LiA56eN6ZS754K85pa55byP77yM6L+Y5bim5Yqo5LqG5peF5ri444CB5pyN6KOF562J6KGM5Lia55qE5Y+R5bGV44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+        "file": "HSK3_L6_Test09.mp3",
+        "prompt_start_sec": 187.2,
+        "prompt_end_sec": 220.49,
+        "part_track_start_sec": 187.2,
+        "item_cue_sec": 187.2,
+        "next_cue_sec": 323.4,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据这组图片说一段话。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据这组图片说一段话。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg",
+        "images/q3_panel4.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3",
+        "图4"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5bCP5p2o5oOz5Yqe5rOV6K6p5a625Lq65pS+5LiL5omL5py655qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5Yiw5LqG5ZCD5pma6aWt55qE5pe26Ze077yM54i454i444CB5aaI5aaI5ZKM5ZOl5ZOl6Jm954S26YO95Z2Q5Zyo6aWt5qGM6L6577yM5Y205Lq65Lq65L2O552A5aS055yL5omL5py644CC5bCP5p2o6Lef5LuW5Lus6K+06K+d77yM5LuW5Lus5LiN5piv6ZqP5L6/562U5bqU5LiA5aOw77yM5bCx5piv5qC55pys5rKh5ZCs6KeB77yM5aW55b+D6YeM5b6I5LiN5piv5ZGz6YGT44CC56ys5LqM5byg5Zu+6YeM77yM5bCP5p2o5oOz5LqG5LiA5Liq5Yqe5rOV44CC5aW55ou/5p2l5LiA5Liq55uS5a2Q77yM5a6j5biD77ya5LuO5LuK5aSp6LW377yM5ZCD6aWt55qE5pe25YCZ5aSn5a626YO96KaB5oqK5omL5py65pS+6L+b55uS5a2Q6YeM77yM6LCB5YWI5ou/5Ye65p2l77yM6LCB5bCx5rSX5LiA5Liq5pif5pyf55qE56KX44CC54i454i45aaI5aaI6KeJ5b6X6L+Z5Liq5Li75oSP5LiN6ZSZ77yM5ZOl5ZOl6Jm954S25pyJ54K55YS/5LiN5aSq5oS/5oSP77yM5pyA5ZCO5Lmf5oqK5omL5py65pS+5LqG6L+b5Y6744CC56ys5LiJ5byg5Zu+6YeM77yM5rKh5pyJ5LqG5omL5py677yM5LiA5a625Lq66L655ZCD6L656IGK77yM5ZCD5a6M6aWt6L+Y5LiA6LW3546p6LW35LqG5ri45oiP44CC54i454i46K6y6LW35LqG6Ieq5bex5bCP5pe25YCZ5pyJ5oSP5oCd55qE5LqL77yM5aSn5a6256yR5b6X6IKa5a2Q6YO955a85LqG44CC5aaI5aaI6K+077yM5aW95LmF5rKh5pyJ6L+Z5qC35LiA5a625Lq65Z2Q5Zyo5LiA6LW35aW95aW96IGK5aSp5LqG44CC56ys5Zub5byg5Zu+6YeM77yM5ZGo5pyr77yM5Zyo5bCP5p2o55qE5bu66K6u5LiL77yM5YWo5a625Lq65LiA5ZCM5Y675YWs5Zut546p44CC6L+Z5LiA5qyh77yM6LCB5Lmf5rKh5pyJ5ou/5Ye65omL5py677yM5aSn5a625LiA5Lya5YS/5ZCD5Lic6KW/77yM5LiA5Lya5YS/6Lq65Zyo6I2J5Zyw5LiK55yL5aSp5LiK55qE5LqR44CC5bCP5p2o6K+077yM6L+Z5piv5aW56L+H5b6X5pyA5byA5b+D55qE5LiA5Liq5ZGo5pyr44CC6L+Z5Liq5pWF5LqL6K+05piO77yM5omL5py66Jm954S25pa55L6/77yM5L2G5YaN5pa55L6/55qE5Lic6KW/77yM5Lmf5LiN6IO95Luj5pu/5a625Lq65LmL6Ze055yf5q2j55qE6Zmq5Ly044CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+        "file": "HSK3_L6_Test09.mp3",
+        "prompt_start_sec": 310.8,
+        "prompt_end_sec": 331.22,
+        "part_track_start_sec": 323.4,
+        "item_cue_sec": 323.4,
+        "next_cue_sec": 646.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 310.8
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "现在很多年轻人习惯“提前消费”，比如用信用卡买东西、分期付款，你怎么看这种现象？",
+       "printed_stem": "4.",
+       "prompt_text": "现在很多年轻人习惯“提前消费”，比如用信用卡买东西、分期付款，你怎么看这种现象？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5o+Q5YmN5raI6LS55pys6Lqr5bm25LiN5piv5Z2P5LqL77yM5YWz6ZSu6KaB55yL5piv5ZCm5Zyo6Ieq5bex6IO95om/5Y+X55qE6IyD5Zu05LmL5YaF44CC5o+Q5YmN5raI6LS55pyJ5a6D55qE5aW95aSE44CC5q+U5aaC77yM5Yia5bel5L2c55qE5bm06L275Lq65pS25YWl5LiN6auY77yM5L2G5aaC5p6c5bel5L2c6ZyA6KaB5LiA5Y+w55S16ISR77yM6YCa6L+H5YiG5pyf5LuY5qy+5bCx6IO95YWI55So5LiK77yM5Lul5ZCO5YaN5oWi5oWi6L+Y6ZKx44CC5LuO56S+5Lya55qE6KeS5bqm5p2l55yL77yM6YCC5bqm55qE5o+Q5YmN5raI6LS55Lmf6IO95Yi65r+A57uP5rWO55qE5Y+R5bGV44CC5L2G5piv77yM546w5Zyo5pyJ5Lqb5bm06L275Lq655qE5o+Q5YmN5raI6LS55bey57uP6LaF5Ye65LqG5ZCI55CG55qE6IyD5Zu044CC5LuW5Lus55yL5Yiw5Zac5qyi55qE5Lic6KW/5bCx5Lmw77yM5qC55pys5LiN6ICD6JmR6Ieq5bex55qE5pS25YWl77yM57uT5p6c5bel6LWE5Yia5Y+R5LiL5p2l77yM5bCx5YWo6YOo55So5p2l6L+Y6ZKx5LqG44CC5pu05Lil6YeN55qE5piv77yM5pyJ55qE5Lq655So6L+Z5byg5Y2h6L+Y6YKj5byg5Y2h77yM5qyg55qE6ZKx6LaK5p2l6LaK5aSa77yM5pyA5ZCO6L+e55Sf5rS76YO95oiQ5LqG6Zeu6aKY44CC5oiR6Lqr6L655bCx5pyJ5LiA5Liq5ZCM5LqL77yM5Zug5Li65Lmw5LqG5aSq5aSa5ZCN54mM77yM5qyg5LqG5aW95Yeg5LiH5Z2X6ZKx77yM5Y6L5Yqb5aSn5b6X5pma5LiK6YO9552h5LiN5aW944CC5omA5Lul5oiR6K6k5Li677yM5bm06L275Lq65Zyo5raI6LS55LmL5YmN77yM5LiA5a6a6KaB5YWI566X5riF5qWa6Ieq5bex6IO95LiN6IO96L+Y5b6X6LW344CC5pS25YWl5aSa5bCR5bCx6Iqx5aSa5bCR77yM5oyJ54Wn6Ieq5bex55qE6IO95Yqb5p2l5raI6LS577yM5omN5piv5a+56Ieq5bex6LSf6LSj55qE5oCB5bqm44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+        "file": "HSK3_L6_Test09.mp3",
+        "prompt_start_sec": 637.1,
+        "prompt_end_sec": 659.32,
+        "part_track_start_sec": 646.2,
+        "item_cue_sec": 646.2,
+        "next_cue_sec": 1025.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "现在很多年轻人习惯“提前消费”，比如用信用卡买东西、分期付款，你怎么看这种现象？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“合适比优秀更重要”，你赞成这个观点吗？请说明理由。",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“合适比优秀更重要”，你赞成这个观点吗？请说明理由。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5Zyo5om+5bel5L2c44CB5Lqk5pyL5Y+L6L+Z5Lqb5LqL5oOF5LiK77yM5oiR6KeJ5b6X5ZCI6YCC56Gu5a6e5q+U5LyY56eA5pu06YeN6KaB44CC4oCc5LyY56eA4oCd5LiA6Iis5piv5oyH5LiA5Liq5Lq65Zyo5p+Q5pa56Z2i6IO95Yqb5b6I5by677yM6ICM4oCc5ZCI6YCC4oCd5piv5oyH5LuW55qE5p2h5Lu25q2j5aW956ym5ZCI5p+Q5Liq5L2N572u5oiW5p+Q5Liq546v5aKD55qE6ZyA6KaB44CC5LiA5Liq5Lq65YaN5LyY56eA77yM5aaC5p6c5pS+5Zyo5LiN5ZCI6YCC55qE5L2N572u5LiK77yM5Lmf5pyq5b+F6IO95Y+R5oyl5Ye66Ieq5bex55qE5L2c55So44CC5ou/5om+5bel5L2c5p2l6K+077yM5pyJ55qE5YWs5Y+45Y+q5oub5ZCN54mM5aSn5a2m55qE5q+V5Lia55Sf77yM57uT5p6c5pyJ55qE5Lq66L+b5p2l5Lul5ZCO6KeJ5b6X5bel5L2c5rKh5oSP5oCd77yM5rKh5aSa5LmF5bCx6L6e6IGM5LqG44CC55u45Y+N77yM5pyJ5Lqb5Lq65a2m5Y6G6Jm954S25LiN5piv5pyA6auY55qE77yM5L2G5oCn5qC85ZKM6IO95Yqb5q2j5aW96YCC5ZCI6L+Z5Lu95bel5L2c77yM5Y+N6ICM5bmy5b6X5Y+I6ZW/5Y+I5aW944CC5Lqk5pyL5Y+L44CB5om+5a+56LGh5Lmf5piv5LiA5qC344CC5a+55pa55p2h5Lu25YaN5aW977yM5aaC5p6c5Lik5Liq5Lq655qE5oCn5qC85ZKM5oOz5rOV5beu5Yir5aSq5aSn77yM5Zyo5LiA6LW35Lmf5LiN5Lya5b+r5LmQ44CC5b2T54S277yM6L+Z5bm25LiN5piv6K+05LyY56eA5LiN6YeN6KaB44CC5LyY56eA5Y+v5Lul6K6p5oiR5Lus5pyJ5pu05aSa55qE6YCJ5oup77yM5L2G5pyA5ZCO5YGa5Yaz5a6a55qE5pe25YCZ77yM6L+Y5piv6KaB55yL5piv5ZCm5ZCI6YCC44CC5bCx5YOP5Lmw6Z6L5LiA5qC377yM5YaN6LS144CB5YaN5ryC5Lqu55qE6Z6L77yM5aaC5p6c5LiN5ZCI6ISa77yM56m/6LW35p2l5Lmf5Lya5b6I6Zq+5Y+X44CC5omA5Lul77yM5peg6K665piv6YCJ5oup5bel5L2c6L+Y5piv6YCJ5oup5Lq677yM5oiR5Lus6YO95bqU6K+l5YWI5byE5riF5qWa6Ieq5bex55yf5q2j6ZyA6KaB55qE5piv5LuA5LmI44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test09.mp3",
+        "file": "HSK3_L6_Test09.mp3",
+        "prompt_start_sec": 1025.1,
+        "prompt_end_sec": 1036.34,
+        "part_track_start_sec": 1025.1,
+        "item_cue_sec": 1025.1,
+        "next_cue_sec": 1406.07,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“合适比优秀更重要”，你赞成这个观点吗？请说明理由。"
+      }
+     ],
+     "audio_start_sec": 637.1
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

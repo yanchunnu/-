@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 8,
+ "level_name": "四级",
+ "set_name": "第八套",
+ "title": "HSK 3.0 四级 口语 模拟试题（八）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+  "duration_sec": 1201.92,
+  "meta_seconds": 1201.9,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test08.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+    "role": "口语",
+    "duration_sec": 1201.92,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "为了身体健康，我从去年开始每天晚上去跑步。刚开始的时候，我跑两公里就累得不行了。坚持了半年以后，现在我一次能跑五公里，而且睡觉也比以前好多了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "为了身体健康，我从去年开始每天晚上去跑步。刚开始的时候，我跑两公里就累得不行了。坚持了半年以后，现在我一次能跑五公里，而且睡觉也比以前好多了。"
+       ],
+       "model_answers": [
+        "b64:5aW55Li65LqG5YGl5bq377yM5LuO5Y675bm05byA5aeL5q+P5aSp5pma5LiK6LeR5q2l44CC5LiA5byA5aeL6LeR5Lik5YWs6YeM5bCx5b6I57Sv77yM5Z2a5oyB5Y2K5bm05Lul5ZCO77yM546w5Zyo6IO96LeR5LqU5YWs6YeM77yM552h6KeJ5Lmf5q+U5Lul5YmN5aW95aSa5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+        "file": "HSK3_L4_Test08.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.19,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 120.5,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "为了上班方便，我在公司附近租了一个小房子。虽然房租差不多是我工资的三分之一，但是我每天早上可以多睡一个小时，我觉得还是很值得的。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "为了上班方便，我在公司附近租了一个小房子。虽然房租差不多是我工资的三分之一，但是我每天早上可以多睡一个小时，我觉得还是很值得的。"
+       ],
+       "model_answers": [
+        "b64:5LuW5Li65LqG5LiK54+t5pa55L6/77yM5Zyo5YWs5Y+46ZmE6L+R56ef5LqG5oi/5a2Q44CC5oi/56ef5beu5LiN5aSa5piv5bel6LWE55qE5LiJ5YiG5LmL5LiA77yM5LiN6L+H5q+P5aSp5pep5LiK6IO95aSa552h5LiA5Liq5bCP5pe277yM5LuW6KeJ5b6X5b6I5YC85b6X44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+        "file": "HSK3_L4_Test08.mp3",
+        "prompt_start_sec": 120.5,
+        "prompt_end_sec": 135.53,
+        "part_track_start_sec": 120.5,
+        "item_cue_sec": 120.5,
+        "next_cue_sec": 184.2,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Yeg5byg5Zu+54mH6K6y55qE5piv5LiA5Liq5ZKM5b+r6YCS5pyJ5YWz55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5p2O5YWI55Sf5LiL54+t5Zue5Yiw5a6277yM5Y+R546w6Zeo5Y+j5pS+552A5LiA5Liq55uS5a2Q77yM5Y+v5piv5LiK6Z2i5YaZ55qE5LiN5piv5LuW55qE5ZCN5a2X44CC5LuW5LuU57uG5LiA55yL77yM5Y6f5p2l6L+Z5piv5L2P5Zyo5a+56Z2i55qE6YK75bGF55qE5Lic6KW/77yM5b+r6YCS5ZGY5pS+6ZSZ5LqG6Zeo5Y+j44CC5LqO5piv77yM5LuW5ou/552A55uS5a2Q5Y675pWy5LqG5pWy5a+56Z2i55qE6Zeo44CC5byA6Zeo55qE5piv5LiA5L2N6ICB5aW25aW277yM5aW55q2j552A5oCl5Zyw5om+6L+Z5Liq5b+r6YCS77yM6YeM6Z2i5piv57uZ5a2Z5a2Q5Lmw55qE55Sf5pel56S854mp44CC6ICB5aW25aW26Z2e5bi45oSf6LCi5p2O5YWI55Sf77yM5LiA5a6a6KaB6K+35LuW5Yiw5a626YeM5Zad5p2v6Iy244CC5Lik5Liq5Lq65LiA6L655Zad6Iy25LiA6L656IGK5aSp5YS/77yM5omN55+l6YGT5LuW5Lus5bey57uP5YGa5LqG5LiJ5bm06YK75bGF77yM5Y205piv56ys5LiA5qyh6K+06K+d44CC5LuO6YKj5Lul5ZCO77yM5LuW5Lus6KeB6Z2i55qE5pe25YCZ5oC75Lya5LqS55u45omT5oub5ZG877yM5oiQ5LqG5aW95pyL5Y+L44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+        "file": "HSK3_L4_Test08.mp3",
+        "prompt_start_sec": 175.9,
+        "prompt_end_sec": 192.98,
+        "part_track_start_sec": 184.2,
+        "item_cue_sec": 184.2,
+        "next_cue_sec": 508.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 175.9
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你更喜欢自己在家做饭，还是去饭馆吃饭？为什么？",
+       "printed_stem": "4.",
+       "prompt_text": "你更喜欢自己在家做饭，还是去饭馆吃饭？为什么？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6Lef5Y676aWt6aaG5ZCD6aWt55u45q+U77yM5oiR5pu05Zac5qyi6Ieq5bex5Zyo5a625YGa6aWt44CC56ys5LiA77yM6Ieq5bex5YGa6aWt5q+U6L6D5bmy5YeA77yM55So5LuA5LmI5rK544CB5pS+5aSa5bCR55uQ77yM6Ieq5bex6YO95b6I5riF5qWa44CC56ys5LqM77yM5Zyo5a625YGa6aWt5q+U5Y676aWt6aaG5L6/5a6c5aSa5LqG77yM5LiA6aG/6aWt6IO955yB5LiL5LiN5bCR6ZKx44CC56ys5LiJ77yM5oiR6KeJ5b6X5YGa6aWt5Lmf5piv5LiA5Lu25b6I5pyJ5oSP5oCd55qE5LqL44CC5q+P5qyh5LiL54+t5Lul5ZCO77yM5LiA6L655ZCs6Z+z5LmQ5LiA6L655YGa6aWt77yM5LiA5aSp55qE5Y6L5Yqb5aW95YOP6YO95rKh5pyJ5LqG44CC5b2T54S277yM5Y676aWt6aaG5Lmf5pyJ5aW95aSE77yM5q+U5aaC5LiN55So5rSX56KX77yM6L+Y6IO95ZCD5Yiw6Ieq5bex5LiN5Lya5YGa55qE6I+c44CC5omA5Lul77yM6L+H55Sf5pel5oiW6ICF5pyL5Y+L5p2l55qE5pe25YCZ77yM5oiR5Lmf5Lya5ZKM5aSn5a625LiA6LW35Y676aWt6aaG44CC5LiN6L+H5bmz5pe255qE6K+d77yM5oiR6L+Y5piv5oS/5oSP6Ieq5bex5YGa6aWt77yM5pei5YGl5bq35Y+I55yB6ZKx44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+        "file": "HSK3_L4_Test08.mp3",
+        "prompt_start_sec": 498.8,
+        "prompt_end_sec": 518.26,
+        "part_track_start_sec": 508.0,
+        "item_cue_sec": 508.0,
+        "next_cue_sec": 854.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你更喜欢自己在家做饭，还是去饭馆吃饭？为什么？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "请谈谈一个对你影响很大的人。",
+       "printed_stem": "5.",
+       "prompt_text": "请谈谈一个对你影响很大的人。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a+55oiR5b2x5ZON5pyA5aSn55qE5Lq65piv5oiR55qE6auY5Lit6ICB5biI4oCU4oCU5byg6ICB5biI44CC6auY5Lit55qE5pe25YCZ77yM5oiR55qE5oiQ57up5LiN5aSq5aW977yM5a+55a2m5Lmg5Lmf5rKh5pyJ5L+h5b+D44CC5byg6ICB5biI5Y+R546w5Lul5ZCO77yM5bm25rKh5pyJ5om56K+E5oiR77yM6ICM5piv57uP5bi45Zyo5LiL6K++5Lul5ZCO5biu5oiR5aSN5Lmg44CC5LuW5bi45bi45a+55oiR6K+077ya4oCc5Y+q6KaB5L2g5Yqq5Yqb77yM5bCx5LiA5a6a5Lya6LaK5p2l6LaK5aW944CC4oCd5Zyo5LuW55qE5biu5Yqp5LiL77yM5oiR55qE5oiQ57up5oWi5oWi5o+Q6auY5LqG77yM5pyA5ZCO6ICD5LiK5LqG55CG5oOz55qE5aSn5a2m44CC5pu06YeN6KaB55qE5piv77yM5LuW6K6p5oiR5piO55m95LqG77yM6YGH5Yiw5Zuw6Zq+55qE5pe25YCZ5LiN6KaB5pS+5byD44CC546w5Zyo5oiR5Lmf5oiQ5LqG5LiA5ZCN6ICB5biI77yM5oiR5Lmf5YOP5LuW5LiA5qC377yM6ICQ5b+D5Zyw5biu5Yqp5q+P5LiA5Liq5a2m55Sf44CC5oiR6Z2e5bi45oSf6LCi5byg6ICB5biI77yM5piv5LuW5pS55Y+Y5LqG5oiR55qE55Sf5rS744CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test08.mp3",
+        "file": "HSK3_L4_Test08.mp3",
+        "prompt_start_sec": 854.1,
+        "prompt_end_sec": 862.16,
+        "part_track_start_sec": 854.1,
+        "item_cue_sec": 854.1,
+        "next_cue_sec": 1201.92,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "请谈谈一个对你影响很大的人。"
+      }
+     ],
+     "audio_start_sec": 498.8
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

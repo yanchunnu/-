@@ -58,6 +58,17 @@
     return "exams/hsk" + level + "/" + padSet(set) + "/exam.json";
   }
 
+  function oralPath(level, set) {
+    return "exams/oral/hsk" + level + "/" + padSet(set) + "/oral.json";
+  }
+
+  function findOralCatalogEntry(catalog, level, set) {
+    const rows = (catalog && (catalog.oral_exams || catalog.exams)) || [];
+    return rows.find(function (row) {
+      return Number(row.level) === Number(level) && Number(row.set) === Number(set);
+    }) || null;
+  }
+
   function imageUrl(entry, rel) {
     if (!rel) return "";
     if (/^https?:/i.test(rel)) return rel;
@@ -92,6 +103,29 @@
     return loadJson("exams/catalog.json");
   }
 
+  async function loadOralCatalog() {
+    return loadJson("exams/oral/catalog.json");
+  }
+
+  async function loadOralExam(level, set, catalog) {
+    const cat = catalog || await loadOralCatalog();
+    const entry = findOralCatalogEntry(cat, level, set);
+    const path = entry ? entry.path : oralPath(level, set);
+    const raw = await loadJson(path);
+    return {
+      catalog: cat,
+      entry: entry || {
+        level: Number(level),
+        set: Number(set),
+        path: path,
+        image_base: "exams/oral/hsk" + level + "/" + padSet(set) + "/",
+        title: raw.title
+      },
+      raw: raw,
+      exam: revealExam(raw)
+    };
+  }
+
   async function loadExam(level, set, catalog) {
     const cat = catalog || await loadCatalog();
     const entry = findCatalogEntry(cat, level, set);
@@ -116,13 +150,17 @@
     revealExam: revealExam,
     flattenItems: flattenItems,
     findCatalogEntry: findCatalogEntry,
+    findOralCatalogEntry: findOralCatalogEntry,
     examPath: examPath,
+    oralPath: oralPath,
     imageUrl: imageUrl,
     audioSrc: audioSrc,
     trackByRole: trackByRole,
     parseMinutes: parseMinutes,
     loadCatalog: loadCatalog,
-    loadExam: loadExam
+    loadOralCatalog: loadOralCatalog,
+    loadExam: loadExam,
+    loadOralExam: loadOralExam
   };
 
   root.HskExamData = api;

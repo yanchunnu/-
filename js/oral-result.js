@@ -40,7 +40,7 @@
     const params = new URLSearchParams(location.search);
     const level = Number(params.get("level") || 4);
     const set = Number(params.get("set") || 1);
-    const packed = await Data.loadExam(level, set);
+    const packed = await Data.loadOralExam(level, set);
     const saved = Store.loadOralResult(level, set);
     if (!saved) {
       root.innerHTML = "<div class='card result-card'><h1>没有找到口试结果</h1><p>请先完成口试。</p><p><a href='oral.html?level=" + level + "&set=" + set + "'>返回口试</a></p></div>";
@@ -88,7 +88,12 @@
         left.appendChild(none);
       }
       const right = document.createElement("div");
-      right.innerHTML = "<strong>参考答案</strong><p>" + ((item.model_answers || []).map(escapeHtml).join("<br>")) + "</p>";
+      let rightHtml = "";
+      if (item.transcript && item.transcript.length) {
+        rightHtml += "<strong>听力原文</strong><p>" + item.transcript.map(escapeHtml).join("<br>") + "</p>";
+      }
+      rightHtml += "<strong>参考答案</strong><p>" + ((item.model_answers || []).map(escapeHtml).join("<br>")) + "</p>";
+      right.innerHTML = rightHtml;
       cols.appendChild(left);
       cols.appendChild(right);
       block.appendChild(cols);
