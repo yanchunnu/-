@@ -1,0 +1,282 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 6,
+ "set": 4,
+ "level_name": "六级",
+ "set_name": "第四套",
+ "title": "HSK 3.0 六级 口语 模拟试题（四）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+  "duration_sec": 1409.6,
+  "meta_seconds": 1409.6,
+  "tracks": [
+   {
+    "file": "HSK3_L6_Test04.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+    "role": "口语",
+    "duration_sec": 1409.6,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（六级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "按照中国传统的日历，每年五月初五是端午节。关于这个节日是怎么来的，流传最广的说法和古代诗人屈原有关。据说屈原非常热爱自己的国家，可是他的建议一再不被国王接受。后来国家被打败了，他十分痛苦，就在五月初五这一天跳进了江里。当地百姓划着船去找他，还把米饭包好扔进江里，希望鱼不要伤害他的身体。后来，划船比赛、吃粽子就渐渐成了端午节的习俗。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "按照中国传统的日历，每年五月初五是端午节。关于这个节日是怎么来的，流传最广的说法和古代诗人屈原有关。据说屈原非常热爱自己的国家，可是他的建议一再不被国王接受。后来国家被打败了，他十分痛苦，就在五月初五这一天跳进了江里。当地百姓划着船去找他，还把米饭包好扔进江里，希望鱼不要伤害他的身体。后来，划船比赛、吃粽子就渐渐成了端午节的习俗。"
+       ],
+       "model_answers": [
+        "b64:5q+P5bm05LqU5pyI5Yid5LqU5piv56uv5Y2I6IqC77yM5LiA6Iis6K6k5Li65ZKM6K+X5Lq65bGI5Y6f5pyJ5YWz44CC5bGI5Y6f54Ot54ix5Zu95a6277yM5L2G5LuW55qE5bu66K6u5oC75LiN6KKr5o6l5Y+X77yM5Zu95a626KKr5omT6LSl5ZCO77yM5LuW5Zyo6L+Z5LiA5aSp6Lez6L+b5LqG5rGf6YeM44CC55m+5aeT5YiS6Ii55om+5LuW77yM5oqK57Gz6aWt5YyF5aW95omU6L+b5rGf6YeM5L+d5oqk5LuW55qE6Lqr5L2T44CC5ZCO5p2l5YiS6Ii55q+U6LWb44CB5ZCD57K95a2Q5bCx5oiQ5LqG56uv5Y2I6IqC55qE5Lmg5L+X44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+        "file": "HSK3_L6_Test04.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 100.71,
+        "part_track_start_sec": 63.2,
+        "item_cue_sec": 63.2,
+        "next_cue_sec": 191.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "很多人觉得汉字难学，其实大部分汉字是有规律的。一个汉字常常由两部分组成：一部分表示意思，另一部分表示读音。比如“河”“湖”“海”的左边都是“水”的意思，所以这些字大都跟水有关。再比如“妈”，左边的“女”表示意思，右边的“马”则表示读音。据统计，常用汉字中大约百分之八十都是用这种方法造出来的。因此，学汉字的时候，只要掌握了这个规律，记起来就会容易得多。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "很多人觉得汉字难学，其实大部分汉字是有规律的。一个汉字常常由两部分组成：一部分表示意思，另一部分表示读音。比如“河”“湖”“海”的左边都是“水”的意思，所以这些字大都跟水有关。再比如“妈”，左边的“女”表示意思，右边的“马”则表示读音。据统计，常用汉字中大约百分之八十都是用这种方法造出来的。因此，学汉字的时候，只要掌握了这个规律，记起来就会容易得多。"
+       ],
+       "model_answers": [
+        "b64:5b6I5aSa5Lq66KeJ5b6X5rGJ5a2X6Zq+5a2m77yM5YW25a6e5aSn6YOo5YiG5rGJ5a2X5pyJ6KeE5b6L77ya5LiA6YOo5YiG6KGo56S65oSP5oCd77yM5LiA6YOo5YiG6KGo56S66K+76Z+z44CC5q+U5aaC4oCc5rKz4oCd4oCc5rmW4oCd4oCc5rW34oCd55qE5bem6L656KGo56S65rC077yM6YO96Lef5rC05pyJ5YWz77yb4oCc5aaI4oCd55qE4oCc5aWz4oCd6KGo56S65oSP5oCd77yM4oCc6ams4oCd6KGo56S66K+76Z+z44CC5bi455So5rGJ5a2X5Lit5aSn57qm55m+5YiG5LmL5YWr5Y2B5piv6L+Z5qC36YCg5Ye65p2l55qE77yM5o6M5o+h5LqG6L+Z5Liq6KeE5b6L77yM6K6w5rGJ5a2X5bCx5a655piT5aSa5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+        "file": "HSK3_L6_Test04.mp3",
+        "prompt_start_sec": 191.1,
+        "prompt_end_sec": 228.65,
+        "part_track_start_sec": 191.1,
+        "item_cue_sec": 191.1,
+        "next_cue_sec": 331.6,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据这组图片说一段话。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据这组图片说一段话。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg",
+        "images/q3_panel4.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3",
+        "图4"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5bCP6auY6YCa6L+H6ZS754K85om+5Zue5YGl5bq355qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bCP6auY5piv5LiA5ZCN56iL5bqP5ZGY77yM5q+P5aSp5LiA5Z2Q5bCx5piv5Y2B5Yeg5Liq5bCP5pe277yM5LiL54+t5Lul5ZCO5Lmf5b6I5bCR6L+Q5Yqo44CC5pe26Ze05LiA6ZW/77yM5LuW55qE6IWw5bi45bi455a85b6X5Y+X5LiN5LqG77yM6L+e5pma5LiK552h6KeJ6YO95Y+X5Yiw5LqG5b2x5ZON44CC56ys5LqM5byg5Zu+6YeM77yM5LuW5aW95LiN5a655piT5oq95Ye65pe26Ze05Y675LqG5Yy76Zmi44CC5Yy755Sf5qOA5p+l5Lul5ZCO5ZGK6K+J5LuW77yM6L+Z5piv6ZW/5pyf5Z2Q552A5LiN5Yqo6YCg5oiQ55qE44CC5Yy755Sf6K+077yM5ZCD6I2v5Y+q6IO95pqC5pe25YeP6L2755a855eb77yM6Zmk6Z2e5pS55Y+Y55Sf5rS75Lmg5oOv77yM5ZCm5YiZ6Zeu6aKY6L+Y5Lya5LiA5YaN5Ye6546w44CC56ys5LiJ5byg5Zu+6YeM77yM5bCP6auY5ZCs5LqG5Yy755Sf55qE5bu66K6u77yM5q+P5aSp5pep5LiK5o+Q5YmN5LiA5Liq5bCP5pe26LW35bqK77yM5Yiw5YWs5Zut6Lef5Yeg5L2N6ICB5Lq65a2m5LiA5aWX5Lyg57uf55qE5YGl6Lqr5Yqo5L2c44CC5Yia5byA5aeL77yM5LuW55qE5Yqo5L2c5Y+I5oWi5Y+I5LiN6Ieq54S277yM5bem5LiA5Liq6ZSZ6K+v5Y+z5LiA5Liq6ZSZ6K+v77yM6ICB5Lq65Lus55yL5LqG5LiN56aB56yR5LqG6LW35p2l44CC5LiN6L+H5LuW5bm25rKh5pyJ5pS+5byD77yM6ICB5Lq65Lus5Lmf6ICQ5b+D5Zyw5LiA6YGN5Y+I5LiA6YGN5Zyw5pWZ5LuW44CC56ys5Zub5byg5Zu+6YeM77yM5Yeg5Liq5pyI6L+H5Y675LqG77yM5bCP6auY55qE6IWw5LiN55a85LqG77yM57K+56We5Lmf5q+U5Lul5YmN5aW95aSa5LqG44CC546w5Zyo77yM5q+P5aSp5Lit5Y2I5LyR5oGv55qE5pe25YCZ77yM5LuW6L+Y5Lya5bim552A5ZCM5LqL5Lus5LiA5ZCM5Zyo5YWs5Y+45qW86aG255qE6Iqx5Zut6YeM5YGa6L+Z5aWX5Yqo5L2c44CC5ZCM5LqL5Lus6K+077yM6Ieq5LuO6Lef552A5LuW6ZS754K877yM5aSn5a625LiL5Y2I5LiK54+t5pe25Lmf5rKh6YKj5LmI57Sv5LqG44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM5YGl5bq35piv5LiA5YiH55qE5Z+656GA77yM5bel5L2c5YaN5b+Z5Lmf6KaB57uZ6Lqr5L2T55WZ5Ye65pe26Ze044CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+        "file": "HSK3_L6_Test04.mp3",
+        "prompt_start_sec": 319.0,
+        "prompt_end_sec": 339.36,
+        "part_track_start_sec": 331.6,
+        "item_cue_sec": 331.6,
+        "next_cue_sec": 654.4,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 319.0
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为一个好的领导应该具备哪些能力？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为一个好的领导应该具备哪些能力？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5LiA5Liq5aW955qE6aKG5a+85pyq5b+F5piv6IO95Yqb5pyA5by655qE5Lq677yM6ICM5piv6IO96K6p5pW05Liq5Zui6Zif5Y+R5oyl5Ye65pyA5aSn5Yqb6YeP55qE5Lq644CC5YW35L2T5p2l6K+077yM5oiR6KeJ5b6X5Lul5LiL5Yeg56eN6IO95Yqb5piv6Z2e5bi46YeN6KaB55qE44CC56ys5LiA5piv5Yik5pat6IO95Yqb44CC6Z2i5a+55aSN5p2C55qE5oOF5Ya177yM6aKG5a+86KaB6IO955yL5riF6Zeu6aKY55qE5YWz6ZSu77yM5Y+K5pe25YGa5Ye65q2j56Gu55qE5Yaz5a6a44CC6KaB5piv6aKG5a+86YGH5Yiw5LqL5oOF5oC75piv5ou/5LiN5a6a5Li75oSP77yM5pW05Liq5Zui6Zif5bCx5Lya5aSx5Y675pa55ZCR44CC56ys5LqM5piv5rKf6YCa6IO95Yqb44CC5aW955qE6aKG5a+85Lya6K6k55yf5ZCs5Y+W5ZGY5bel55qE5oSP6KeB77yM6ICM5LiN5piv5LuA5LmI5LqL6YO95Y+q5oyJ6Ieq5bex55qE5oOz5rOV5p2l44CC5oiR5Lul5YmN55qE5LiA5L2N57uP55CG5bCx5piv6L+Z5qC377yM5q+P5qyh5byA5Lya5YmN77yM5aW56YO95Lya54m55oSP6Zeu6Zeu5paw5ZGY5bel55qE5oOz5rOV77yM5omA5Lul5aSn5a626YO95b6I5oS/5oSP6Lef5aW56K+055yf6K+d44CC56ys5LiJ5piv55So5Lq655qE6IO95Yqb44CC5q+P5Liq5Lq655qE54m554K55LiN5ZCM77yM6aKG5a+86KaB5ZaE5LqO5Y+R546w5ZGY5bel55qE6ZW/5aSE77yM5oqK5ZCI6YCC55qE5Lq65pS+5Yiw5ZCI6YCC55qE5L2N572u5LiK44CC56ys5Zub77yM5aW955qE6aKG5a+86L+Y6KaB57uZ5aSn5a625YGa5qac5qC377yM6KaB5rGC5ZGY5bel5YGa5Yiw55qE77yM6Ieq5bex6aaW5YWI6KaB5YGa5Yiw44CC6Iez5LqO5LiT5Lia55+l6K+G77yM5b2T54S25Lmf5b6I6YeN6KaB77yM5L2G6L+Z5Lqb5Y+v5Lul5Zyo5bel5L2c5Lit5oWi5oWi56ev57Sv44CC5oC75LmL77yM5LiA5Liq5aW955qE6aKG5a+85pei6KaB5Lya5YGa5LqL77yM5pu06KaB5Lya5bim5Lq644CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+        "file": "HSK3_L6_Test04.mp3",
+        "prompt_start_sec": 645.2,
+        "prompt_end_sec": 663.2,
+        "part_track_start_sec": 654.4,
+        "item_cue_sec": 654.4,
+        "next_cue_sec": 1029.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为一个好的领导应该具备哪些能力？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“金钱买不到幸福”，你赞成这个观点吗？请说明理由。",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“金钱买不到幸福”，你赞成这个观点吗？请说明理由。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a+55LqO6L+Z5Liq6KeC54K577yM5oiR5Z+65pys6LWe5oiQ77yM5L2G5Lmf5oOz5YGa5LiA54K56KGl5YWF44CC5LiA5pa56Z2i77yM6ZKx56Gu5a6e5b6I6YeN6KaB44CC5rKh5pyJ6ZKx77yM5ZCD6aWt44CB55yL55eF44CB5a2p5a2Q5LiK5a2m6YO95Lya5oiQ6Zeu6aKY77yM5Lq65b6I6Zq+5oSf5Yiw5bm456aP44CC5omA5Lul6K+077yM5LiA5a6a55qE57uP5rWO5Z+656GA5piv5bm456aP55qE5YmN5o+Q44CC5L2G5Y+m5LiA5pa56Z2i77yM6ZKx5aSa5bm25LiN562J5LqO5bm456aP44CC5pyJ56CU56m25Y+R546w77yM5b2T5pS25YWl6L6+5Yiw5LiA5a6a5rC05bmz5Lul5ZCO77yM6ZKx5YaN5aSa77yM5Lq655qE5bm456aP5oSf5Lmf5pyq5b+F5Lya6Lef552A5aKe5Yqg44CC5Zug5Li655yf5q2j6K6p5Lq65bm456aP55qE5Lic6KW/77yM5q+U5aaC5YGl5bq355qE6Lqr5L2T44CB5a625Lq655qE54ix44CB55yf5q2j55qE5pyL5Y+L77yM6YO95piv55So6ZKx5Lmw5LiN5p2l55qE44CC5oiR6K6k6K+G5LiA5L2N6ICB5p2/77yM5LuW55qE5YWs5Y+46LaK5YGa6LaK5aSn77yM5Y+v5LuW5b+Z5b6X5LiA5bm05Yiw5aS06YO96aG+5LiN5LiK5a6277yM5ZCO5p2l5ZKM5a625Lq655qE5YWz57O75Y+Y5b6X6Z2e5bi457Sn5byg44CC5LuW6Ieq5bex5Lmf6K+077yM6YKj5Yeg5bm05piv5LuW6LWa6ZKx5pyA5aSa55qE5pe25YCZ77yM5Y205piv5LuW5pyA5LiN5b+r5LmQ55qE5pe25YCZ44CC5Zug5q2k5oiR6K6k5Li677yM6ZKx6IO96K6p55Sf5rS75pu06IiS5pyN77yM5L2G5bm456aP5pu05aSa5Zyw5p2l6Ieq5YaF5b+D55qE5bmz6Z2Z5ZKM5Lq65LiO5Lq65LmL6Ze055qE5oSf5oOF44CC5oiR5Lus5bqU6K+l5Yqq5Yqb6LWa6ZKx77yM5L2G5LiN6IO96KKr6ZKx5o6n5Yi277yM5pu05LiN6IO95Li65LqG6ZKx5aSx5Y676YKj5Lqb5pu06YeN6KaB55qE5Lic6KW/44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test04.mp3",
+        "file": "HSK3_L6_Test04.mp3",
+        "prompt_start_sec": 1029.0,
+        "prompt_end_sec": 1039.88,
+        "part_track_start_sec": 1029.0,
+        "item_cue_sec": 1029.0,
+        "next_cue_sec": 1409.6,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“金钱买不到幸福”，你赞成这个观点吗？请说明理由。"
+      }
+     ],
+     "audio_start_sec": 645.2
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

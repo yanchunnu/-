@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 3,
+ "level_name": "五级",
+ "set_name": "第三套",
+ "title": "HSK 3.0 五级 口语 模拟试题（三）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+  "duration_sec": 1394.9,
+  "meta_seconds": 1394.9,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test03.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+    "role": "口语",
+    "duration_sec": 1394.9,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "从前，村里有两个年轻人负责从远处的河边挑水，按桶收钱。其中一个人每天挑得很辛苦，赚的钱也不少。另一个人却每天只挑半天水，剩下的时间都用来修一条到村子的水管。几年后，水管修好了，河水自动流进了村子，他再也不用挑水了；而第一个人却因为年纪大了，再也挑不动了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "从前，村里有两个年轻人负责从远处的河边挑水，按桶收钱。其中一个人每天挑得很辛苦，赚的钱也不少。另一个人却每天只挑半天水，剩下的时间都用来修一条到村子的水管。几年后，水管修好了，河水自动流进了村子，他再也不用挑水了；而第一个人却因为年纪大了，再也挑不动了。"
+       ],
+       "model_answers": [
+        "b64:5Lik5Liq5bm06L275Lq66Z2g5oyR5rC06LWa6ZKx44CC5LiA5Liq5Lq65LiA55u06L6b6Ium5Zyw5oyR5rC077yM5Y+m5LiA5Liq5Lq65Y206Iqx5pe26Ze05L+u5rC0566h44CC5Yeg5bm05ZCO5rC0566h5L+u5aW95LqG77yM5rC06Ieq5Yqo5rWB6L+b5p2R5a2Q77yM6ICM56ys5LiA5Liq5Lq65bm057qq5aSn5LqG77yM5oyR5LiN5Yqo5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+        "file": "HSK3_L5_Test03.mp3",
+        "prompt_start_sec": 50.8,
+        "prompt_end_sec": 93.45,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 183.8,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "近几年，越来越多的公司允许员工在家办公。对员工来说，这样可以节省上下班路上的时间，安排工作也更灵活。不过，在家办公也有缺点。一些人反映，在家里工作时注意力不容易集中，和同事交流也不够方便。因此，不少公司选择了一种新的办法：每周在公司上三天班，在家工作两天。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "近几年，越来越多的公司允许员工在家办公。对员工来说，这样可以节省上下班路上的时间，安排工作也更灵活。不过，在家办公也有缺点。一些人反映，在家里工作时注意力不容易集中，和同事交流也不够方便。因此，不少公司选择了一种新的办法：每周在公司上三天班，在家工作两天。"
+       ],
+       "model_answers": [
+        "b64:546w5Zyo5b6I5aSa5YWs5Y+45YWB6K645ZGY5bel5Zyo5a625Yqe5YWs77yM6L+Z5qC36IO96IqC55yB5pe26Ze077yM5Lmf5pu054G15rS777yM5L2G5piv5LiN5a655piT6ZuG5Lit5rOo5oSP5Yqb77yM5Lqk5rWB5Lmf5LiN5pa55L6/77yM5omA5Lul5LiN5bCR5YWs5Y+46YeH55So5q+P5ZGo5LiJ5aSp5Zyo5YWs5Y+444CB5Lik5aSp5Zyo5a6255qE5Yqe5rOV44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+        "file": "HSK3_L5_Test03.mp3",
+        "prompt_start_sec": 183.8,
+        "prompt_end_sec": 213.71,
+        "part_track_start_sec": 183.8,
+        "item_cue_sec": 183.8,
+        "next_cue_sec": 312.4,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.8
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5Zy65Z+O5biC6ZW/6LeR5q+U6LWb5Lit5Y+R55Sf55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5q+U6LWb5byA5aeL5LqG77yM5Yeg5Y2D5ZCN6YCJ5omL5rK/552A6KGX6YGT5ZCR5YmN6LeR77yM5bCP6Zuo5Lmf5Zyo5YW25Lit44CC5Li65LqG6L+Z5qyh5q+U6LWb77yM5aW55bey57uP6K6t57uD5LqG5pW05pW05Y2K5bm077yM55uu5qCH5piv6LeR6L+b5YmN5LiA55m+5ZCN44CC56ys5LqM5byg5Zu+6YeM77yM6LeR5Yiw56ys5LiJ5Y2B5YWs6YeM55qE5pe25YCZ77yM5aW55YmN6Z2i55qE5LiA5L2N6YCJ5omL56qB54S25pGU5YCS5LqG77yM5oqx552A6IW/77yM6KGo5oOF5Y2B5YiG55eb6Ium44CC5b6I5aSa5Lq65LuO5LuW6Lqr6L656LeR5LqG6L+H5Y6777yM5bCP6Zuo54q56LGr5LqG5LiA5LiL77yM6L+Y5piv5YGc5LiL5p2l5oqK5LuW5om25LqG6LW35p2l44CC5aW555+l6YGT77yM6L+Z5qC35LiA5p2l77yM6Ieq5bex5b6I5Y+v6IO95a6M5oiQ5LiN5LqG5Y6f5p2l55qE55uu5qCH5LqG44CC56ys5LiJ5byg5Zu+6YeM77yM5bCP6Zuo6Zmq552A6YKj5L2N6YCJ5omL77yM5LiA6L656byT5Yqx5LuW77yM5LiA6L655oWi5oWi5Zyw5ZCR5YmN6LeR44CC5pyA5ZCO77yM5Lik5Liq5Lq65LqS55u45om2552A6LeR5a6M5LqG5q+U6LWb77yM5ZGo5Zu055qE6KeC5LyX54Ot54OI5Zyw6byT6LW35o6M5p2l44CC6Jm954S25bCP6Zuo55qE5oiQ57up5q+U6aKE6K6h5pma5LqG5bCG6L+R5LiA5Liq5bCP5pe277yM5L2G5aW56KeJ5b6X6L+Z5piv6Ieq5bex6LeR5b6X5pyA5pyJ5oSP5LmJ55qE5LiA5qyh44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM5q+U6LWb55qE5oSP5LmJ5LiN5LuF5Zyo5LqO6L6T6LWi77yM5pu05Zyo5LqO5LqS55u45biu5Yqp55qE57K+56We44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+        "file": "HSK3_L5_Test03.mp3",
+        "prompt_start_sec": 304.1,
+        "prompt_end_sec": 321.16,
+        "part_track_start_sec": 312.4,
+        "item_cue_sec": 312.4,
+        "next_cue_sec": 636.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 304.1
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为机器人的发展会给人们的工作带来什么影响？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为机器人的发展会给人们的工作带来什么影响？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5py65Zmo5Lq655qE5Y+R5bGV5a+55Lq65Lus55qE5bel5L2c5p2l6K+077yM5pei5piv5oyR5oiY77yM5Lmf5piv5py65Lya44CC6aaW5YWI77yM5py65Zmo5Lq65Y+v5Lul5Luj5pu/5Lq65YGa5b6I5aSa6YeN5aSN44CB566A5Y2V55qE5bel5L2c77yM5q+U5aaC57uf6K6h5pWw5o2u44CB5Zue562U6aG+5a6i55qE5bi46KeB6Zeu6aKY562J44CC6L+Z5qC35LiA5p2l77yM5bel5L2c5pWI546H5aSn5aSn5o+Q6auY5LqG77yM5Lq65Lus5Lmf5Y+v5Lul5oqK57K+5Yqb5pS+5Zyo5pu05pyJ5Yib6YCg5oCn55qE5LqL5oOF5LiK44CC5YW25qyh77yM5py65Zmo5Lq66L+Y6IO95biu5Yqp5Lq65Lus5a6M5oiQ5LiA5Lqb5Y2x6Zmp55qE5bel5L2c77yM5q+U5aaC5Zyo6auY5rip5oiW6ICF5rex5rW355qE546v5aKD5LiL5bel5L2c77yM5LuO6ICM5YeP5bCR5LqL5pWF44CC5L2G5piv77yM5py65Zmo5Lq65Lmf57uZ5LiA5Lqb5Lq65bim5p2l5LqG5Y6L5Yqb44CC5LiA5Lqb5bel5L2c5Y+v6IO95Lya5raI5aSx77yM5aaC5p6c5ZGY5bel5LiN5Y+K5pe25a2m5Lmg5paw55qE5oqA5pyv77yM5bCx5b6I5Y+v6IO95aSx5Lia44CC5Y+m5aSW77yM5pyJ55qE5Lq65YGa5LuA5LmI6YO96L+H5LqO6Z2g5py65Zmo5Lq677yM6Ieq5bex5oCd6ICD5ZKM6Kej5Yaz6Zeu6aKY55qE6IO95Yqb5Y+N6ICM5LiL6ZmN5LqG44CC6Z2i5a+56L+Z56eN5Y+Y5YyW77yM5oiR6KeJ5b6X5pyA6YeN6KaB55qE5piv5L+d5oyB5a2m5Lmg55qE5Lmg5oOv77yM5LiN5pat5o+Q6auY6Ieq5bex55qE57u85ZCI6IO95Yqb44CC5ZCM5pe277yM5a2m5qCh5ZKM5YWs5Y+45Lmf5bqU6K+l5o+Q5L6b5pu05aSa55qE5Z+56K6t5py65Lya77yM5biu5Yqp5Lq65Lus6YCC5bqU5paw55qE5bel5L2c5pa55byP44CC5oC75LmL77yM5py65Zmo5Lq65Y+q5piv5LiA56eN5bel5YW377yM5Y+q6KaB5oiR5Lus5ZaE5LqO5Yip55So5a6D77yM5a6D5bCx6IO96K6p5oiR5Lus55qE5bel5L2c5Y+Y5b6X5pu06L275p2+44CB5pu05pyJ5Lu35YC844CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+        "file": "HSK3_L5_Test03.mp3",
+        "prompt_start_sec": 627.0,
+        "prompt_end_sec": 646.1,
+        "part_track_start_sec": 636.2,
+        "item_cue_sec": 636.2,
+        "next_cue_sec": 1011.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为机器人的发展会给人们的工作带来什么影响？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "中国有句话说：“读万卷书，行万里路。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "中国有句话说：“读万卷书，行万里路。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5LiA5Liq5Lq65pei6KaB5aSa6K+75Lmm77yM5Lmf6KaB5aSa5Ye65Y676LWw6LWw77yM5Lqy6Ieq5Y6755yL55yL5aSW6Z2i55qE5LiW55WM44CC5oiR6K6k5Li677yM6K+75Lmm5ZKM5peF6KGM5piv5Lik56eN5LiN5ZCM55qE5a2m5Lmg5pa55byP77yM5a6D5Lus5LmL6Ze05piv5LqS55u46KGl5YWF55qE5YWz57O744CC6K+75Lmm5Y+v5Lul6K6p5oiR5Lus5Zyo5b6I55+t55qE5pe26Ze06YeM5LqG6Kej5YmN5Lq655qE57uP6aqM5ZKM5pm65oWn77yM5Liw5a+M5oiR5Lus55qE55+l6K+G44CC5L2G5piv77yM5Lmm5LiK55qE55+l6K+G5q+V56uf5piv5Yir5Lq655qE77yM5Y+q5pyJ6Ieq5bex57uP5Y6G6L+H77yM5omN6IO955yf5q2j55CG6Kej44CC5q+U5aaC77yM5oiR5LiK5Lit5a2m55qE5pe25YCZ5Zyo6K++5pys5LiK5a2m6L+H5LiN5bCR5YWz5LqO6ZW/5Z+O55qE5paH56ug77yM5Y+v5piv5Y2w6LGh5bm25LiN5rex44CC55u05Yiw5aSn5a2m5q+V5Lia6YKj5bm077yM5oiR5Lqy6Ieq54is5LiK5LqG6ZW/5Z+O77yM55yL5Yiw5a6D5Zyo576k5bGx5LmL6Ze05LiA55u06YCa5ZCR6L+c5aSE77yM5omN55yf5q2j5oSf5Y+X5Yiw5LqG5a6D55qE5Lyf5aSn44CC5Y+N6L+H5p2l6K+077yM5aaC5p6c5Y+q5peF6KGM5LiN6K+75Lmm77yM6YKj5LmI55yL5Yiw55qE5b6A5b6A5Y+q5piv6KGo6Z2i55qE6aOO5pmv44CC5pyJ5LqG55+l6K+G55qE5YeG5aSH77yM5peF6KGM55qE5pe25YCZ5oiR5Lus5omN6IO955yL5oeC5LiA5Liq5Zyw5pa555qE5Y6G5Y+y5ZKM5paH5YyW44CC5omA5Lul5oiR6KeJ5b6X77yM6K+75Lmm6K6p5peF6KGM5pu05pyJ5rex5bqm77yM5peF6KGM5Y+I6K6p5Lmm5LiK55qE55+l6K+G5Y+Y5b6X5pu05Yqg55Sf5Yqo44CC5Zyo5LuK5aSp6L+Z5Liq5pe25Luj77yM5oiR5Lus5pu05bqU6K+l5oqK6K+75Lmm5ZKM5a6e6Le157uT5ZCI6LW35p2l77yM5YGa5LiA5Liq5pei5pyJ55+l6K+G5Y+I5pyJ57uP6aqM55qE5Lq644CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test03.mp3",
+        "file": "HSK3_L5_Test03.mp3",
+        "prompt_start_sec": 1011.9,
+        "prompt_end_sec": 1025.16,
+        "part_track_start_sec": 1011.9,
+        "item_cue_sec": 1011.9,
+        "next_cue_sec": 1394.9,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "中国有句话说：“读万卷书，行万里路。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 627.0
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

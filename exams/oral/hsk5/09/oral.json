@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 9,
+ "level_name": "五级",
+ "set_name": "第九套",
+ "title": "HSK 3.0 五级 口语 模拟试题（九）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+  "duration_sec": 1396.06,
+  "meta_seconds": 1396.1,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test09.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+    "role": "口语",
+    "duration_sec": 1396.06,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "一个年轻人总是抱怨生活太苦。一天，他的老师让他把一把盐放进一杯水里，然后喝一口。年轻人难受地说：“太咸了！”老师又带他来到湖边，把同样多的盐放进湖里，让他再尝一尝。这次，他一点儿也没觉得咸。老师说：“生活中的痛苦就像这把盐，如果你的心像湖一样宽，痛苦就不会那么明显了。”",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "一个年轻人总是抱怨生活太苦。一天，他的老师让他把一把盐放进一杯水里，然后喝一口。年轻人难受地说：“太咸了！”老师又带他来到湖边，把同样多的盐放进湖里，让他再尝一尝。这次，他一点儿也没觉得咸。老师说：“生活中的痛苦就像这把盐，如果你的心像湖一样宽，痛苦就不会那么明显了。”"
+       ],
+       "model_answers": [
+        "b64:5LiA5Liq5bm06L275Lq65oC75oqx5oCo55Sf5rS76Ium44CC6ICB5biI6K6p5LuW5oqK5LiA5oqK55uQ5pS+6L+b5LiA5p2v5rC06YeM5Zad77yM5LuW6KeJ5b6X5aSq5ZK477yb5Y+I5oqK5ZCM5qC35aSa55qE55uQ5pS+6L+b5rmW6YeM77yM5LuW5YaN5bCd5bCx5LiN5ZK45LqG44CC6ICB5biI6K+077yM55eb6Ium5bCx5YOP55uQ77yM5b+D5YOP5rmW5LiA5qC35a6977yM55eb6Ium5bCx5LiN5piO5pi+5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+        "file": "HSK3_L5_Test09.mp3",
+        "prompt_start_sec": 50.7,
+        "prompt_end_sec": 93.85,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 184.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "为了满足人们的需要，不少博物馆从今年夏天开始，在周末晚上开放到九点。以前，很多上班的人工作日没有时间，周末白天人又太多，很难好好参观。晚上开放以后，他们下班后就能来看展览。博物馆还在晚上举办讲座和音乐活动，受到了年轻人的欢迎。据统计，晚上的参观人数已经占到全天的三分之一。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "为了满足人们的需要，不少博物馆从今年夏天开始，在周末晚上开放到九点。以前，很多上班的人工作日没有时间，周末白天人又太多，很难好好参观。晚上开放以后，他们下班后就能来看展览。博物馆还在晚上举办讲座和音乐活动，受到了年轻人的欢迎。据统计，晚上的参观人数已经占到全天的三分之一。"
+       ],
+       "model_answers": [
+        "b64:5b6I5aSa5Y2a54mp6aaG5LuO5LuK5bm05aSP5aSp5byA5aeL5ZGo5pyr5pma5LiK5byA5pS+5Yiw5Lmd54K544CC5Lul5YmN5LiK54+t55qE5Lq65b6I6Zq+5Y675Y+C6KeC77yM546w5Zyo5LiL54+t5ZCO5bCx6IO95Y6777yM5pma5LiK6L+Y5pyJ6K6y5bqn5ZKM6Z+z5LmQ5rS75Yqo44CC5o2u57uf6K6h77yM5pma5LiK55qE5Y+C6KeC5Lq65pWw5bey57uP5Y2g5YWo5aSp55qE5LiJ5YiG5LmL5LiA44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+        "file": "HSK3_L5_Test09.mp3",
+        "prompt_start_sec": 184.2,
+        "prompt_end_sec": 214.75,
+        "part_track_start_sec": 184.2,
+        "item_cue_sec": 184.2,
+        "next_cue_sec": 313.4,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.7
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5Liq5bCP55S35a2p5a2m5ri45rOz55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5pqR5YGH55qE5pe25YCZ77yM5aaI5aaI57uZ5bCP5Yab5oql5ZCN5Y+C5Yqg5LqG5LiA5Liq5ri45rOz54+t44CC5Y+v5piv5LuW54m55Yir5oCV5rC077yM55yL5Yiw5Yir55qE5a2p5a2Q6YO95Zyo5rC06YeM5ri45p2l5ri45Y6777yM5LuW5Y2056uZ5Zyo5peB6L6577yM5LiL5Y675Lmf5LiN5piv77yM5LiN5LiL5Y675Lmf5LiN5piv44CC56ys5LqM5byg5Zu+6YeM77yM5pWZ57uD5rKh5pyJ5om56K+E5LuW77yM6ICM5piv5YWI5LiL5Yiw5rC06YeM77yM5ouJ552A5LuW55qE5omL77yM6K6p5LuW5oWi5oWi5Zyw6YCC5bqU44CC5aW55LiA6L656byT5Yqx5LuW77yM5LiA6L655pWZ5LuW5oCO5qC355So6IW/5ZKM5omL6YWN5ZCI44CC5Yia5byA5aeL77yM5bCP5Yab5Zad5LqG5aW95Yeg5Y+j5rC077yM5oCl5b6X5beu54K55YS/5ZOt5Ye65p2l44CC5L2G5piv5pWZ57uD5LiA55u06ICQ5b+D5Zyw6Zmq552A5LuW77yM5ZGK6K+J5LuW5LiN6KaB552A5oCl44CC56ys5LiJ5byg5Zu+6YeM77yM5LiA5Liq5pyI5Lul5ZCO77yM5bCP5Yab5bey57uP6IO96Ieq5bex5LuO6L+Z5LiA6L655ri45Yiw6YKj5LiA6L655LqG44CC54i454i45aaI5aaI56uZ5Zyo5peB6L655Li65LuW6byT5o6M77yM5LuW6auY5YW05b6X5LiN5b6X5LqG44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM6Z2i5a+55a6z5oCV55qE5LqL5oOF77yM5Y+q6KaB5YuH5pWi5Zyw6K+V5LiA6K+V77yM5YaN5Yqg5LiK5Yir5Lq655qE6byT5Yqx77yM5bCx6IO95oWi5oWi5Zyw5YWL5pyN5a6D44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+        "file": "HSK3_L5_Test09.mp3",
+        "prompt_start_sec": 305.1,
+        "prompt_end_sec": 322.2,
+        "part_track_start_sec": 313.4,
+        "item_cue_sec": 313.4,
+        "next_cue_sec": 637.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 305.1
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "现在老年人越来越多，你认为社会和家庭应该为老人做些什么？",
+       "printed_stem": "4.",
+       "prompt_text": "现在老年人越来越多，你认为社会和家庭应该为老人做些什么？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:546w5Zyo77yM6ZqP552A55Sf5rS75rC05bmz55qE5o+Q6auY77yM5Lq65Lus5rS75b6X6LaK5p2l6LaK6ZW/77yM6ICB5Lq65Zyo5Lq65Y+j5Lit5Y2g55qE5q+U5L6L5Lmf6LaK5p2l6LaK6auY44CC5oiR6K6k5Li677yM54Wn6aG+5aW96ICB5Lq65pei5piv5a625bqt55qE6LSj5Lu777yM5Lmf5piv5pW05Liq56S+5Lya55qE6LSj5Lu744CC5LuO5a625bqt5p2l6K+077yM5a2Q5aWz5LiN6IO95Y+q57uZ54i25q+N6ZKx77yM5pu06KaB5YWz5b+D5LuW5Lus55qE5b+D5oOF44CC5b6I5aSa6ICB5Lq65pyA6ZyA6KaB55qE5LiN5piv6ZKx77yM6ICM5piv5pyJ5Lq66Zmq5LuW5Lus6K+06K+06K+d44CC5Y2z5L2/5bel5L2c5b6I5b+Z77yM5a2Q5aWz5Lmf5bqU6K+l57uP5bi45omT55S16K+d77yM5pyJ5pe26Ze05bCx5Zue5a6255yL55yL44CC5LuO56S+5Lya5p2l6K+077yM5pS/5bqc5bqU6K+l5aSa5bu65LiA5Lqb6YCC5ZCI6ICB5Lq655qE5rS75Yqo5Lit5b+D5ZKM5Yy76Zmi44CC5Y+m5aSW77yM56S+5Yy65Y+v5Lul5Li66ICB5Lq65o+Q5L6b5LiK6Zeo5pyN5Yqh77yM5q+U5aaC6YCB6aWt44CB5omT5omr5Y2r55Sf44CB5qOA5p+l6Lqr5L2T562J44CC5oiR5a626ZmE6L+R55qE56S+5Yy65bCx5Yqe5LqG5LiA5Liq6ICB5bm06aOf5aCC77yM6aWt6I+c5Y+I5L6/5a6c5Y+I5YGl5bq377yM5b6I5aSa6ICB5Lq65q+P5aSp6YO95Y676YKj5YS/5ZCD6aWt44CB6IGK5aSp44CC5q2k5aSW77yM56S+5Lya6L+Y5bqU6K+l57uZ6ICB5Lq65o+Q5L6b57un57ut5a2m5Lmg5ZKM5bel5L2c55qE5py65Lya77yM6K6p5LuW5Lus6KeJ5b6X6Ieq5bex5LuN54S25pyJ5Lu35YC844CC5oC75LmL77yM5Y+q5pyJ5a625bqt5ZKM56S+5Lya5LiA6LW35Yqq5Yqb77yM6ICB5Lq65Lus5omN6IO96L+H5LiK5bm456aP55qE6ICB5bm055Sf5rS744CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+        "file": "HSK3_L5_Test09.mp3",
+        "prompt_start_sec": 628.0,
+        "prompt_end_sec": 648.36,
+        "part_track_start_sec": 637.2,
+        "item_cue_sec": 637.2,
+        "next_cue_sec": 1014.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "现在老年人越来越多，你认为社会和家庭应该为老人做些什么？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "人们常说：“时间就是金钱。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "人们常说：“时间就是金钱。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5pe26Ze05ZKM6ZKx5LiA5qC35a6d6LS177yM5oiR5Lus5bqU6K+l54+N5oOc5pe26Ze044CC5oiR5ZCM5oSP6L+Z5Y+l6K+d55qE5oSP5oCd77yM5L2G5oiR6KeJ5b6X5pe26Ze05YW25a6e5q+U6ZKx5pu05a6d6LS144CC5Zug5Li66ZKx6Iqx5a6M5LqG6L+Y5Y+v5Lul5YaN6LWa77yM6ICM5pe26Ze05LiA5pem6L+H5Y675LqG77yM5bCx5rC46L+c5LiN5Lya5YaN5Zue5p2l44CC5ou/5oiR6Ieq5bex5p2l6K+077yM5LiK5aSn5a2m55qE5pe25YCZ77yM5oiR5bi45bi45oqK5pe26Ze05rWq6LS55Zyo546p5ri45oiP5LiK77yM5LiA546p5bCx5piv5LiA5Liq5pma5LiK44CC5Yiw5LqG5q+V5Lia55qE5pe25YCZ77yM5oiR5omN5Y+R546w5b6I5aSa5ZCM5a2m6YO96ICD5LqG5ZCE56eN6K+B5Lmm77yM6ICM5oiR5Y205LuA5LmI5Lmf5rKh5pyJ5YeG5aSH44CC6YKj5pe25YCZ5oiR6Z2e5bi45ZCO5oKU77yM5Y+v5piv5pe26Ze05bey57uP5Zue5LiN5p2l5LqG44CC5LuO6YKj5Lul5ZCO77yM5oiR5byA5aeL5YGa6K6h5YiS77yM5oqK5q+P5aSp6KaB5YGa55qE5LqL6YO95YaZ5LiL5p2l77yM5oyJ6aG65bqP5LiA5Lu25LiA5Lu25Zyw5a6M5oiQ44CC5LiN6L+H77yM54+N5oOc5pe26Ze05bm25LiN562J5LqO5q+P5YiG6ZKf6YO96KaB5bel5L2c44CC6YCC5b2T5Zyw5LyR5oGv44CB6Lef5a625Lq65Zyo5LiA6LW355qE5pe26Ze077yM5ZCM5qC35piv5pyJ5oSP5LmJ55qE44CC5omA5Lul5oiR6KeJ5b6X77yM54+N5oOc5pe26Ze055qE5YWz6ZSu5piv5oqK5pe26Ze055So5Zyo55yf5q2j6YeN6KaB55qE5LqL5oOF5LiK44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test09.mp3",
+        "file": "HSK3_L5_Test09.mp3",
+        "prompt_start_sec": 1014.2,
+        "prompt_end_sec": 1026.32,
+        "part_track_start_sec": 1014.2,
+        "item_cue_sec": 1014.2,
+        "next_cue_sec": 1396.06,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "人们常说：“时间就是金钱。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 628.0
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 6,
+ "level_name": "五级",
+ "set_name": "第六套",
+ "title": "HSK 3.0 五级 口语 模拟试题（六）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+  "duration_sec": 1393.65,
+  "meta_seconds": 1393.7,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test06.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+    "role": "口语",
+    "duration_sec": 1393.65,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "有一位年轻的画家画了一幅画，把它放在街上，请路过的人在画得不好的地方贴一张小纸条。第二天，画上到处都是纸条，他非常难过。老师让他再画一幅一样的，这次请大家在画得好的地方贴纸条。结果，画上也贴满了纸条。他这才明白，不管做什么，都不可能让所有的人满意。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "有一位年轻的画家画了一幅画，把它放在街上，请路过的人在画得不好的地方贴一张小纸条。第二天，画上到处都是纸条，他非常难过。老师让他再画一幅一样的，这次请大家在画得好的地方贴纸条。结果，画上也贴满了纸条。他这才明白，不管做什么，都不可能让所有的人满意。"
+       ],
+       "model_answers": [
+        "b64:5LiA5L2N55S75a626K+36Lev5Lq65Zyo5LuW55qE55S75LiK5LiN5aW955qE5Zyw5pa56LS057q45p2h77yM57uT5p6c5Yiw5aSE6YO95piv57q45p2h44CC6ICB5biI6K6p5LuW5YaN55S75LiA5bmF77yM6K+35aSn5a625Zyo5aW955qE5Zyw5pa56LS077yM57uT5p6c5Lmf6LS05ruh5LqG44CC5LuW6L+Z5omN5piO55m977yM5YGa5LuA5LmI6YO95LiN5Y+v6IO96K6p5omA5pyJ5Lq65ruh5oSP44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+        "file": "HSK3_L5_Test06.mp3",
+        "prompt_start_sec": 50.7,
+        "prompt_end_sec": 92.89,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 183.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "如今在中国，越来越多的人出门不带钱包，只带一部手机。买东西、坐地铁、看病，甚至在路边买菜，都可以用手机付钱。手机支付不但方便、速度快，而且不用担心找零钱的麻烦。不过，一些老人不太会用手机，在生活中遇到了不少困难。专家提醒，社会在发展新技术的同时，也要照顾到老人的需要。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "如今在中国，越来越多的人出门不带钱包，只带一部手机。买东西、坐地铁、看病，甚至在路边买菜，都可以用手机付钱。手机支付不但方便、速度快，而且不用担心找零钱的麻烦。不过，一些老人不太会用手机，在生活中遇到了不少困难。专家提醒，社会在发展新技术的同时，也要照顾到老人的需要。"
+       ],
+       "model_answers": [
+        "b64:546w5Zyo5Zyo5Lit5Zu977yM5b6I5aSa5Lq65Ye66Zeo5Y+q5bim5omL5py677yM5Lmw5Lic6KW/44CB5Z2Q5Zyw6ZOB55Sa6Iez5Lmw6I+c6YO96IO955So5omL5py65LuY6ZKx77yM5Y+I5pa55L6/5Y+I5b+r44CC5LiN6L+H5pyJ5Lqb6ICB5Lq65LiN5Lya55So77yM6YGH5Yiw5LiN5bCR5Zuw6Zq+77yM5omA5Lul5LiT5a625o+Q6YaS77yM5Y+R5bGV5paw5oqA5pyv55qE5ZCM5pe25Lmf6KaB54Wn6aG+6ICB5Lq644CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+        "file": "HSK3_L5_Test06.mp3",
+        "prompt_start_sec": 183.2,
+        "prompt_end_sec": 214.47,
+        "part_track_start_sec": 183.2,
+        "item_cue_sec": 183.2,
+        "next_cue_sec": 313.2,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.7
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5Liq5aWz5a2p5Zyo5Zyw6ZOB56uZ5biu5Yqp5aSW5Zu95ri45a6i55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bCP576O5LiL54+t5Zue5a6277yM5Zyo5Zyw6ZOB56uZ55yL5Yiw5LiA5L2N5aSW5Zu95ri45a6i56uZ5Zyo5Lmw56Wo55qE5py65Zmo5YmN77yM55yL6LW35p2l6Z2e5bi4552A5oCl44CC5LuW5ouJ552A5LiA5Liq5aSn566x5a2Q77yM5omL6YeM5ou/552A5Zyw5Zu+77yM55yL5p2l55yL5Y6777yM5Lmf5LiN55+l6YGT6K+l5oCO5LmI5Lmw56Wo44CC5bCP576O54q56LGr5LqG5LiA5LiL77yM6L+Y5piv6LWw6L+H5Y676Zeu5LuW6ZyA5LiN6ZyA6KaB5biu5Yqp44CC56ys5LqM5byg5Zu+6YeM77yM5Zug5Li65bCP576O55qE6Iux6K+t5LiN5aSq5aW977yM5aW55bCx55So5omL5py65LiK55qE57+76K+R6L2v5Lu26Lef5ri45a6i5Lqk5rWB44CC5aW55LiA6L656K+05piO77yM5LiA6L655Lqy6Ieq5biu5LuW5pON5L2c77yM5b6I5b+r5bCx5Lmw5aW95LqG5Y676YWS5bqX55qE56Wo44CC5ri45a6i6Z2e5bi45oSf6LCi5aW577yM5LiN5YGc5Zyw6K+04oCc6LCi6LCi4oCd44CC56ys5LiJ5byg5Zu+6YeM77yM5Lik5Liq5Lq65Zyo56uZ5Y+w5LiK5ouN5LqG5LiA5byg54Wn54mH77yM5ri45a6i6L+Y6YCB57uZ5bCP576O5LiA5Liq5LuO5LuW55qE5Zu95a625bim5p2l55qE5bCP56S854mp44CC5LuW6K+077yM6L+Z5piv5LuW5Zyo5Lit5Zu95b6X5Yiw55qE56ys5LiA5qyh5biu5Yqp77yM6K6p5LuW5a+56L+Z5Liq5Z+O5biC55WZ5LiL5LqG5b6I5aW955qE5Y2w6LGh44CC6L+Z5Lu25LqL6K+05piO77yM5pyJ5pe25YCZ5LiA5Liq5bCP5bCP55qE5biu5Yqp77yM5bCx6IO96K6p5LiA5Liq6ZmM55Sf5Lq65oSf5Y+X5Yiw5rip5pqW44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+        "file": "HSK3_L5_Test06.mp3",
+        "prompt_start_sec": 304.8,
+        "prompt_end_sec": 321.92,
+        "part_track_start_sec": 313.2,
+        "item_cue_sec": 313.2,
+        "next_cue_sec": 636.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 304.8
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为学校应该怎样培养学生的创造能力？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为学校应该怎样培养学生的创造能力？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5Yib6YCg6IO95Yqb5a+55LiA5Liq5Lq655qE5Y+R5bGV6Z2e5bi46YeN6KaB77yM6ICM5a2m5qCh5Zyo5Z+55YW75a2m55Sf55qE5Yib6YCg6IO95Yqb5pa56Z2i6LW3552A6YeN6KaB55qE5L2c55So44CC5Y+v5piv546w5Zyo5LiN5bCR5a2m5qCh6L+H5LqO6YeN6KeG6ICD6K+V5oiQ57up77yM5a2m55Sf5aSn6YOo5YiG5pe26Ze06YO95Zyo6IOM6K++5pys44CB5YGa57uD5Lmg44CC6L+Z5qC35LiL5Y6777yM5a2m55Sf5b6I5a655piT5Y+q5Lya5oyJ54Wn5qCH5YeG562U5qGI5oCd6ICD77yM5LiN5pWi5pyJ6Ieq5bex55qE5oOz5rOV44CC5omA5Lul5oiR6KeJ5b6X77yM5a2m5qCh6aaW5YWI5bqU6K+l5pS55Y+Y5Y+q55yL5YiG5pWw55qE6K+E5Lu35pa55byP44CC5YW25qyh77yM6ICB5biI5Zyo5LiK6K++5pe25Y+v5Lul5aSa5o+Q5LiA5Lqb5rKh5pyJ5qCH5YeG562U5qGI55qE6Zeu6aKY77yM6byT5Yqx5a2m55Sf5aSn6IOG5Zyw6K+05Ye66Ieq5bex55qE55yL5rOV44CC5ZOq5oCV5a2m55Sf55qE5oOz5rOV5LiN5aSq5oiQ54af77yM6ICB5biI5Lmf5bqU6K+l5YWI6IKv5a6a5LuW5Lus55qE5YuH5rCU44CC5Y+m5aSW77yM5a2m5qCh5Y+v5Lul5aSa57uE57uH5LiA5Lqb5a6e6Le15rS75Yqo77yM5q+U5aaC56eR5a2m5bCP5a6e6aqM44CB56S+5Lya6LCD5p+l562J77yM6K6p5a2m55Sf6Ieq5bex5Yqo5omL5Y+R546w6Zeu6aKY44CB6Kej5Yaz6Zeu6aKY44CC5oiR5LiK5Lit5a2m55qE5pe25YCZ77yM5a2m5qCh5q+P5bm06YO95Li+5Yqe56eR5oqA6IqC77yM5oiR5ZKM5ZCM5a2m5LiA6LW35YGa55qE5bCP5py65Zmo5Lq66L+Y5ou/5LqG5aWW44CC5q2j5piv6YKj5qyh57uP5Y6G77yM6K6p5oiR5a+556eR5a2m5Lqn55Sf5LqG5b6I5aSn55qE5YW06Laj44CC5oC75LmL77yM5Y+q5pyJ57uZ5a2m55Sf5pu05aSa6Ieq55Sx5oCd6ICD5ZKM5Yqo5omL55qE5py65Lya77yM5omN6IO955yf5q2j5Z+55YW75Ye65pyJ5Yib6YCg6IO95Yqb55qE5Lq644CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+        "file": "HSK3_L5_Test06.mp3",
+        "prompt_start_sec": 627.8,
+        "prompt_end_sec": 646.16,
+        "part_track_start_sec": 636.9,
+        "item_cue_sec": 636.9,
+        "next_cue_sec": 1012.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为学校应该怎样培养学生的创造能力？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有句话说：“知足者常乐。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "有句话说：“知足者常乐。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5a+56Ieq5bex5oul5pyJ55qE5Lic6KW/5oSf5Yiw5ruh6Laz55qE5Lq677yM5b6A5b6A6IO957uP5bi45L+d5oyB5b+r5LmQ44CC5oiR6K6k5Li66L+Z5Y+l6K+d5b6I5pyJ6YGT55CG77yM5L2G5Lmf6KaB5q2j56Gu5Zyw55CG6Kej44CC546w5Zyo5b6I5aSa5Lq65oC75piv6Lef5Yir5Lq65q+U77yM5Yir5Lq65Lmw5LqG5paw6L2m77yM6Ieq5bex5Lmf5oOz5Lmw77yb5Yir5Lq65o2i5LqG5aSn5oi/5a2Q77yM6Ieq5bex5Lmf6KeJ5b6X5LiN5ruh5oSP44CC6L+Z5qC35q+U5p2l5q+U5Y6777yM5rC46L+c5Lmf5LiN5Lya6KeJ5b6X5bm456aP44CC5aaC5p6c5oiR5Lus6IO95aSa55yL55yL6Ieq5bex5bey57uP5oul5pyJ55qE77yM5q+U5aaC5YGl5bq355qE6Lqr5L2T44CB5YWz5b+D6Ieq5bex55qE5a625Lq677yM5bCx5Lya5Y+R546w55Sf5rS75YW25a6e5bey57uP5b6I576O5aW95LqG44CC5LiN6L+H77yM4oCc55+l6Laz4oCd5bm25LiN5piv6K+05oiR5Lus5LiN6ZyA6KaB5Yqq5Yqb5LqG44CC5Zyo54mp6LSo55Sf5rS75pa56Z2i77yM5oiR5Lus5bqU6K+l5a655piT5ruh6Laz77yb5L2G5Zyo5a2m5Lmg5ZKM5bel5L2c5pa56Z2i77yM5oiR5Lus6L+Y5piv5bqU6K+l5LiN5pat5o+Q6auY6Ieq5bex44CC5q+U5aaC5oiR55qE54i25Lqy77yM5LuW5a+55ZCD56m/5LuO5p2l5LiN6K6y56m277yM5Y+v5piv5LqU5Y2B5aSa5bKB5LqG6L+Y5Zyo5a2m5Lmg55So55S16ISR5ZKM5aSW6K+t44CC5LuW5bi46K+077yM55Sf5rS75LiK6KaB5a655piT5ruh6Laz77yM5a2m5Lmg5LiK6KaB5rC46L+c5LiN5ruh6Laz44CC5oiR6KeJ5b6X77yM6L+Z5omN5piv5a+54oCc55+l6Laz6ICF5bi45LmQ4oCd5pyA5aW955qE55CG6Kej44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test06.mp3",
+        "file": "HSK3_L5_Test06.mp3",
+        "prompt_start_sec": 1012.0,
+        "prompt_end_sec": 1023.92,
+        "part_track_start_sec": 1012.0,
+        "item_cue_sec": 1012.0,
+        "next_cue_sec": 1393.65,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有句话说：“知足者常乐。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 627.8
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

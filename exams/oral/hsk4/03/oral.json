@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 3,
+ "level_name": "四级",
+ "set_name": "第三套",
+ "title": "HSK 3.0 四级 口语 模拟试题（三）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+  "duration_sec": 1207.17,
+  "meta_seconds": 1207.2,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test03.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+    "role": "口语",
+    "duration_sec": 1207.17,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "我大学毕业后在一家旅游公司工作。这份工作虽然经常要出差，但是能去很多不同的地方，认识各种不同的人。我觉得这段经历让我学到了很多书上学不到的东西。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我大学毕业后在一家旅游公司工作。这份工作虽然经常要出差，但是能去很多不同的地方，认识各种不同的人。我觉得这段经历让我学到了很多书上学不到的东西。"
+       ],
+       "model_answers": [
+        "b64:5LuW5aSn5a2m5q+V5Lia5ZCO5Zyo5peF5ri45YWs5Y+45bel5L2c77yM6Jm954S25bi45bi45Ye65beu77yM5L2G5piv5Y675LqG5b6I5aSa5Zyw5pa577yM6K6k6K+G5LqG5b6I5aSa5Lq677yM5a2m5Yiw5LqG5Lmm5LiK5a2m5LiN5Yiw55qE5Lic6KW/44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+        "file": "HSK3_L4_Test03.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.85,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 121.2,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "最近我经常觉得头疼，晚上也睡不好。去医院检查以后，医生说我的身体没什么大问题，主要是因为每天看电脑的时间太长了。他让我每工作一个小时就站起来活动一下。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "最近我经常觉得头疼，晚上也睡不好。去医院检查以后，医生说我的身体没什么大问题，主要是因为每天看电脑的时间太长了。他让我每工作一个小时就站起来活动一下。"
+       ],
+       "model_answers": [
+        "b64:5aW55pyA6L+R5bi45bi45aS055a844CB552h5LiN5aW944CC5Yy755Sf5qOA5p+l5ZCO6K+06Lqr5L2T5rKh5pyJ5aSn6Zeu6aKY77yM5Li76KaB5piv55yL55S16ISR5aSq5LmF5LqG77yM6K6p5aW55q+P5bel5L2c5LiA5Liq5bCP5pe25bCx6LW35p2l5rS75Yqo5LiA5LiL44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+        "file": "HSK3_L4_Test03.mp3",
+        "prompt_start_sec": 121.2,
+        "prompt_end_sec": 138.79,
+        "part_track_start_sec": 121.2,
+        "item_cue_sec": 121.2,
+        "next_cue_sec": 187.5,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5qO15bCP5qCR5ZKM5LiA5Liq5a2p5a2Q5LiA6LW36ZW/5aSn55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5pil5aSp5Yiw5LqG77yM54i454i45bim552A5YS/5a2Q5Zyo5a626Zeo5Y+j56eN5LqG5LiA5qO15bCP5qCR44CC54i454i45oqK5bCP5qCR5pS+5aW977yM5YS/5a2Q5Zyo5peB6L656K6k55yf5Zyw5b6A5LiK6Z2i5Yqg5Zyf44CC5LuO6YKj5Lul5ZCO77yM5YS/5a2Q5q+P5aSp5pS+5a2m5Zue5a6277yM56ys5LiA5Lu25LqL5bCx5piv5Y6755yL55yL5bCP5qCR77yM57uZ5a6D5Zad54K55YS/5rC044CC5LiN566h5Yiu6aOO6L+Y5piv5LiL6Zuo77yM5LuW5LuO5p2l5rKh5pyJ5b+Y6K6w6L+H44CC5b6I5aSa5bm06L+H5Y675LqG77yM5bCP5qCR6ZW/5oiQ5LqG5LiA5qO15aSn5qCR77yM5YS/5a2Q5Lmf6ZW/5oiQ5LqG5LiA5Liq6auY6auY55qE5bCP5LyZ5a2Q44CC5aSP5aSp55qE5pe25YCZ77yM54i25a2Q5L+p5bi45bi45Z2Q5Zyo5aSn5qCR5LiL6Z2i5LyR5oGv44CB6IGK5aSp5YS/77yM6KeJ5b6X54m55Yir5YeJ5b+r44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM5Y+q6KaB6K6k55yf54Wn6aG+77yM5bm25LiU5LiA55u05Z2a5oyB5LiL5Y6777yM5bCP5qCR5Lmf6IO96ZW/5oiQ5aSn5qCR44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+        "file": "HSK3_L4_Test03.mp3",
+        "prompt_start_sec": 179.1,
+        "prompt_end_sec": 196.22,
+        "part_track_start_sec": 187.5,
+        "item_cue_sec": 187.5,
+        "next_cue_sec": 511.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 179.1
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "请介绍一次让你印象最深的考试经历。",
+       "printed_stem": "4.",
+       "prompt_text": "请介绍一次让你印象最深的考试经历。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6K6p5oiR5Y2w6LGh5pyA5rex55qE5LiA5qyh6ICD6K+V77yM5piv5oiR6auY5Lit5pe255qE5LiA5qyh5pWw5a2m6ICD6K+V44CC6YKj5pe25YCZ5oiR6KeJ5b6X6Ieq5bex5pWw5a2m5a2m5b6X5LiN6ZSZ77yM5omA5Lul6ICD6K+V5YmN5LiA5aSp5pma5LiK5LiA54K55YS/5Lmf5rKh5aSN5Lmg77yM6L+Y6Lef5pyL5Y+L5Ye65Y67546p5YS/5LqG44CC5rKh5oOz5Yiw77yM6YKj5qyh6ICD6K+V55qE6aKY54m55Yir6Zq+77yM5b6I5aSa6aKY5oiR6L+e55yL6YO955yL5LiN5oeC44CC57uT5p6c77yM5oiR5Y+q6ICD5LqG5LqU5Y2B5aSa5YiG77yM5piv5oiR5LiK5a2m5ZCO5pyA5beu55qE5LiA5qyh5oiQ57up44CC5ou/5Yiw5oiQ57up55qE5pe25YCZ77yM5oiR6Zq+6L+H5b6X6K+05LiN5Ye66K+d5p2l44CC5LiN6L+H77yM6ICB5biI5bm25rKh5pyJ5om56K+E5oiR77yM6ICM5piv5biu5oiR5LiA6YGT6aKY5LiA6YGT6aKY5Zyw5om+6ZSZ5Zyo5ZOq6YeM44CC5LuO6YKj5Lul5ZCO77yM5oiR5YaN5Lmf5LiN5pWi6aqE5YKy5LqG77yM5q+P5qyh6ICD6K+V5YmN6YO95Lya6K6k55yf5YeG5aSH44CC6L+Z5qyh6ICD6K+V6K6p5oiR5piO55m977ya5LiN566h6Ieq5bex55qE5rC05bmz5aSa6auY77yM6YO96KaB6K6k55yf5YeG5aSH5q+P5LiA5Lu25LqL44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+        "file": "HSK3_L4_Test03.mp3",
+        "prompt_start_sec": 502.1,
+        "prompt_end_sec": 520.26,
+        "part_track_start_sec": 511.3,
+        "item_cue_sec": 511.3,
+        "next_cue_sec": 856.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "请介绍一次让你印象最深的考试经历。"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“年轻人应该多换几份工作，积累不同的经验”，你同意这种看法吗？",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“年轻人应该多换几份工作，积累不同的经验”，你同意这种看法吗？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a+55LqO6L+Z56eN55yL5rOV77yM5oiR5Y+q5ZCM5oSP5LiA6YOo5YiG44CC5LiA5pa56Z2i77yM5bm06L275Lq65o2i5Yeg5Lu95bel5L2c77yM56Gu5a6e5Y+v5Lul5aSa5LqG6Kej5LiN5ZCM55qE5bel5L2c77yM5om+5Yiw6Ieq5bex55yf5q2j5Zac5qyi55qE5pa55ZCR44CC5ou/5oiR55qE5ZOl5ZOl5p2l6K+077yM5LuW5q+V5Lia5ZCO5YWI5b2T5LqG5LiA5bm06ICB5biI77yM5ZCO5p2l5Y+I5Y675YWs5Y+45b2T57+76K+R77yM5pyA5ZCO5omN5Y+R546w6Ieq5bex5pyA6YCC5ZCI5YGa5a+85ri444CC5Y+m5LiA5pa56Z2i77yM5aaC5p6c5o2i5bel5L2c5o2i5b6X5aSq5aSa77yM5q+P5Lu95bel5L2c6YO95Y+q5YGa5Yeg5Liq5pyI77yM5bCx5b6I6Zq+55yf5q2j5a2m5Yiw5Lic6KW/44CC6ICM5LiU77yM5YWs5Y+45Zyo6YCJ5Lq655qE5pe25YCZ77yM5b6A5b6A5LiN5aSq5Zac5qyi57uP5bi45o2i5bel5L2c55qE5Lq644CC5omA5Lul5oiR6K6k5Li677yM5bm06L275Lq65Y+v5Lul5aSa6K+V5LiA6K+V77yM5L2G5piv5LiN6IO96ZqP5L6/5pS+5byD44CC5o2i5bel5L2c5LmL5YmN77yM5pyA5aW95YWI5oOz5riF5qWa6Ieq5bex5Yiw5bqV5oOz6KaB5LuA5LmI44CC5om+5Yiw5ZCI6YCC55qE5bel5L2c5Lul5ZCO77yM5bCx5bqU6K+l6K6k55yf5Zyw5YGa5LiL5Y6777yM6Iez5bCR5YGa5Lik5LiJ5bm044CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test03.mp3",
+        "file": "HSK3_L4_Test03.mp3",
+        "prompt_start_sec": 856.1,
+        "prompt_end_sec": 867.4,
+        "part_track_start_sec": 856.1,
+        "item_cue_sec": 856.1,
+        "next_cue_sec": 1207.17,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“年轻人应该多换几份工作，积累不同的经验”，你同意这种看法吗？"
+      }
+     ],
+     "audio_start_sec": 502.1
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

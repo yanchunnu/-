@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 10,
+ "level_name": "四级",
+ "set_name": "第十套",
+ "title": "HSK 3.0 四级 口语 模拟试题（十）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+  "duration_sec": 1201.7,
+  "meta_seconds": 1201.7,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test10.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+    "role": "口语",
+    "duration_sec": 1201.7,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "我发现身边很多年轻人喜欢租东西，而不是买东西。比如说，搬家的时候租家具，旅行的时候租相机。他们觉得这样既能节约钱，又不会让家里放太多东西。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我发现身边很多年轻人喜欢租东西，而不是买东西。比如说，搬家的时候租家具，旅行的时候租相机。他们觉得这样既能节约钱，又不会让家里放太多东西。"
+       ],
+       "model_answers": [
+        "b64:5LuW5Y+R546w6Lqr6L655b6I5aSa5bm06L275Lq65Zac5qyi56ef5Lic6KW/77yM5q+U5aaC56ef5a625YW344CB56ef55u45py677yM5Zug5Li66L+Z5qC35pei6IO96IqC57qm6ZKx77yM5Y+I5LiN5Lya6K6p5a626YeM5Lic6KW/5aSq5aSa44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+        "file": "HSK3_L4_Test10.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.39,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 120.7,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "我的同事小陈在这次公司的比赛中得了第一名，大家都向他表示祝贺。为了感谢大家平时的帮助，他下班以后请我们一起去吃了一顿饭。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我的同事小陈在这次公司的比赛中得了第一名，大家都向他表示祝贺。为了感谢大家平时的帮助，他下班以后请我们一起去吃了一顿饭。"
+       ],
+       "model_answers": [
+        "b64:5aW555qE5ZCM5LqL5bCP6ZmI5Zyo5YWs5Y+45q+U6LWb5Lit5b6X5LqG56ys5LiA5ZCN77yM5aSn5a626YO956Wd6LS65LuW44CC5Li65LqG5oSf6LCi5aSn5a6277yM5LuW5LiL54+t5Lul5ZCO6K+35aSn5a625ZCD5LqG6aWt44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+        "file": "HSK3_L4_Test10.mp3",
+        "prompt_start_sec": 120.7,
+        "prompt_end_sec": 135.39,
+        "part_track_start_sec": 120.7,
+        "item_cue_sec": 120.7,
+        "next_cue_sec": 184.1,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5bCP5byg5LiK54+t6L+f5Yiw55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5bey57uP5YWr54K55LqG77yM5bCP5byg6L+Y5Zyo5bqK5LiK552h6KeJ77yM5Zug5Li65pio5aSp5pma5LiK5LuW55yL5q+U6LWb55yL5Yiw5LqG5b6I5pma44CC5LuW6YaS5p2l5LiA55yL5pe26Ze077yM6ams5LiK5LuO5bqK5LiK6Lez5LqG6LW35p2l77yM6L+e5pep6aWt6YO95p2l5LiN5Y+K5ZCD5bCx6LeR5Ye65LqG6Zeo44CC56ys5LqM5byg5Zu+6YeM77yM5LuW6LeR5Yiw6L2m56uZ55qE5pe25YCZ77yM5YWs5Lqk6L2m5q2j5aW95byA6LWw5LqG44CC5LuW5Y+q5aW956uZ5Zyo6YKj5YS/562J5LiL5LiA6L6G77yM5oCl5b6X5LiA55u055yL5omL6KGo44CC56ys5LiJ5byg5Zu+6YeM77yM562J5LuW5Yiw5YWs5Y+455qE5pe25YCZ77yM5Lya6K6u5bey57uP5byA5aeL5Y2B5Yeg5YiG6ZKf5LqG44CC5LuW5LiN5aW95oSP5oCd5Zyw5ZCR57uP55CG5ZKM5ZCM5LqL5Lus6YGT5q2J77yM6K+05Lul5ZCO5YaN5Lmf5LiN5Lya6L+f5Yiw5LqG44CC5LuO6YKj5Lul5ZCO77yM5bCP5byg5q+P5aSp5pma5LiK6YO95b6I5pep5bCx552h6KeJ77yM5YaN5Lmf5rKh5pyJ6L+f5Yiw6L+H44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+        "file": "HSK3_L4_Test10.mp3",
+        "prompt_start_sec": 175.7,
+        "prompt_end_sec": 192.84,
+        "part_track_start_sec": 184.1,
+        "item_cue_sec": 184.1,
+        "next_cue_sec": 507.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 175.7
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你觉得每个月的收入应该怎么安排比较好？",
+       "printed_stem": "4.",
+       "prompt_text": "你觉得每个月的收入应该怎么安排比较好？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6KeJ5b6X5q+P5Liq5pyI55qE5pS25YWl5bqU6K+l5o+Q5YmN5YGa5aW96K6h5YiS77yM5LiN6IO95oOz5Lmw5LuA5LmI5bCx5Lmw5LuA5LmI44CC5ou/5oiR6Ieq5bex5p2l6K+077yM5oiR5LiA6Iis5oqK5bel6LWE5YiG5Li65LiJ5Liq6YOo5YiG44CC56ys5LiA6YOo5YiG5aSn57qm5piv5LiA5Y2K77yM55So5p2l5LuY5oi/56ef44CB5Lmw6I+c44CB5Lqk55S16K+d6LS56L+Z5Lqb5b+F6aG76Iqx55qE6ZKx44CC56ys5LqM6YOo5YiG5aSn57qm5piv55m+5YiG5LmL5LiJ5Y2B77yM5oiR5Lya5oqK5a6D5a2Y6LW35p2l77yM5Lul5ZCO5pyJ6ZyA6KaB55qE5pe25YCZ5YaN55So44CC5q+U5aaC55Sf55eF44CB5o2i5bel5L2c5oiW6ICF5oOz5Y675peF6KGM55qE5pe25YCZ77yM5omL6YeM5pyJ5LiA5Lqb6ZKx5Lya6K6p5Lq66KeJ5b6X5pS+5b+D44CC5pyA5ZCO55qE55m+5YiG5LmL5LqM5Y2B77yM5oiR5Lya55So5p2l5a2m5Lmg77yM5oiW6ICF57uZ5a625Lq65Lmw56S854mp77yM5YG25bCU5Lmf6Lef5pyL5Y+L5Ye65Y67546p5YS/44CC6L+Z5qC35a6J5o6S5Lul5ZCO77yM5oiR5q+P5Liq5pyI6YO95LiN5Lya6KeJ5b6X6ZKx5LiN5aSf55So44CC5omA5Lul5oiR6K6k5Li677yM5Y+q6KaB5oyJ54Wn6K6h5YiS6Iqx6ZKx77yM5Y2z5L2/5pS25YWl5LiN5aSq6auY77yM5Lmf6IO96L+H5b6X5b6I5aW944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+        "file": "HSK3_L4_Test10.mp3",
+        "prompt_start_sec": 498.7,
+        "prompt_end_sec": 516.56,
+        "part_track_start_sec": 507.9,
+        "item_cue_sec": 507.9,
+        "next_cue_sec": 852.4,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你觉得每个月的收入应该怎么安排比较好？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "你觉得失败是一件坏事吗？请举例说明。",
+       "printed_stem": "5.",
+       "prompt_text": "你觉得失败是一件坏事吗？请举例说明。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6KeJ5b6X5aSx6LSl5bm25LiN5a6M5YWo5piv5Z2P5LqL77yM5pyJ5pe25YCZ5a6D6IO96K6p5oiR5Lus5a2m5Yiw5pu05aSa44CC5ou/5oiR6Ieq5bex5p2l6K+05ZCn77yM5Y675bm05aaI5aaI6L+H55Sf5pel55qE5pe25YCZ77yM5oiR56ys5LiA5qyh6Ieq5bex5YGa6JuL57OV44CC5oiR5pys5p2l5Lul5Li65b6I566A5Y2V77yM5rKh5oOz5Yiw5YGa5Ye65p2l55qE6JuL57OV5Y+I6Zq+5ZCD5Y+I6Zq+55yL77yM5oiR6Zq+6L+H5p6B5LqG44CC5LiN6L+H77yM5oiR5rKh5pyJ5pS+5byD77yM6ICM5piv5LiK572R5p+l5LqG5b6I5aSa5pa55rOV77yM5om+5Yiw5LqG5aSx6LSl55qE5Y6f5Zug44CC5Y6f5p2l5piv5oiR5pS+55qE57OW5aSq5aSa77yM6ICM5LiU5pe26Ze05Lmf5aSq6ZW/5LqG44CC56ys5LqM5qyh5YGa55qE5pe25YCZ77yM5oiR5oyJ54Wn5pa55rOV6K6k55yf5YGa77yM57uT5p6c6JuL57OV5Y+I5aW955yL5Y+I5aW95ZCD77yM5aaI5aaI6Z2e5bi46auY5YW044CC6L+Z5Lu25LqL6K6p5oiR5piO55m977yM5aSx6LSl55qE5pe25YCZ5LiN5bqU6K+l6Zq+6L+H5aSq5LmF77yM5pu06YeN6KaB55qE5piv5om+5Yiw5Y6f5Zug44CC5omA5Lul5oiR6K6k5Li677yM5aSx6LSl5bm25LiN5piv5Z2P5LqL77yM5Y+q6KaB6IO95LuO5aSx6LSl5Lit5a2m5Yiw5Lic6KW/77yM5a6D5bCx5piv5oiQ5Yqf55qE5byA5aeL44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test10.mp3",
+        "file": "HSK3_L4_Test10.mp3",
+        "prompt_start_sec": 852.4,
+        "prompt_end_sec": 861.94,
+        "part_track_start_sec": 852.4,
+        "item_cue_sec": 852.4,
+        "next_cue_sec": 1201.7,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你觉得失败是一件坏事吗？请举例说明。"
+      }
+     ],
+     "audio_start_sec": 498.7
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

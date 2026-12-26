@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 5,
+ "level_name": "五级",
+ "set_name": "第五套",
+ "title": "HSK 3.0 五级 口语 模拟试题（五）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+  "duration_sec": 1393.86,
+  "meta_seconds": 1393.9,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test05.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+    "role": "口语",
+    "duration_sec": 1393.86,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "一家公司的老板给每个员工发了一包花的种子，说三个月以后看谁种的花最好看，谁就能当经理。三个月后，大家都带来了漂亮的花，只有小李拿着一个空花盆，难过地说种子一直没有长出来。没想到老板却选了他。原来，那些种子都是煮过的，根本不可能长出花来。老板说，诚实比什么都重要。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "一家公司的老板给每个员工发了一包花的种子，说三个月以后看谁种的花最好看，谁就能当经理。三个月后，大家都带来了漂亮的花，只有小李拿着一个空花盆，难过地说种子一直没有长出来。没想到老板却选了他。原来，那些种子都是煮过的，根本不可能长出花来。老板说，诚实比什么都重要。"
+       ],
+       "model_answers": [
+        "b64:6ICB5p2/57uZ5q+P5Liq5ZGY5bel5LiA5YyF56eN5a2Q77yM6K+06LCB56eN55qE6Iqx5pyA5aW955yL6LCB5bCx5b2T57uP55CG44CC5LiJ5Liq5pyI5ZCO5aSn5a626YO95bim5p2l5LqG6Iqx77yM5Y+q5pyJ5bCP5p2O5bim5p2l56m66Iqx55uG77yM6ICB5p2/5Y206YCJ5LqG5LuW44CC5Y6f5p2l56eN5a2Q5piv54Wu6L+H55qE77yM5qC55pys6ZW/5LiN5Ye65p2l77yM6ICB5p2/6K6k5Li66K+a5a6e5pyA6YeN6KaB44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+        "file": "HSK3_L5_Test05.mp3",
+        "prompt_start_sec": 50.7,
+        "prompt_end_sec": 93.97,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 184.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "近几年，越来越多的大学生毕业后选择回到家乡创业，小王就是其中之一。他发现家乡的水果质量很好，却因为交通不方便，总是卖不出去。于是，他开了一家网店，帮农民在网上卖水果，第一年就卖出了几十万斤。现在，村里不少年轻人也跟着他回来了，家乡的变化越来越大。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "近几年，越来越多的大学生毕业后选择回到家乡创业，小王就是其中之一。他发现家乡的水果质量很好，却因为交通不方便，总是卖不出去。于是，他开了一家网店，帮农民在网上卖水果，第一年就卖出了几十万斤。现在，村里不少年轻人也跟着他回来了，家乡的变化越来越大。"
+       ],
+       "model_answers": [
+        "b64:546w5Zyo6LaK5p2l6LaK5aSa55qE5aSn5a2m55Sf5Zue5a625Lmh5Yib5Lia77yM5bCP546L5bCx5piv5YW25Lit5LmL5LiA44CC5a625Lmh5rC05p6c5b6I5aW95Y205Y2W5LiN5Ye65Y6777yM5LuW5bCx5byA572R5bqX5biu5Yac5rCR5Y2W77yM56ys5LiA5bm05Y2W5LqG5Yeg5Y2B5LiH5pak77yM546w5Zyo5b6I5aSa5bm06L275Lq65Lmf6Lef552A5LuW5Zue5p2l5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+        "file": "HSK3_L5_Test05.mp3",
+        "prompt_start_sec": 184.3,
+        "prompt_end_sec": 212.49,
+        "part_track_start_sec": 184.3,
+        "item_cue_sec": 184.3,
+        "next_cue_sec": 311.2,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.7
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA5Liq5pmu6YCa5a625bqt5YGc55S16YKj5aSp5pma5LiK5Y+R55Sf55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5ZCD5a6M5pma6aWt77yM54i454i45Zyo55So55S16ISR5bel5L2c77yM5aaI5aaI5Zyo55yL5omL5py677yM5YS/5a2Q5Zyo546p5ri45oiP77yM5aSn5a626Jm954S25Zyo5ZCM5LiA5Liq5oi/6Ze077yM5Y206LCB5Lmf5LiN6Lef6LCB6K+06K+d44CC56ys5LqM5byg5Zu+6YeM77yM56qB54S25pW05Liq5bCP5Yy66YO95YGc55S15LqG77yM5oi/6Ze06YeM5LiA5LiL5a2Q5LuA5LmI5Lmf55yL5LiN6KeB5LqG44CC5aaI5aaI5om+5Ye65LqG5LiA5Liq5YWF55S155qE5bCP54Gv77yM5LiA5a625Lq65Y+q5aW95Zu05Z2Q5Zyo5qGM5a2Q5peB6L6544CC5Yia5byA5aeL77yM5aSn5a626YO96KeJ5b6X5b6I5peg6IGK77yM5LiN55+l6YGT6K+l5YGa5LuA5LmI44CC5ZCO5p2l77yM54i454i46K+077yM5LiN5aaC5q+P5Liq5Lq66K6y6K6y6Ieq5bex5bCP5pe25YCZ55qE5LqL5ZCn44CC56ys5LiJ5byg5Zu+6YeM77yM54i454i46K6y6LW35LqG5LuW5bCP5pe25YCZ5Zyo5Yac5p2R55Sf5rS755qE5LqL77yM5YS/5a2Q5ZCs5b6X54m55Yir6K6k55yf44CC5aaI5aaI5Lmf6K+06LW35LqG6Ieq5bex5LiK5a2m5pe255qE5pWF5LqL77yM5aSn5a626K+0552A6K+0552A5bCx56yR5LqG6LW35p2l44CC5LiN55+l6YGT6L+H5LqG5aSa5LmF77yM55S15p2l5LqG77yM5Y+v5piv6LCB5Lmf5rKh5pyJ5YaN5Y675ou/5omL5py644CC6L+Z5qyh5YGc55S16K6p5LiA5a625Lq65oSP6K+G5Yiw77yM5q+U6LW35omL5py65ZKM55S16ISR77yM5a625Lq65LmL6Ze055qE5Lqk5rWB5pu05Yqg54+N6LS144CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+        "file": "HSK3_L5_Test05.mp3",
+        "prompt_start_sec": 302.8,
+        "prompt_end_sec": 319.92,
+        "part_track_start_sec": 311.2,
+        "item_cue_sec": 311.2,
+        "next_cue_sec": 634.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 302.8
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "现在越来越多的年轻人选择一个人生活，你怎么看这种现象？",
+       "printed_stem": "4.",
+       "prompt_text": "现在越来越多的年轻人选择一个人生活，你怎么看这种现象？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:546w5Zyo77yM5LiA5Liq5Lq65L2P44CB5LiA5Liq5Lq65ZCD6aWt44CB5LiA5Liq5Lq65peF6KGM55qE5bm06L275Lq66LaK5p2l6LaK5aSa5LqG77yM5oiR6K6k5Li66L+Z5piv56S+5Lya5Y+R5bGV5bim5p2l55qE5LiA56eN5q2j5bi4546w6LGh44CC6YCg5oiQ6L+Z56eN546w6LGh55qE5Y6f5Zug5Li76KaB5pyJ5Lul5LiL5Yeg54K544CC56ys5LiA77yM5b6I5aSa5bm06L275Lq656a75byA5a625Lmh5Yiw5aSn5Z+O5biC5bel5L2c77yM6Lqr6L655rKh5pyJ5a625Lq677yM5Y+q6IO96Ieq5bex55Sf5rS744CC56ys5LqM77yM546w5Zyo55qE5bm06L275Lq65pu06YeN6KeG5Liq5Lq655qE6Ieq55Sx77yM5biM5pyb5pyJ6Ieq5bex55qE56m66Ze05ZKM5pe26Ze044CC56ys5LiJ77yM56S+5Lya5pyN5Yqh6LaK5p2l6LaK5pa55L6/77yM5Zyo572R5LiK54K55aSW5Y2W44CB5Y+r6L2m6YO95b6I5a655piT77yM5LiA5Liq5Lq655Sf5rS75Lmf55So5LiN552A5Yir5Lq65biu5b+Z44CC5LiA5Liq5Lq655Sf5rS75pyJ5LiA5a6a55qE5aW95aSE77yM5q+U5aaC5Y+v5Lul5oyJ54Wn6Ieq5bex55qE5Lmg5oOv5a6J5o6S55Sf5rS777yM6L+Y6IO95Z+55YW754us56uL55qE6IO95Yqb44CC5b2T54S277yM5LiA5Liq5Lq655Sf5rS75Lmf5Lya5bim5p2l5LiA5Lqb6Zeu6aKY44CC5L6L5aaC77yM6ZW/5pyf5LiA5Liq5Lq655Sf5rS777yM5a655piT6KeJ5b6X5rKh5Lq66Zmq77yM5b+D5oOF5LiN5aW977yM55Sf55eF5pe25Lmf5rKh5Lq654Wn6aG+44CC5Zug5q2k77yM5oiR6KeJ5b6X5LiA5Liq5Lq655Sf5rS755qE5bm06L275Lq65bqU6K+l5aSa5Y+C5Yqg56S+5Lya5rS75Yqo77yM5aSa5Lqk5LiA5Lqb5pyL5Y+L44CC5oC75LmL77yM6YCJ5oup5LuA5LmI5qC355qE55Sf5rS75pa55byP5piv5Liq5Lq655qE6Ieq55Sx77yM6YeN6KaB55qE5piv6KaB6K6p6Ieq5bex55Sf5rS75b6X5YGl5bq344CB5b+r5LmQ44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+        "file": "HSK3_L5_Test05.mp3",
+        "prompt_start_sec": 625.8,
+        "prompt_end_sec": 645.48,
+        "part_track_start_sec": 634.9,
+        "item_cue_sec": 634.9,
+        "next_cue_sec": 1011.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "现在越来越多的年轻人选择一个人生活，你怎么看这种现象？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "人们常说：“机会总是留给有准备的人。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "人们常说：“机会总是留给有准备的人。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5py65Lya5p2l55qE5pe25YCZ77yM5Y+q5pyJ5o+Q5YmN5YGa5aW95YeG5aSH55qE5Lq65omN6IO95oqT5L2P5a6D44CC5oiR6Z2e5bi45ZCM5oSP6L+Z5Liq55yL5rOV44CC5py65Lya5b6A5b6A5p2l5b6X5b6I56qB54S277yM5aaC5p6c5bmz5pe25rKh5pyJ56ev57Sv77yM5py65Lya5p2l5LqG5Lmf5Y+q6IO955m955m95Zyw55yL552A5a6D56a75byA44CC5oiR5pyJ5LiA5Liq5pyL5Y+L77yM5aSn5a2m5a2m55qE5piv55S16ISR77yM5L2G5LuW5LiA55u05a+55aSW6K+t5b6I5oSf5YW06Laj77yM5q+P5aSp6YO95Z2a5oyB5a2m6Iux6K+t44CC5Yir5Lq66YO96K+05LuW5a2m5LqG5Lmf55So5LiN552A77yM5LuW5Y205aeL57uI5rKh5pyJ5pS+5byD44CC5Yeg5bm05Lul5ZCO77yM5YWs5Y+46KaB5rS+5LiA5Liq5Lq65Y675Zu95aSW5bel5L2c77yM6KaB5rGC5pei5oeC5oqA5pyv5Y+I5Lya6Iux6K+t44CC57uT5p6c77yM5YWo5YWs5Y+45Y+q5pyJ5LuW5LiA5Liq5Lq656ym5ZCI5p2h5Lu277yM5LuW5bCx6L+Z5qC35b6X5Yiw5LqG6L+Z5Liq6Zq+5b6X55qE5py65Lya44CC55u45Y+N77yM5pyJ55qE5Lq65oC75piv5oqx5oCo6Ieq5bex6L+Q5rCU5LiN5aW977yM5YW25a6e5piv5Zug5Li65LuW5Lus5bmz5pe25rKh5pyJ5YGa5aW95YeG5aSH44CC5omA5Lul77yM5oiR5Lus5LiN5bqU6K+l5Y+q5piv562J5b6F5py65Lya77yM6ICM5bqU6K+l5q+P5aSp5Yqq5Yqb5o+Q6auY6Ieq5bex44CC5Y+q5pyJ6L+Z5qC377yM5b2T5py65Lya5Yiw5p2l5pe277yM5oiR5Lus5omN6IO957Sn57Sn5Zyw5oqT5L2P5a6D44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test05.mp3",
+        "file": "HSK3_L5_Test05.mp3",
+        "prompt_start_sec": 1011.3,
+        "prompt_end_sec": 1024.12,
+        "part_track_start_sec": 1011.3,
+        "item_cue_sec": 1011.3,
+        "next_cue_sec": 1393.86,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "人们常说：“机会总是留给有准备的人。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 625.8
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

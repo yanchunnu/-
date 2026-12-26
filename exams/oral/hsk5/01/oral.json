@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 5,
+ "set": 1,
+ "level_name": "五级",
+ "set_name": "第一套",
+ "title": "HSK 3.0 五级 口语 模拟试题（一）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+  "duration_sec": 1384.07,
+  "meta_seconds": 1384.1,
+  "tracks": [
+   {
+    "file": "HSK3_L5_Test01.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+    "role": "口语",
+    "duration_sec": 1384.07,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（五级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "有个年轻人跟一位有名的画家学画画。头三个月，老师什么也不教，只让他每天画鸡蛋。年轻人觉得是在浪费时间，差点儿放弃。后来他第一次独立画一幅大画，才发现自己观察得特别仔细，画什么都又快又像。他终于明白，老师是想让他先打好基础。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "有个年轻人跟一位有名的画家学画画。头三个月，老师什么也不教，只让他每天画鸡蛋。年轻人觉得是在浪费时间，差点儿放弃。后来他第一次独立画一幅大画，才发现自己观察得特别仔细，画什么都又快又像。他终于明白，老师是想让他先打好基础。"
+       ],
+       "model_answers": [
+        "b64:5LiA5Liq5bm06L275Lq66Lef55S75a625a2m55S755S777yM5byA5aeL5LiJ5Liq5pyI5Y+q6IO955S76bih6JuL77yM5LuW5beu54K55YS/5pS+5byD44CC5ZCO5p2l5LuW6Ieq5bex55S75aSn55S75pe25Y+R546w6KeC5a+f6IO95Yqb5o+Q6auY5LqG5b6I5aSa77yM5omN5piO55m96ICB5biI5piv6K6p5LuW5YWI5omT5aW95Z+656GA44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+        "file": "HSK3_L5_Test01.mp3",
+        "prompt_start_sec": 50.7,
+        "prompt_end_sec": 89.77,
+        "part_track_start_sec": 63.0,
+        "item_cue_sec": 63.0,
+        "next_cue_sec": 180.1,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "研究发现，中午睡二十分钟左右，可以让人下午的工作效率明显提高。不过，中午睡觉的时间并不是越长越好。如果超过一个小时，人醒来以后反而会觉得头疼，没有精神。因此，专家建议，中午最好只睡半个小时以内。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "研究发现，中午睡二十分钟左右，可以让人下午的工作效率明显提高。不过，中午睡觉的时间并不是越长越好。如果超过一个小时，人醒来以后反而会觉得头疼，没有精神。因此，专家建议，中午最好只睡半个小时以内。"
+       ],
+       "model_answers": [
+        "b64:56CU56m25Y+R546w77yM5Lit5Y2I552h5LqM5Y2B5YiG6ZKf5bem5Y+z6IO95piO5pi+5o+Q6auY5LiL5Y2I55qE5bel5L2c5pWI546H77yM5L2G552h5b6X5aSq5LmF5Y+N6ICM5Lya5aS055a877yM5omA5Lul5LiT5a625bu66K6u5Lit5Y2I552h6KeJ5LiN6KaB6LaF6L+H5Y2K5Liq5bCP5pe244CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+        "file": "HSK3_L5_Test01.mp3",
+        "prompt_start_sec": 180.1,
+        "prompt_end_sec": 203.11,
+        "part_track_start_sec": 180.1,
+        "item_cue_sec": 180.1,
+        "next_cue_sec": 301.8,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.7
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三幅图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5LiA576k6YK75bGF5LiA6LW35L+d5oqk5bCP5rKz55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5ZGo5pyr5pep5LiK77yM5bCP5p6X5Y675bCP5Yy65peB6L6555qE5rKz6L655pWj5q2l77yM5Y205Y+R546w5rKz6L655Yiw5aSE6YO95piv5aGR5paZ55O25a2Q5ZKM5ZCE56eN5Z6D5Zy+44CC55yL5Yiw5Y6f5p2l5bmy5YeA55qE5rKz5rC05Y+Y5b6X5Y+I6ISP5Y+I6Iet77yM5aW55b+D6YeM5b6I5LiN6IiS5pyN44CC5aW55oOz77yM5YWJ5oqx5oCo5piv5rKh5pyJ55So55qE77yM5LiN5aaC6Ieq5bex5Yqo5omL5pS55Y+Y6L+Z56eN54q25Ya144CC5LqO5piv77yM5aW55Zyo5bCP5Yy655qE572R5LiK576k6YeM5Y+R5LqG5LiA5p2h5raI5oGv77yM6YKA6K+35aSn5a625ZGo5pyr5LiA6LW35p2l5rKz6L655o2h5Z6D5Zy+44CC56ys5LqM5byg5Zu+6YeM77yM6K6p5aW55rKh5oOz5Yiw55qE5piv77yM6YKj5aSp5p2l5LqG5LqM5Y2B5aSa5L2N6YK75bGF77yM6L+e6ICB5Lq65ZKM5a2p5a2Q6YO95p2l5LqG44CC5aSn5a625oi0552A5omL5aWX77yM5ou/552A6KKL5a2Q77yM5LiA6L655o2h5Z6D5Zy+5LiA6L656IGK5aSp77yM5bmy5b6X5Y2B5YiG6K6k55yf44CC56ys5LiJ5byg5Zu+6YeM77yM5Yeg5Liq5pif5pyf5Lul5ZCO77yM5rKz5rC05riQ5riQ5Y+Y5bmy5YeA5LqG77yM5rKz6L655Lmf5oGi5aSN5LqG5Y6f5p2l55qE5qC35a2Q44CC5a2p5a2Q5Lus5Zyo5rKz6L655YGa5ri45oiP77yM5aSn5Lq65Lus5Z2Q5Zyo6I2J5Zyw5LiK5pmS5aSq6Ziz77yM6IS45LiK6YO95bim552A56yR44CC6L+Z5Lu25LqL6K+05piO77yM546v5aKD55qE5pS55Y+Y5b6A5b6A5LuO5LiA5Liq5Lq655qE6KGM5Yqo5byA5aeL77yM5Y+q6KaB5aSn5a625LiA6LW35Yqq5Yqb77yM5bCx5rKh5pyJ5YGa5LiN5Yiw55qE5LqL44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+        "file": "HSK3_L5_Test01.mp3",
+        "prompt_start_sec": 293.4,
+        "prompt_end_sec": 310.54,
+        "part_track_start_sec": 301.8,
+        "item_cue_sec": 301.8,
+        "next_cue_sec": 625.6,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 293.4
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为城市化给人们的生活带来了哪些好处和问题？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为城市化给人们的生活带来了哪些好处和问题？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5Z+O5biC5YyW5piv56S+5Lya5Y+R5bGV55qE5b+F54S26LaL5Yq/77yM5a6D5pei57uZ5Lq65Lus5bim5p2l5LqG5b6I5aSa5L6/5Yip77yM5Lmf5bim5p2l5LqG5LiA5Lqb6Zeu6aKY44CC5LuO5aW95aSE5p2l55yL77yM6aaW5YWI77yM5Z+O5biC6YeM5bel5L2c5py65Lya5aSa77yM5bm06L275Lq65Y+v5Lul5om+5Yiw5pu06YCC5ZCI6Ieq5bex55qE5Y+R5bGV6YGT6Lev44CC5YW25qyh77yM5Z+O5biC55qE5pWZ6IKy5ZKM5Yy755aX5p2h5Lu25q+U6L6D5aW977yM5a2p5a2Q6IO95LiK5pu05aW955qE5a2m5qCh77yM55Sf55eF5LqG5Lmf6IO95Y+K5pe25b6X5Yiw5rK755aX44CC5Y+m5aSW77yM5Z+O5biC55qE5Lqk6YCa5ZKM55Sf5rS76K6+5pa95Lmf5q+U6L6D5a6M5ZaE77yM5Zyw6ZOB44CB5ZWG5Zy644CB5Zu+5Lmm6aaG5LuA5LmI6YO95pyJ77yM55Sf5rS75Y2B5YiG5pa55L6/44CC5L2G5piv77yM5Z+O5biC5YyW5Lmf5bim5p2l5LqG5LiN5bCR6Zeu6aKY44CC5q+U5aaC77yM5Z+O5biC5Lq65Y+j6LaK5p2l6LaK5aSa77yM5oi/5a2Q55qE5Lu35qC85LiN5pat5LiK5rao77yM5b6I5aSa5bm06L275Lq65Y2z5L2/5bel5L2c5LqG5aW95Yeg5bm077yM5Lmf5Lmw5LiN6LW35oi/5a2Q44CC5YaN5q+U5aaC77yM5rG96L2m5pWw6YeP5aKe5Yqg77yM5LiN5L2G57uP5bi45aC16L2m77yM6ICM5LiU5L2/56m65rCU6LSo6YeP5Y+Y5beu44CC5q2k5aSW77yM5Z+O5biC55Sf5rS75Y6L5Yqb5aSn77yM6YK75bGF5LmL6Ze05b6A5b6A5LqS55u45LiN6K6k6K+G77yM5Lq65ZKM5Lq65LmL6Ze055qE6Led56a75aW95YOP6LaK5p2l6LaK6L+c5LqG44CC5omA5Lul5oiR6KeJ5b6X77yM5Zyo5o6o6L+b5Z+O5biC5YyW55qE5ZCM5pe277yM5pS/5bqc5bqU6K+l5ZCI55CG5a6J5o6S77yM6K6p5Z+O5biC5Y+R5bGV5b6X5pu05Yqg5bmz6KGh44CC5oC75LmL77yM5Y+q5pyJ6Kej5Yaz5aW96L+Z5Lqb6Zeu6aKY77yM5Z+O5biC5YyW5omN6IO955yf5q2j6K6p5Lq65Lus55qE55Sf5rS75Y+Y5b6X5pu0576O5aW944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+        "file": "HSK3_L5_Test01.mp3",
+        "prompt_start_sec": 616.4,
+        "prompt_end_sec": 635.54,
+        "part_track_start_sec": 625.6,
+        "item_cue_sec": 625.6,
+        "next_cue_sec": 1001.4,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为城市化给人们的生活带来了哪些好处和问题？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "中国有句话说：“三人行，必有我师。”你是怎么理解这句话的？请谈谈你的看法。",
+       "printed_stem": "5.",
+       "prompt_text": "中国有句话说：“三人行，必有我师。”你是怎么理解这句话的？请谈谈你的看法。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5Y+l6K+d55qE5oSP5oCd5piv77yM5Yeg5Liq5Lq65Zyo5LiA6LW355qE5pe25YCZ77yM5YW25Lit5LiA5a6a5pyJ5YC85b6X5oiR5a2m5Lmg55qE5Lq644CC5oiR6K6k5Li677yM6L+Z5Y+l6K+d5ZGK6K+J5oiR5Lus6KaB5L+d5oyB6Jma5b+D55qE5oCB5bqm77yM5ZaE5LqO5Y+R546w5Yir5Lq655qE6ZW/5aSE44CC5q+P5Liq5Lq66YO95pyJ6Ieq5bex55qE5LyY54K577yM5ZOq5oCV5piv5LiA5Liq55yL6LW35p2l5b6I5pmu6YCa55qE5Lq677yM5Lmf5Y+v6IO95Zyo5p+Q5Liq5pa56Z2i5q+U5oiR5Lus5by644CC5ou/5oiR6Ieq5bex5p2l6K+077yM5oiR5Yia5Y+C5Yqg5bel5L2c55qE5pe25YCZ77yM6KeJ5b6X6Ieq5bex5piv5ZCN54mM5aSn5a2m5q+V5Lia55qE77yM5LuA5LmI6YO95oeC44CC5Y+v5piv5pyJ5LiA5qyh77yM5oiR6LSf6LSj55qE55S16ISR57O757uf5Ye65LqG6Zeu6aKY77yM5oiR6Iqx5LqG5LiA5pW05aSp5Lmf5rKh5pyJ6Kej5Yaz44CC5pyA5ZCO77yM5piv5YWs5Y+45LiA5L2N5Y+q5pyJ6auY5Lit5a2m5Y6G55qE6ICB5biI5YKF5biu5oiR5om+5Yiw5LqG5Y6f5Zug44CC5LuO6YKj5Lul5ZCO77yM5oiR5pu05Yqg5bCK6YeN6Lqr6L6555qE5q+P5LiA5Liq5Lq65LqG77yM6YGH5Yiw6Zeu6aKY5pe25Lmf5Lya5Li75Yqo5ZCR5ZGo5Zu055qE5Lq66K+35pWZ44CC5Y+m5aSW77yM4oCc5biI4oCd5LiN5LuF5oyH5Yir5Lq655qE5LyY54K577yM5Yir5Lq655qE57y654K55Lmf5Y+v5Lul5oiQ5Li65oiR5Lus55qE4oCc6ICB5biI4oCd44CC55yL5Yiw5Yir5Lq655qE5LiN6Laz77yM5oiR5Lus5Y+v5Lul5oOz5LiA5oOz6Ieq5bex5pyJ5rKh5pyJ5ZCM5qC355qE6Zeu6aKY77yM5LuO6ICM5LiN5pat5pS55q2j44CC5omA5Lul5oiR6KeJ5b6X77yM5Y+q6KaB6K6k55yf6KeC5a+f44CB6Jma5b+D5a2m5Lmg77yM55Sf5rS75Lit5Yiw5aSE6YO95pyJ5oiR5Lus55qE6ICB5biI44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level5/HSK3_L5_Test01.mp3",
+        "file": "HSK3_L5_Test01.mp3",
+        "prompt_start_sec": 1001.4,
+        "prompt_end_sec": 1014.34,
+        "part_track_start_sec": 1001.4,
+        "item_cue_sec": 1001.4,
+        "next_cue_sec": 1384.07,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "中国有句话说：“三人行，必有我师。”你是怎么理解这句话的？请谈谈你的看法。"
+      }
+     ],
+     "audio_start_sec": 616.4
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

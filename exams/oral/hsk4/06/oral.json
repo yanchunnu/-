@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 6,
+ "level_name": "四级",
+ "set_name": "第六套",
+ "title": "HSK 3.0 四级 口语 模拟试题（六）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+  "duration_sec": 1205.04,
+  "meta_seconds": 1205.0,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test06.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+    "role": "口语",
+    "duration_sec": 1205.04,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "我奶奶今年七十岁了，以前她连手机都不太会用。去年我教她用手机买菜、看新闻，没想到她学得特别快。现在她每天都在网上和老朋友聊天儿，生活比以前丰富多了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我奶奶今年七十岁了，以前她连手机都不太会用。去年我教她用手机买菜、看新闻，没想到她学得特别快。现在她每天都在网上和老朋友聊天儿，生活比以前丰富多了。"
+       ],
+       "model_answers": [
+        "b64:5aW55aW25aW25LiD5Y2B5bKB5LqG77yM5Lul5YmN5LiN5aSq5Lya55So5omL5py644CC5aW55pWZ5aW25aW255So5omL5py65Lmw6I+c44CB55yL5paw6Ze777yM5aW25aW25a2m5b6X5b6I5b+r77yM546w5Zyo5q+P5aSp5Zyo572R5LiK5ZKM6ICB5pyL5Y+L6IGK5aSp5YS/77yM55Sf5rS75Liw5a+M5aSa5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+        "file": "HSK3_L4_Test06.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.97,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 121.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "我和我先生是在一次旅行中认识的。当时我们在一个景点排队买票，他热情地帮我拍了几张照片。后来我们发现两个人住在一个城市，就这样慢慢成了男女朋友。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我和我先生是在一次旅行中认识的。当时我们在一个景点排队买票，他热情地帮我拍了几张照片。后来我们发现两个人住在一个城市，就这样慢慢成了男女朋友。"
+       ],
+       "model_answers": [
+        "b64:5aW55ZKM5aW55YWI55Sf5piv5peF6KGM5pe26K6k6K+G55qE44CC5b2T5pe25Lik5Liq5Lq65Zyo5pmv54K55o6S6Zif5Lmw56Wo77yM5LuW5biu5aW55ouN5LqG54Wn54mH44CC5ZCO5p2l5Y+R546w5L2P5Zyo5LiA5Liq5Z+O5biC77yM5oWi5oWi5bCx5oiQ5LqG55S35aWz5pyL5Y+L44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+        "file": "HSK3_L4_Test06.mp3",
+        "prompt_start_sec": 121.3,
+        "prompt_end_sec": 138.05,
+        "part_track_start_sec": 121.3,
+        "item_cue_sec": 121.3,
+        "next_cue_sec": 186.7,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z5LiJ5byg5Zu+54mH6K6y5LqG5bCP546L5Y675YWs5Y+46Z2i6K+V55qE57uP6L+H44CC56ys5LiA5byg5Zu+6YeM77yM5bCP546L56ys5LqM5aSp6KaB5Y675LiA5a625aSn5YWs5Y+46Z2i6K+V77yM5LuW56uZ5Zyo6ZWc5a2Q5YmN6Z2i77yM5LiA6YGN5Y+I5LiA6YGN5Zyw57uD5Lmg5LuL57uN6Ieq5bex44CC5LuW5b+D6YeM6Z2e5bi457Sn5byg77yM5ouF5b+D6Ieq5bex5Zue562U5LiN5aW957uP55CG55qE6Zeu6aKY44CC56ys5LqM5aSp77yM5LuW56m/5b6X5b6I5q2j5byP77yM5p2l5Yiw5LqG5YWs5Y+477yM5LiJ5L2N57uP55CG5Z2Q5Zyo5LuW55qE5a+56Z2i44CC5bC9566h5LiA5byA5aeL5pyJ54K55YS/57Sn5byg77yM5L2G5piv5LuW5b6I5b+r5bCx5pS+5p2+5LiL5p2l77yM5oqK5YeG5aSH5aW955qE5YaF5a656K+05b6X5riF5riF5qWa5qWa44CC57uP55CG5Lus5LiA6L655ZCs5LiA6L6554K55aS077yM55yL6LW35p2l5a+55LuW5b6I5ruh5oSP44CC5LiA5Liq5pif5pyf5Lul5ZCO77yM5bCP546L5o6l5Yiw5LqG5YWs5Y+455qE55S16K+d77yM6YCa55+l5LuW5LiL5ZGo5LiA5bCx5Y+v5Lul5p2l5LiK54+t5LqG44CC5LuW6auY5YW05b6X6Lez5LqG6LW35p2l77yM6KeJ5b6X6L+Z5q615pe26Ze055qE5YeG5aSH6YO95piv5YC85b6X55qE44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+        "file": "HSK3_L4_Test06.mp3",
+        "prompt_start_sec": 178.4,
+        "prompt_end_sec": 195.5,
+        "part_track_start_sec": 186.7,
+        "item_cue_sec": 186.7,
+        "next_cue_sec": 510.5,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 178.4
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你觉得现在的年轻人跟父母年轻的时候相比，有什么不同？",
+       "printed_stem": "4.",
+       "prompt_text": "你觉得现在的年轻人跟父母年轻的时候相比，有什么不同？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6KeJ5b6X77yM546w5Zyo55qE5bm06L275Lq66Lef54i25q+N5bm06L2755qE5pe25YCZ55u45q+U77yM5pyJ5b6I5aSa5LiN5ZCM44CC6aaW5YWI5piv55Sf5rS75p2h5Lu244CC5oiR54i25q+N5bm06L2755qE5pe25YCZ77yM5a626YeM5p2h5Lu25LiA6Iis6YO95LiN5aSq5aW977yM5b6I5aSa5Lic6KW/6YO95LiN5oS/5oSP6Iqx6ZKx5Lmw44CC6ICM546w5Zyo55qE5bm06L275Lq65LuO5bCP55Sf5rS75p2h5Lu25q+U6L6D5aW977yM5Lmw5Lic6KW/55qE5pe25YCZ5pu06YeN6KeG6Ieq5bex5Zac5LiN5Zac5qyi44CC5YW25qyh5piv5a+55bel5L2c55qE55yL5rOV44CC54i25q+N6YKj5pe25YCZ6K6k5Li677yM5LiA5Lu95bel5L2c5pyA5aW95LiA55u05YGa5LiL5Y6744CC5L2G5piv546w5Zyo5b6I5aSa5bm06L275Lq66KeJ5b6X77yM5bel5L2c5LiN5LuF5piv5Li65LqG6LWa6ZKx77yM5pu06KaB5YGa6Ieq5bex5oSf5YW06Laj55qE5LqL44CC5Y+m5aSW77yM546w5Zyo55qE5bm06L275Lq65pu05Zac5qyi5Zyo572R5LiK5LqG6Kej5LiW55WM44CB5Lqk5pyL5Y+L44CC5b2T54S277yM5LiN566h5piv5LuA5LmI5pe25YCZ77yM5aSn5a626YO95biM5pyb6Ieq5bex5ZKM5a625Lq66IO96L+H5LiK5bm456aP55qE55Sf5rS744CC5omA5Lul5oiR6KeJ5b6X77yM5bm06L275Lq65ZKM54i25q+N5bqU6K+l5aSa5Lqk5rWB77yM5LqS55u455CG6Kej77yM6L+Z5qC35a626YeM55qE5YWz57O75omN5Lya5pu05aW944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+        "file": "HSK3_L4_Test06.mp3",
+        "prompt_start_sec": 501.3,
+        "prompt_end_sec": 520.72,
+        "part_track_start_sec": 510.5,
+        "item_cue_sec": 510.5,
+        "next_cue_sec": 856.6,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你觉得现在的年轻人跟父母年轻的时候相比，有什么不同？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "面对压力的时候，你一般怎么让自己放松？",
+       "printed_stem": "5.",
+       "prompt_text": "面对压力的时候，你一般怎么让自己放松？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:546w5Zyo5bel5L2c5ZKM55Sf5rS75Lit55qE5Y6L5Yqb6LaK5p2l6LaK5aSn77yM5q+P5Liq5Lq66YO95Lya6YGH5Yiw5Y6L5Yqb44CC5oiR6Z2i5a+55Y6L5Yqb55qE5pe25YCZ77yM5LiA6Iis5pyJ5LiJ5Liq5Yqe5rOV44CC56ys5LiA77yM5oiR5Lya5Y676L+Q5Yqo77yM5q+U5aaC5ri45rOz5oiW6ICF5omT57695q+b55CD44CC6L+Q5Yqo5Ye65rGX5Lul5ZCO77yM5b+D5oOF5Lya5aW95b6I5aSa44CC56ys5LqM77yM5oiR5Lya5om+5aW95pyL5Y+L6IGK5LiA6IGK77yM5oqK5b+D6YeM55qE5LiN5oSJ5b+r6K+05Ye65p2l44CC5pyL5Y+L5LiN5LiA5a6a6IO95biu5oiR6Kej5Yaz6Zeu6aKY77yM5L2G5piv5pyJ5Lq65oS/5oSP5ZCs77yM5oiR5bCx5Lya6KeJ5b6X6L275p2+5LiA5Lqb44CC56ys5LiJ77yM5aaC5p6c5Y6L5Yqb54m55Yir5aSn77yM5oiR5Lya57uZ6Ieq5bex5pS+5LiA5aSp5YGH77yM5LuA5LmI6YO95LiN5oOz77yM5aW95aW9552h5LiA6KeJ44CC5Y+m5aSW77yM5oiR6KeJ5b6X5oqK5aSn55qE5Lu75Yqh5YiG5Li65Yeg5Liq5bCP55qE6YOo5YiG77yM5LiA5q2l5LiA5q2l5Zyw5a6M5oiQ77yM5Lmf6IO95YeP5bCR5Y6L5Yqb44CC5Y6L5Yqb5bm25LiN5LiA5a6a5piv5Z2P5LqL77yM5Y+q6KaB5pa55rOV5a+577yM5a6D5Lmf5Y+v5Lul6K6p5oiR5Lus5Y+Y5b6X5pu05aW944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test06.mp3",
+        "file": "HSK3_L4_Test06.mp3",
+        "prompt_start_sec": 856.6,
+        "prompt_end_sec": 865.28,
+        "part_track_start_sec": 856.6,
+        "item_cue_sec": 856.6,
+        "next_cue_sec": 1205.04,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "面对压力的时候，你一般怎么让自己放松？"
+      }
+     ],
+     "audio_start_sec": 501.3
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

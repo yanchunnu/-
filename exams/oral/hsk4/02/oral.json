@@ -1,0 +1,280 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 4,
+ "set": 2,
+ "level_name": "四级",
+ "set_name": "第二套",
+ "title": "HSK 3.0 四级 口语 模拟试题（二）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+  "duration_sec": 1203.67,
+  "meta_seconds": 1203.7,
+  "tracks": [
+   {
+    "file": "HSK3_L4_Test02.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+    "role": "口语",
+    "duration_sec": 1203.67,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约20分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（四级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约20分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题40秒。",
+    "第二部分　看图说话（第3题）。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "今天我去银行办卡，没想到排队的人特别多。我等了快一个小时，才叫到我的号。银行的工作人员告诉我，以后可以先在手机上取号，到时间再过来，这样就不用等那么久了。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "今天我去银行办卡，没想到排队的人特别多。我等了快一个小时，才叫到我的号。银行的工作人员告诉我，以后可以先在手机上取号，到时间再过来，这样就不用等那么久了。"
+       ],
+       "model_answers": [
+        "b64:5LuW5Y676ZO26KGM5Yqe5Y2h77yM562J5LqG5b+r5LiA5Liq5bCP5pe25omN5Y+r5Yiw5LuW44CC5bel5L2c5Lq65ZGY5bu66K6u5LuW5Lul5ZCO5YWI5Zyo5omL5py65LiK5Y+W5Y+377yM6L+Z5qC35bCx5LiN55So562J6YKj5LmI5LmF5LqG44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+        "file": "HSK3_L4_Test02.mp3",
+        "prompt_start_sec": 50.9,
+        "prompt_end_sec": 80.71,
+        "part_track_start_sec": 63.3,
+        "item_cue_sec": 63.3,
+        "next_cue_sec": 121.0,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "我和小王是高中同学，虽然毕业以后去了不同的城市，但我们的友谊一直没有变。上个月我生病住院，他听说以后，第二天就坐高铁赶过来看我，让我特别感动。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "我和小王是高中同学，虽然毕业以后去了不同的城市，但我们的友谊一直没有变。上个月我生病住院，他听说以后，第二天就坐高铁赶过来看我，让我特别感动。"
+       ],
+       "model_answers": [
+        "b64:5aW55ZKM5bCP546L5piv6auY5Lit5ZCM5a2m77yM5q+V5Lia5ZCO6Jm954S25LiN5Zyo5LiA5Liq5Z+O5biC77yM5L2G5YWz57O75LiA55u05b6I5aW944CC5aW55LiK5Liq5pyI5L2P6Zmi55qE5pe25YCZ77yM5bCP546L56ys5LqM5aSp5bCx5Z2Q6auY6ZOB5p2l55yL5aW577yM5aW55b6I5oSf5Yqo44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 40,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+        "file": "HSK3_L4_Test02.mp3",
+        "prompt_start_sec": 121.0,
+        "prompt_end_sec": 137.39,
+        "part_track_start_sec": 121.0,
+        "item_cue_sec": 121.0,
+        "next_cue_sec": 186.1,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 40
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.9
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据三张图片讲一个完整的故事。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据三张图片讲一个完整的故事。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据三张图片讲一个完整的故事。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5ZCM5LqL5LmL6Ze05LqS55u45biu5Yqp55qE5pWF5LqL44CC56ys5LiA5byg5Zu+6YeM77yM5LiL54+t55qE5pe25YCZ5b+954S25LiL6LW35LqG5aSn6Zuo77yM5bCP5p2O56uZ5Zyo5YWs5Y+46Zeo5Y+j77yM55yL6LW35p2l5b6I552A5oCl44CC5Y6f5p2l5aW55pep5LiK5Ye66Zeo55qE5pe25YCZ5rKh5pyJ5bim5Lye77yM546w5Zyo5LiN55+l6YGT6K+l5oCO5LmI5Zue5a6244CC6L+Z5pe277yM5aW555qE5ZCM5LqL5bCP5byg6LWw5LqG6L+H5p2l77yM5oqK6Ieq5bex55qE5Lye5YCf57uZ5LqG5aW544CC5bCP5byg6K+05LuW5a625bCx5Zyo6ZmE6L+R77yM6LeR5Yeg5q2l5bCx5Yiw5LqG77yM6K6p5aW55Y2D5LiH5Yir5a6i5rCU44CC56ys5LqM5aSp5pep5LiK77yM5bCP5p2O5oqK5Lye6L+Y57uZ5LqG5bCP5byg77yM6L+Y5LiT6Zeo57uZ5LuW5Lmw5LqG5LiA5p2v54Ot5ZKW5ZWh44CC5aW55LiA5qyh5Y+I5LiA5qyh5Zyw6K+06LCi6LCi77yM5Lik5Liq5Lq66YO95byA5b+D5Zyw56yR5LqG44CC5oiR6KeJ5b6X77yM5ZCM5LqL5LmL6Ze05LiA5Liq5bCP5bCP55qE5biu5Yqp77yM5bCx6IO96K6p5aSn5a6255qE5YWz57O75Y+Y5b6X5pu05Yqg5aW944CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+        "file": "HSK3_L4_Test02.mp3",
+        "prompt_start_sec": 177.7,
+        "prompt_end_sec": 194.84,
+        "part_track_start_sec": 186.1,
+        "item_cue_sec": 186.1,
+        "next_cue_sec": 509.9,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 177.7
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "如果你和好朋友发生了误会，你会怎么解决？",
+       "printed_stem": "4.",
+       "prompt_text": "如果你和好朋友发生了误会，你会怎么解决？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5pyL5Y+L5LmL6Ze05Y+R55Sf6K+v5Lya5piv5b6I5q2j5bi455qE5LqL77yM5YWz6ZSu5piv5oCO5LmI6Kej5Yaz44CC5aaC5p6c5oiR5ZKM5aW95pyL5Y+L5pyJ5LqG6K+v5Lya77yM5oiR6aaW5YWI5Lya6K6p6Ieq5bex5Ya36Z2Z5LiL5p2l77yM5LiN5Zyo55Sf5rCU55qE5pe25YCZ6K+06Zq+5ZCs55qE6K+d44CC54S25ZCO77yM5oiR5Lya5YWI57qm5LuW5Ye65p2l77yM5om+5LiA5Liq5a6J6Z2Z55qE5Zyw5pa55aW95aW96LCI5LiA6LCI44CC5oiR5Lya6K6k55yf5ZCs5LuW55qE5oOz5rOV77yM5byE5riF5qWa6Zeu6aKY5Yiw5bqV5Ye65Zyo5ZOq6YeM44CC6KaB5piv5oiR5YGa6ZSZ5LqG77yM5oiR5bCx6K6k55yf5Zyw5ZCR5LuW6YGT5q2J44CC6KaB5piv5LuW6K+v5Lya5LqG5oiR77yM5oiR5Lmf5Lya6ICQ5b+D5Zyw5oqK5LqL5oOF6Kej6YeK5riF5qWa44CC5oiR6KeJ5b6X77yM55yf5q2j55qE5pyL5Y+L5LiN5Lya5Zug5Li65LiA5qyh6K+v5Lya5bCx5YiG5byA44CC55u45Y+N77yM5oqK6K+v5Lya6Kej5Yaz5Lul5ZCO77yM5Lik5Liq5Lq655qE5Y+L6LCK5b6A5b6A5Lya5Y+Y5b6X5pu05rex44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+        "file": "HSK3_L4_Test02.mp3",
+        "prompt_start_sec": 500.7,
+        "prompt_end_sec": 518.64,
+        "part_track_start_sec": 509.9,
+        "item_cue_sec": 509.9,
+        "next_cue_sec": 854.5,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "如果你和好朋友发生了误会，你会怎么解决？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "为了保护环境，你觉得我们在生活中可以做些什么？",
+       "printed_stem": "5.",
+       "prompt_text": "为了保护环境，你觉得我们在生活中可以做些什么？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:546w5Zyo546v5aKD6Zeu6aKY6LaK5p2l6LaK5Lil6YeN77yM5L+d5oqk546v5aKD5piv5q+P5Liq5Lq655qE6LSj5Lu744CC5oiR6KeJ5b6X77yM5oiR5Lus5Y+v5Lul5LuO6Lqr6L6555qE5bCP5LqL5YGa6LW344CC6aaW5YWI77yM5Ye66Zeo55qE5pe25YCZ6IO95Z2Q5Zyw6ZOB44CB5YWs5Lqk6L2m5oiW6ICF6aqR6Ieq6KGM6L2m77yM5bCx5LiN6KaB5byA6L2m44CC5YW25qyh77yM5Y676LaF5biC5Lmw5Lic6KW/5pe277yM5Y+v5Lul6Ieq5bex5bim6KKL5a2Q77yM5LiN6KaB5q+P5qyh6YO95Lmw5paw55qE44CC5Y+m5aSW77yM5Zyo5a626YeM6KaB6IqC57qm55So5rC044CB55So55S177yM56a75byA5oi/6Ze05pe26K6w5b6X5YWz54Gv44CC6L+Y5pyJ77yM5ZCD6aWt55qE5pe25YCZ5LiN6KaB54K55aSq5aSa6I+c77yM5ZCD5LiN5a6M55qE5Y+v5Lul5bim5Zue5a6277yM5LiN6KaB5rWq6LS544CC6L+Z5Lqb5LqL5oOF6Jm954S25b6I5bCP77yM5L2G5piv5aaC5p6c5q+P5Liq5Lq66YO96IO95Z2a5oyB5Y675YGa77yM5bCx6IO957uZ546v5aKD5bim5p2l5b6I5aSn55qE5Y+Y5YyW44CC5oiR55u45L+h77yM5Y+q6KaB5aSn5a625LiA6LW35Yqq5Yqb77yM5oiR5Lus55qE5Z+O5biC5LiA5a6a5Lya5Y+Y5b6X5pu05Yqg576O5Li944CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level4/HSK3_L4_Test02.mp3",
+        "file": "HSK3_L4_Test02.mp3",
+        "prompt_start_sec": 854.5,
+        "prompt_end_sec": 863.92,
+        "part_track_start_sec": 854.5,
+        "item_cue_sec": 854.5,
+        "next_cue_sec": 1203.67,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "为了保护环境，你觉得我们在生活中可以做些什么？"
+      }
+     ],
+     "audio_start_sec": 500.7
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

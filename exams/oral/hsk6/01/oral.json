@@ -1,0 +1,282 @@
+{
+ "schema": "hsk3-oral-huihua-v1",
+ "level": 6,
+ "set": 1,
+ "level_name": "六级",
+ "set_name": "第一套",
+ "title": "HSK 3.0 六级 口语 模拟试题（一）",
+ "language": "zh",
+ "item_count": 5,
+ "oral_item_count": 5,
+ "source": "HSK3.0 口语模拟试题",
+ "audio": {
+  "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+  "duration_sec": 1404.55,
+  "meta_seconds": 1404.5,
+  "tracks": [
+   {
+    "file": "HSK3_L6_Test01.mp3",
+    "src": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+    "url_player": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+    "role": "口语",
+    "duration_sec": 1404.55,
+    "covers_questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "speaking",
+   "name": "口语",
+   "item_count": 5,
+   "item_range": [
+    1,
+    5
+   ],
+   "time": "全部考试约23分钟（含准备时间10分钟）。",
+   "instructions": [
+    "HSK（六级）口语分三部分，共5题：",
+    "1．听后复述（2题）",
+    "2．看图说话（1题）",
+    "3．回答问题（2题）",
+    "全部考试约23分钟（含准备时间10分钟）。",
+    "第一部分　听后复述（第1-2题）。请听一段话，然后用自己的话复述。每题1.5分钟。",
+    "第二部分　看图说话（第3题）。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+    "第三部分　回答问题（第4-5题）。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。"
+   ],
+   "audio_track": "oral",
+   "parts": [
+    {
+     "id": "speaking-1",
+     "name": "第一部分　听后复述",
+     "item_range": [
+      1,
+      2
+     ],
+     "item_count": 2,
+     "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题1.5分钟。",
+     "prep_seconds": 0,
+     "items": [
+      {
+       "number": 1,
+       "oral_number": 1,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "1.",
+       "prompt_text": "河北有一座用石头建成的桥，叫赵州桥，到现在已经有一千四百多年的历史了。它是一位叫李春的人设计的。这座桥最特别的地方，是在大桥洞的两边又各开了两个小桥洞。这样一来，不但减轻了桥的重量，节省了石头，而且发大水的时候，水可以从小桥洞流过去，减少了水对桥的冲击。正因为如此，赵州桥经历了多次洪水和地震，依旧好好地立在河上。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "河北有一座用石头建成的桥，叫赵州桥，到现在已经有一千四百多年的历史了。它是一位叫李春的人设计的。这座桥最特别的地方，是在大桥洞的两边又各开了两个小桥洞。这样一来，不但减轻了桥的重量，节省了石头，而且发大水的时候，水可以从小桥洞流过去，减少了水对桥的冲击。正因为如此，赵州桥经历了多次洪水和地震，依旧好好地立在河上。"
+       ],
+       "model_answers": [
+        "b64:5rKz5YyX55qE6LW15bee5qGl5pyJ5LiA5Y2D5Zub55m+5aSa5bm055qE5Y6G5Y+y77yM5piv5p2O5pil6K6+6K6h55qE44CC5a6D5Zyo5aSn5qGl5rSe5Lik6L655ZCE5byA5LqG5Lik5Liq5bCP5qGl5rSe77yM5pei5YeP6L275LqG5qGl55qE6YeN6YeP44CB6IqC55yB5LqG55+z5aS077yM5Y+I6IO96K6p5rSq5rC05LuO5bCP5qGl5rSe5rWB6L+H5Y6777yM5YeP5bCR5Yay5Ye744CC5omA5Lul5a6D57uP5Y6G5LqG5b6I5aSa5qyh5rSq5rC05ZKM5Zyw6ZyH77yM5L6d5pen56uL5Zyo5rKz5LiK44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+        "file": "HSK3_L6_Test01.mp3",
+        "prompt_start_sec": 50.8,
+        "prompt_end_sec": 98.45,
+        "part_track_start_sec": 63.1,
+        "item_cue_sec": 63.1,
+        "next_cue_sec": 188.8,
+        "includes_part_instructions": true,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      },
+      {
+       "number": 2,
+       "oral_number": 2,
+       "type": "听后复述",
+       "stem": "请听一段话，然后用自己的话复述。",
+       "printed_stem": "2.",
+       "prompt_text": "在很多家庭里，修理家具、安装电器用的工具一年也用不了几次，却占了不少地方。于是，有的社区开了一个“工具共享站”。居民把家里闲着的工具放到这里，需要的时候凭社区卡免费借，用完按时归还。工作人员说，开业半年来，工具已经被借了三千多次。这种做法不仅帮大家省了钱，还让原本不太来往的邻居们熟悉了起来。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [
+        "在很多家庭里，修理家具、安装电器用的工具一年也用不了几次，却占了不少地方。于是，有的社区开了一个“工具共享站”。居民把家里闲着的工具放到这里，需要的时候凭社区卡免费借，用完按时归还。工作人员说，开业半年来，工具已经被借了三千多次。这种做法不仅帮大家省了钱，还让原本不太来往的邻居们熟悉了起来。"
+       ],
+       "model_answers": [
+        "b64:5b6I5aSa5a625bqt55qE5bel5YW35LiA5bm055So5LiN5LqG5Yeg5qyh77yM5Y205b6I5Y2g5Zyw5pa544CC5omA5Lul5pyJ55qE56S+5Yy65byA5LqG4oCc5bel5YW35YWx5Lqr56uZ4oCd77yM5bGF5rCR5oqK6Zey552A55qE5bel5YW35pS+6L+b5p2l77yM5Yet56S+5Yy65Y2h5YWN6LS55YCf77yM55So5a6M5b2S6L+Y44CC5Y2K5bm05p2l5bey57uP5YCf5LqG5LiJ5Y2D5aSa5qyh77yM5pei5biu5aSn5a6255yB5LqG6ZKx77yM5Y+I6K6p6YK75bGF5Lus54af5oKJ5LqG6LW35p2l44CC"
+       ],
+       "prep_seconds": 0,
+       "response_seconds": 90,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+        "file": "HSK3_L6_Test01.mp3",
+        "prompt_start_sec": 188.8,
+        "prompt_end_sec": 222.57,
+        "part_track_start_sec": 188.8,
+        "item_cue_sec": 188.8,
+        "next_cue_sec": 325.5,
+        "includes_part_instructions": false,
+        "end_rule": "end of the 提示音 beep after the stimulus",
+        "response_seconds": 90
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 50.8
+    },
+    {
+     "id": "speaking-2",
+     "name": "第二部分　看图说话",
+     "item_range": [
+      3,
+      3
+     ],
+     "item_count": 1,
+     "instructions": "第3题：看图说话。请根据这组图片（四张）说一段话，可以写提纲。准备时间3分钟，答题时间2分钟。",
+     "prep_seconds": 180,
+     "items": [
+      {
+       "number": 3,
+       "oral_number": 3,
+       "type": "看图说话",
+       "stem": "请根据这组图片说一段话。",
+       "printed_stem": "3.",
+       "prompt_text": "请根据这组图片说一段话。",
+       "prompt_text_visible_during_exam": false,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [
+        "images/q3_panel1.jpg",
+        "images/q3_panel2.jpg",
+        "images/q3_panel3.jpg",
+        "images/q3_panel4.jpg"
+       ],
+       "picture_labels": [
+        "图1",
+        "图2",
+        "图3",
+        "图4"
+       ],
+       "transcript": [],
+       "model_answers": [
+        "b64:6L+Z57uE5Zu+54mH6K6y55qE5piv5bCP6ZmI5LiA5qyh5oSP5aSW55qE5peF6KGM57uP5Y6G44CC56ys5LiA5byg5Zu+6YeM77yM5bCP6ZmI5pys5p2l5omT566X5Z2Q6aOe5py65Y675Y2X5pa55peF5ri477yM5LiN5paZ6YKj5aSp5LiL5LqG5LiA5Zy65aSn6Zuq77yM6Iiq54+t5YWo6YOo6KKr5Y+W5raI5LqG44CC55yL552A5py65Zy66YeM5oyk5ruh5LqG552A5oCl55qE5LmY5a6i77yM5aW55LiA5pe25LiN55+l6YGT6K+l5oCO5LmI5Yqe5omN5aW944CC5aW55oOz77yM5LiO5YW25Zyo5py65Zy65bmy562J77yM5LiN5aaC5o2i5LiA56eN5Lqk6YCa5pa55byP77yM5LqO5piv6LW25b+Z5Zyo5omL5py65LiK5Lmw5LqG5LiA5byg6auY6ZOB56Wo44CC56ys5LqM5byg5Zu+6YeM77yM5bCP6ZmI5oC7566X5Z2Q5LiK5LqG6auY6ZOB44CC6Jm954S25q+U5Y6f6K6h5YiS5pma5LqG5Y2K5aSp77yM5L2G5aW555qE5b+D5oOF5YCS5piv6L275p2+5LqG5LiN5bCR44CC56ys5LiJ5byg5Zu+6YeM77yM5Z2Q5Zyo5aW55peB6L6555qE5piv5LiA5L2N6ICB54i354i344CC5Lik5Liq5Lq66IGK552A6IGK552A77yM6ICB54i354i355+l6YGT5aW55piv5Y675peF5ri455qE77yM5L6/54Ot5oOF5Zyw5ZCR5aW55o6o6I2Q5LqG6Ieq5bex55qE5a625Lmh44CC6YKj5piv5LiA5Liq5LiN5aSq5pyJ5ZCN55qE5Y+k6ZWH44CC6ICB54i354i36K+077yM6YKj6YeM55qE6aOO5pmv5pyq5b+F5q+U5pyJ5ZCN55qE5pmv54K55beu77yM6ICM5LiU5ri45a6i5bCR77yM5Lic6KW/5Lmf5L6/5a6c44CC5bCP6ZmI5ZCs5LqG54m55Yir5Yqo5b+D77yM5bmy6ISG5pS55Y+Y5LqG6K6h5YiS77yM5Yaz5a6a6Lef6ICB54i354i35LiA5ZCM5Y6755yL55yL44CC56ys5Zub5byg5Zu+6YeM77yM5bCP6ZmI6LWw5Zyo5Y+k6ZWH56qE56qE55qE6ICB6KGX5LiK77yM5Lik6L655piv5Lyg57uf55qE6ICB5oi/5a2Q77yM5LiA5p2h5bCP5rKz5LuO6ZWH5a2Q5Lit6Ze05rWB6L+H44CC5aW55LiN5pe25YGc5LiL5p2l5ouN54Wn77yM6L+Y5bCd5LqG5aW95Yeg56eN5b2T5Zyw55qE5bCP5ZCD44CC5ZCO5p2l5aW56K+077yM6L+Z5piv5aW56LWw6L+H55qE5pyA6Zq+5b+Y55qE5LiA5qyh5peF6KGM44CC6L+Z5Liq5pWF5LqL5ZGK6K+J5oiR5Lus77yM6K6h5YiS6KKr5omT5Lmx55qE5pe25YCZ77yM5o2i5Liq6KeS5bqm55yL6Zeu6aKY77yM5oSP5aSW5Lmf6K645Lya5Y+Y5oiQ5oOK5Zac44CC"
+       ],
+       "prep_seconds": 180,
+       "response_seconds": 120,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+        "file": "HSK3_L6_Test01.mp3",
+        "prompt_start_sec": 312.9,
+        "prompt_end_sec": 333.3,
+        "part_track_start_sec": 325.5,
+        "item_cue_sec": 325.5,
+        "next_cue_sec": 648.3,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 120
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading)."
+      }
+     ],
+     "audio_start_sec": 312.9
+    },
+    {
+     "id": "speaking-3",
+     "name": "第三部分　回答问题",
+     "item_range": [
+      4,
+      5
+     ],
+     "item_count": 2,
+     "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2.5分钟。",
+     "prep_seconds": 210,
+     "items": [
+      {
+       "number": 4,
+       "oral_number": 4,
+       "type": "回答问题",
+       "stem": "你认为让一个城市的居民感到幸福，最重要的因素是什么？",
+       "printed_stem": "4.",
+       "prompt_text": "你认为让一个城市的居民感到幸福，最重要的因素是什么？",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5oiR6K6k5Li677yM5LiA5Liq5Z+O5biC6IO95LiN6IO96K6p5Lq65oSf5Yiw5bm456aP77yM5LiN6IO95Y+q55yL57uP5rWO5Y+R5bGV5b6X5b+r5LiN5b+r77yM5pu06KaB55yL5pmu6YCa5Lq655qE55Sf5rS76LSo6YeP44CC5Zyo5oiR55yL5p2l77yM5pyA6YeN6KaB55qE5Zug57Sg5pyJ5LiJ5Liq77ya5a6J5YWo44CB5pa55L6/5ZKM5Lq65LiO5Lq65LmL6Ze055qE5rip5bqm44CC6aaW5YWI5piv5a6J5YWo44CC5Yeh5piv6K6p5Lq65oSf5Yiw5bm456aP55qE5Z+O5biC77yM6YO95b+F6aG76K6p5bGF5rCR5pma5LiK6LWw5Zyo6KGX5LiK5LiN5a6z5oCV77yM5a2p5a2Q5LiK5a2m5a626ZW/5LiN55So5ouF5b+D44CC5YW25qyh5piv55Sf5rS75pa55L6/55qE56iL5bqm77yM5q+U5aaC55yL55eF5piv5ZCm5pa55L6/77yM5YWs5YWx5Lqk6YCa5piv5ZCm5Y+R6L6+77yM5a626ZmE6L+R5pyJ5rKh5pyJ5YWs5Zut5ZKM5Zu+5Lmm6aaG44CC6L+Z5Lqb55yL6LW35p2l5piv5bCP5LqL77yM5Y2055u05o6l5b2x5ZON552A5q+P5Liq5Lq65q+P5aSp55qE5b+D5oOF44CC56ys5LiJ5piv5Lq65LiO5Lq65LmL6Ze055qE5YWz57O744CC5LiA5Liq5Z+O5biC5bCx566X5YaN5Y+R6L6+77yM5aaC5p6c6YK75bGF5LmL6Ze06LCB5Lmf5LiN55CG6LCB77yM5Lq65Lus5Lmf5b6I6Zq+5oqK6L+Z6YeM5b2T5oiQ55yf5q2j55qE5a6244CC6Iez5LqO5oi/5Lu35ZKM5pS25YWl77yM5b2T54S25Lmf5b6I6YeN6KaB77yM5L2G5a6D5Lus5pyq5b+F6IO95Yaz5a6a5LiA5Liq5Lq65bm456aP5LiN5bm456aP44CC5oiR5pyJ5Liq5pyL5Y+L5bCx5pS+552A5aSn5Z+O5biC55qE6auY5bel6LWE5LiN6KaB77yM5Zue5Yiw5LqG55Sf5rS76IqC5aWP6L6D5Li657yT5oWi55qE5bCP5Z+O5biC77yM5LuW6K+0546w5Zyo5q+P5aSp6YO96L+H5b6X5b6I6LiP5a6e44CC5Y+v6KeB77yM5Z+O5biC6LaK5aSn6LaK5aW944CB5Y+R5bGV6LaK5b+r6LaK5aW955qE55yL5rOV77yM546w5Zyo5bey57uP5Zyo5oWi5oWi5pS55Y+Y5LqG44CC5oC75LmL77yM5LiA5Liq5Z+O5biC5Y+q5pyJ55yf5q2j5oqK5Lq65pS+5Zyo56ys5LiA5L2N77yM5omN6IO95oiQ5Li66K6p5Lq65oSf5Yiw5bm456aP55qE5Zyw5pa544CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+        "file": "HSK3_L6_Test01.mp3",
+        "prompt_start_sec": 639.2,
+        "prompt_end_sec": 658.62,
+        "part_track_start_sec": 648.3,
+        "item_cue_sec": 648.3,
+        "next_cue_sec": 1024.5,
+        "includes_part_instructions": true,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "你认为让一个城市的居民感到幸福，最重要的因素是什么？"
+      },
+      {
+       "number": 5,
+       "oral_number": 5,
+       "type": "回答问题",
+       "stem": "有人说“慢就是快”，你赞成这个观点吗？请说明理由。",
+       "printed_stem": "5.",
+       "prompt_text": "有人说“慢就是快”，你赞成这个观点吗？请说明理由。",
+       "prompt_text_visible_during_exam": true,
+       "options": [],
+       "answer": null,
+       "answer_mode": "spoken",
+       "pictures": [],
+       "picture_labels": [],
+       "transcript": [],
+       "model_answers": [
+        "b64:5a+55LqO4oCc5oWi5bCx5piv5b+r4oCd6L+Z5Liq6K+05rOV77yM5oiR5piv6Z2e5bi46K6k5ZCM55qE44CC4oCc5oWi5bCx5piv5b+r4oCd55qE5oSP5oCd5piv77yM5YGa5LqL55qE5pe25YCZ5YWI5pS+5oWi6YCf5bqm77yM5oqK5Z+656GA5omT5aW977yM5LuO6ZW/6L+c5p2l55yL77yM5Y+N6ICM6IO95pu05b+r5Zyw6L6+5Yiw55uu5qCH44CC5b6I5aSa5Lq65YGa5LqL5LiA5ZCR6L+95rGC6YCf5bqm77yM5biM5pyb6ams5LiK5bCx6IO955yL5Yiw57uT5p6c44CC5Y+v5piv77yM5aSq552A5oCl5b6A5b6A5Lya6K6p5LqL5oOF5Y+Y5b6X5pu057Of44CC5bCx5ou/5a2m5aSW6K+t5p2l6K+077yM5pyJ55qE5Lq65LiN6YeN6KeG5Y+R6Z+z5ZKM5Z+656GA6K+t5rOV77yM5LiA5byA5aeL5aW95YOP6L+b5q2l5b6X5b6I5b+r77yM5Y+v5Yiw5LqG5LiA5a6a56iL5bqm5bCx5YaN5Lmf5o+Q6auY5LiN5LqG5LqG77yM5Y+q5aW95LuO5aS05YaN5p2l44CC6ICM6YKj5Lqb5LiA5byA5aeL5a2m5b6X6L6D5oWi44CB5LiA5q2l5LiA5Liq6ISa5Y2w55qE5Lq677yM5ZCO5p2l5YCS5piv6L+b5q2l5b6X6LaK5p2l6LaK5b+r44CC5bel5L2c5Lmf5piv5LiA5qC344CC5LiA5Lu95oql5ZGK6KaB5piv5YaZ5b6X5YyG5YyG5b+Z5b+Z77yM6ZSZ6K+v5b6I5aSa77yM5bCx5b6X5LiA5YaN5L+u5pS577yM57uT5p6c6Iqx55qE5pe26Ze05pu05aSa44CC5b2T54S277yM4oCc5oWi4oCd5bm25LiN562J5LqO5ouW5bu25ZKM5LiN6K6k55yf77yM6ICM5piv5oyH6K6k55yf44CB5pyJ6K6h5YiS5Zyw5YGa5LqL44CC5Zyo6L+Z5Liq5LuA5LmI6YO96K6y56m25pWI546H55qE5pe25Luj77yM5oiR5Lus5pu06ZyA6KaB5a2m5Lya5Zyo6K+l5oWi55qE5Zyw5pa55oWi5LiL5p2l44CC5Zug5q2k5oiR6K6k5Li677yM5oWi5LiN5piv5rWq6LS55pe26Ze077yM6ICM5piv5Li65LqG6LWw5b6X5pu06LiP5a6e44CB5pu06L+c44CC"
+       ],
+       "prep_seconds": 210,
+       "response_seconds": 150,
+       "audio": {
+        "url": "https://yanchunnu.github.io/HSK3.0huihua/level6/HSK3_L6_Test01.mp3",
+        "file": "HSK3_L6_Test01.mp3",
+        "prompt_start_sec": 1024.5,
+        "prompt_end_sec": 1034.82,
+        "part_track_start_sec": 1024.5,
+        "item_cue_sec": 1024.5,
+        "next_cue_sec": 1404.55,
+        "includes_part_instructions": false,
+        "end_rule": "end of \"现在开始准备…\" announcement, before the recorded preparation silence",
+        "response_seconds": 150
+       },
+       "grading": "Open spoken response; show model answer after submit (no automatic grading).",
+       "question": "有人说“慢就是快”，你赞成这个观点吗？请说明理由。"
+      }
+     ],
+     "audio_start_sec": 639.2
+    }
+   ]
+  }
+ ],
+ "answers_obfuscation": "model_answers use the b64: prefix (UTF-8 Base64), same as exams/hsk4/01/exam.json"
+}

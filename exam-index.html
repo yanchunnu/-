@@ -16,14 +16,20 @@
   <main class="wrap">
     <section class="card start-card">
       <h1>可用试卷</h1>
-      <p class="lead">每套试卷分为笔试和口试。当前先开放四级第一套，供检查后再扩展到其他级别和套题。</p>
-      <div id="set-list" class="set-list">正在加载目录…</div>
+      <p class="lead">笔试目前开放四级第一套。口试使用单独的会话模拟试题，开放三级至六级各十套。</p>
+      <h2>笔试</h2>
+      <div id="written-list" class="set-list">正在加载目录…</div>
+      <h2>口试</h2>
+      <div id="oral-list" class="set-list">正在加载目录…</div>
     </section>
   </main>
   <p class="footer-note">学习用模拟考试 · 静态页面，无需登录</p>
   <script>
+    function fail(id) {
+      document.getElementById(id).textContent = "目录加载失败，请刷新页面。";
+    }
     fetch("exams/catalog.json").then(function (res) { return res.json(); }).then(function (catalog) {
-      const root = document.getElementById("set-list");
+      const root = document.getElementById("written-list");
       root.innerHTML = "";
       (catalog.exams || []).forEach(function (exam) {
         const written = document.createElement("a");
@@ -31,16 +37,21 @@
         written.href = "exam.html?level=" + exam.level + "&set=" + exam.set;
         written.innerHTML = "<span><strong>" + exam.title + " · 笔试</strong><br>" + (exam.level_name || "") + " · " + (exam.set_name || "") + " · 听力、阅读、书写 · " + (exam.written_item_count || 70) + " 题</span><span>进入笔试</span>";
         root.appendChild(written);
+      });
+      if (!(catalog.exams || []).length) root.textContent = "暂无笔试试卷。";
+    }).catch(function () { fail("written-list"); });
+    fetch("exams/oral/catalog.json").then(function (res) { return res.json(); }).then(function (catalog) {
+      const root = document.getElementById("oral-list");
+      root.innerHTML = "";
+      (catalog.oral_exams || []).forEach(function (exam) {
         const oral = document.createElement("a");
         oral.className = "set-link";
         oral.href = "oral.html?level=" + exam.level + "&set=" + exam.set;
-        oral.innerHTML = "<span><strong>" + (exam.level_name || "") + (exam.set_name || "") + "口试</strong><br>口语 · 第1–" + (exam.oral_item_count || 5) + "题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
+        oral.innerHTML = "<span><strong>" + (exam.title || ((exam.level_name || "") + (exam.set_name || "") + "口试")) + "</strong><br>口语 · 第1–" + (exam.oral_item_count || 5) + "题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
         root.appendChild(oral);
       });
-      if (!(catalog.exams || []).length) root.textContent = "暂无试卷。";
-    }).catch(function () {
-      document.getElementById("set-list").textContent = "目录加载失败，请刷新页面。";
-    });
+      if (!(catalog.oral_exams || []).length) root.textContent = "暂无口试试卷。";
+    }).catch(function () { fail("oral-list"); });
   </script>
 </body>
 </html>

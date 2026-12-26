@@ -153,7 +153,7 @@
   }
 
   function fillSelectors() {
-    const exams = (state.catalog && state.catalog.exams) || [];
+    const exams = (state.catalog && (state.catalog.oral_exams || state.catalog.exams)) || [];
     const levels = Array.from(new Set(exams.map(function (e) { return e.level; })));
     els.level.innerHTML = "";
     (levels.length ? levels : [4]).forEach(function (lv) {
@@ -261,10 +261,9 @@
       els.question.appendChild(stem);
     }
     if (item.pictures && item.pictures.length) {
-      const panels = item.pictures.filter(function (p) { return p.indexOf("panel") !== -1; });
-      const show = panels.length ? panels : item.pictures.slice(0, 1);
+      const show = item.pictures;
       const row = document.createElement("div");
-      if (show.length > 1) row.className = "picture-row";
+      if (show.length > 1) row.className = "picture-row" + (show.length > 3 ? " picture-row-many" : "");
       show.forEach(function (pic, idx) {
         const img = document.createElement("img");
         img.className = "picture";
@@ -706,7 +705,7 @@
     state.name = els.name.value.trim();
     state.practice = els.practice.checked;
     localStorage.setItem("hsk-exam-name", state.name);
-    const packed = await Data.loadExam(state.level, state.set, state.catalog);
+    const packed = await Data.loadOralExam(state.level, state.set, state.catalog);
     state.exam = packed.exam;
     state.entry = packed.entry;
     state.items = collectOralItems(state.exam);
@@ -756,7 +755,7 @@
   async function init() {
     bind();
     const params = new URLSearchParams(location.search);
-    state.catalog = await Data.loadCatalog();
+    state.catalog = await Data.loadOralCatalog();
     fillSelectors();
     const level = Number(params.get("level") || 4);
     const set = Number(params.get("set") || 1);
