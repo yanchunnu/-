@@ -3546,15 +3546,19 @@
         71,
         75
       ],
-      "time": "约10分钟",
+      "time": "约20分钟（含准备时间10分钟）",
       "section_max_items": 5,
       "points_per_item": null,
       "section_max_points": null,
       "instructions": [
-        "口语考试分三部分，共五题。",
-        "第一部分　听后复述（第71-72题），每题40秒。",
-        "第二部分　看图说话（第73题），作答时间为2分钟。",
-        "第三部分　回答问题（第74-75题），每题2分钟。"
+        "HSK（四级）口语分三部分，共5题：",
+        "1．听后复述（2题）",
+        "2．看图说话（1题）",
+        "3．回答问题（2题）",
+        "全部考试约20分钟（含准备时间10分钟）。",
+        "第一部分　听后复述（第1-2题），每题40秒。听完后立即复述，没有单独准备时间。",
+        "第二部分　看图说话（第3题），准备时间3分钟，答题时间2分钟。",
+        "第三部分　回答问题（第4-5题），每题准备时间3.5分钟，回答时间2分钟。"
       ],
       "audio_track": "part3",
       "parts": [
@@ -3566,14 +3570,14 @@
             72
           ],
           "item_count": 2,
-          "instructions": "请听一段话，然后用自己的话复述。",
+          "instructions": "第1-2题：听后复述。请听一段话，然后用自己的话复述。每题40秒。",
           "response_time": "每题40秒",
           "items": [
             {
               "number": 71,
               "type": "听后复述",
               "stem": "请听一段话，然后用自己的话复述。",
-              "printed_stem": "71. （40秒）",
+              "printed_stem": "1. （40秒）",
               "options": [],
               "answer": null,
               "answer_mode": "spoken_or_text",
@@ -3592,15 +3596,19 @@
                 "part_track": "part3",
                 "part_track_start_sec": 15.16,
                 "response_seconds": 40,
-                "note": "听后复述, 每题40秒"
+                "note": "听后复述, 每题40秒",
+                "prompt_start_sec": 0.0,
+                "prompt_end_sec": 38.2
               },
-              "grading": "Open spoken response. Model answer is the passage printed in the answer booklet."
+              "grading": "Open spoken response. Model answer is the passage printed in the answer booklet.",
+              "oral_number": 1,
+              "prep_seconds": 0
             },
             {
               "number": 72,
               "type": "听后复述",
               "stem": "请听一段话，然后用自己的话复述。",
-              "printed_stem": "72. （40秒）",
+              "printed_stem": "2. （40秒）",
               "options": [],
               "answer": null,
               "answer_mode": "spoken_or_text",
@@ -3619,11 +3627,17 @@
                 "part_track": "part3",
                 "part_track_start_sec": 78.19,
                 "response_seconds": 40,
-                "note": "听后复述, 每题40秒"
+                "note": "听后复述, 每题40秒",
+                "prompt_start_sec": 78.19,
+                "prompt_end_sec": 102.4
               },
-              "grading": "Open spoken response. Model answer is the passage printed in the answer booklet."
+              "grading": "Open spoken response. Model answer is the passage printed in the answer booklet.",
+              "oral_number": 2,
+              "prep_seconds": 0
             }
-          ]
+          ],
+          "audio_start_sec": 0.0,
+          "prep_time": "无单独准备时间"
         },
         {
           "id": "speaking-2",
@@ -3633,7 +3647,7 @@
             73
           ],
           "item_count": 1,
-          "instructions": "请按顺序看三张图，并连起来讲一个故事。时间为2分钟。",
+          "instructions": "第3题：看图说话。请按顺序看三张图，并连起来讲一个故事。准备时间3分钟，答题时间2分钟。",
           "response_time": "2分钟",
           "items": [
             {
@@ -3664,11 +3678,17 @@
                 "part_track": "part3",
                 "part_track_start_sec": 151.15,
                 "response_seconds": 120,
-                "note": "看图说话, 2分钟; the number is announced, no spoken prompt"
+                "note": "看图说话, 2分钟; the number is announced, no spoken prompt",
+                "prompt_start_sec": 142.35,
+                "prompt_end_sec": 152.4
               },
-              "grading": "Open spoken response. Model story is printed in the answer booklet."
+              "grading": "Open spoken response. Model story is printed in the answer booklet.",
+              "oral_number": 3,
+              "prep_seconds": 180
             }
-          ]
+          ],
+          "audio_start_sec": 142.35,
+          "prep_time": "准备时间3分钟"
         },
         {
           "id": "speaking-3",
@@ -3678,7 +3698,7 @@
             75
           ],
           "item_count": 2,
-          "instructions": "请用汉语回答。每题2分钟。",
+          "instructions": "第4-5题：回答问题。请用汉语回答。每题准备时间3.5分钟，回答时间2分钟。",
           "response_time": "每题2分钟",
           "items": [
             {
@@ -3700,9 +3720,13 @@
                 "part_track": "part3",
                 "part_track_start_sec": 279.17,
                 "response_seconds": 120,
-                "note": "回答问题, 每题2分钟"
+                "note": "回答问题, 每题2分钟",
+                "prompt_start_sec": 272.3,
+                "prompt_end_sec": 288.5
               },
-              "grading": "Open spoken response. Model answer is printed in the answer booklet."
+              "grading": "Open spoken response. Model answer is printed in the answer booklet.",
+              "oral_number": 4,
+              "prep_seconds": 210
             },
             {
               "number": 75,
@@ -3723,11 +3747,17 @@
                 "part_track": "part3",
                 "part_track_start_sec": 408.46,
                 "response_seconds": 120,
-                "note": "回答问题, 每题2分钟"
+                "note": "回答问题, 每题2分钟",
+                "prompt_start_sec": 408.46,
+                "prompt_end_sec": 417.6
               },
-              "grading": "Open spoken response. Model answer is printed in the answer booklet."
+              "grading": "Open spoken response. Model answer is printed in the answer booklet.",
+              "oral_number": 5,
+              "prep_seconds": 210
             }
-          ]
+          ],
+          "audio_start_sec": 272.3,
+          "prep_time": "每题准备时间3.5分钟"
         }
       ]
     }

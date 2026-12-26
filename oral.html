@@ -33,10 +33,10 @@
       <div class="rules">
         <h2>口试规则</h2>
         <ol>
-          <li>口试共五题。系统会播放每题提示音，然后进入准备时间和作答时间。</li>
-          <li>作答开始后会自动录音，时间结束自动进入下一题，不能重听提示。</li>
-          <li>请使用耳机和麦克风，并在安静环境中作答。</li>
-          <li>进度和录音保存在本机，刷新页面后可以继续未完成的口试。</li>
+          <li>口试题号从第1题开始。系统先播放本题提示音，听后复述会完整播出要复述的内容。</li>
+          <li>第一部分听完后立即作答；第二部分、第三部分先进入准备时间，再进入作答时间。</li>
+          <li>作答开始后会自动录音，时间结束自动进入下一题。正式考试不能重听提示。</li>
+          <li>请使用耳机和麦克风，并在安静环境中作答。进度和录音保存在本机。</li>
         </ol>
       </div>
       <div class="actions">
@@ -52,7 +52,7 @@
       </details>
     </section>
 
-    <section id="exam-screen" class="exam-shell">
+    <section id="exam-screen" class="exam-shell oral-shell">
       <div class="card topbar">
         <div class="exam-title" id="exam-title">HSK 3.0</div>
         <div>
@@ -61,7 +61,11 @@
         </div>
         <button type="button" class="btn btn-orange" id="submit-btn">结束口试</button>
       </div>
-      <section class="card question-panel" id="question-panel"></section>
+      <div class="layout oral-layout">
+        <aside class="card nav-panel" id="nav-panel"></aside>
+        <section class="card question-panel" id="question-panel"></section>
+        <aside class="card side-panel" id="side-panel"></aside>
+      </div>
     </section>
   </main>
 

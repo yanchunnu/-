@@ -9,6 +9,33 @@
     });
   }
 
+  function collectOralItems(exam) {
+    const items = [];
+    ((exam && exam.sections) || []).forEach(function (section) {
+      if (section.id !== "speaking") return;
+      (section.parts || []).forEach(function (part) {
+        (part.items || []).forEach(function (item) {
+          items.push({ section: section, part: part, item: item });
+        });
+      });
+    });
+    items.sort(function (a, b) {
+      const ao = a.item.oral_number || a.item.number;
+      const bo = b.item.oral_number || b.item.number;
+      return ao - bo;
+    });
+    items.forEach(function (bundle, idx) {
+      bundle.oralNumber = bundle.item.oral_number || (idx + 1);
+    });
+    return items;
+  }
+
+  async function loadClip(level, set, bundle) {
+    const oral = await Store.loadRecording(level, set, bundle.oralNumber, "oral");
+    if (oral) return oral;
+    return Store.loadRecording(level, set, bundle.item.number, "oral");
+  }
+
   async function render() {
     const params = new URLSearchParams(location.search);
     const level = Number(params.get("level") || 4);
@@ -19,7 +46,7 @@
       root.innerHTML = "<div class='card result-card'><h1>没有找到口试结果</h1><p>请先完成口试。</p><p><a href='oral.html?level=" + level + "&set=" + set + "'>返回口试</a></p></div>";
       return;
     }
-    const items = Data.flattenItems(packed.exam).filter(function (b) { return b.item.number >= 71; });
+    const items = collectOralItems(packed.exam);
     let html = "<div class='card result-card'>";
     html += "<h1>口试结果</h1>";
     html += "<p>HSK 3.0  /  " + escapeHtml((packed.entry && packed.entry.level_name) || "四级") + "  /  " + escapeHtml((packed.entry && packed.entry.set_name) || "第一套") + "口试</p>";
@@ -30,17 +57,18 @@
     root.innerHTML = html;
     const box = document.getElementById("oral-results");
     for (let i = 0; i < items.length; i += 1) {
-      const item = items[i].item;
+      const bundle = items[i];
+      const item = bundle.item;
       const block = document.createElement("div");
       block.className = "open-block";
       const title = document.createElement("h3");
-      title.textContent = "第" + item.number + "题　" + (item.question || item.stem || "");
+      title.textContent = "第" + bundle.oralNumber + "题　" + (item.question || item.stem || "");
       block.appendChild(title);
       const cols = document.createElement("div");
       cols.className = "two-col";
       const left = document.createElement("div");
       left.innerHTML = "<strong>考生录音</strong>";
-      const blob = await Store.loadRecording(level, set, item.number, "oral");
+      const blob = await loadClip(level, set, bundle);
       if (blob) {
         const url = URL.createObjectURL(blob);
         const audio = document.createElement("audio");
@@ -50,7 +78,7 @@
         const down = document.createElement("p");
         const link = document.createElement("a");
         link.href = url;
-        link.download = "口试-第" + item.number + "题.webm";
+        link.download = "口试-第" + bundle.oralNumber + "题.webm";
         link.textContent = "下载本题录音";
         down.appendChild(link);
         left.appendChild(down);

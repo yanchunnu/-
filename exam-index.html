@@ -34,7 +34,7 @@
         const oral = document.createElement("a");
         oral.className = "set-link";
         oral.href = "oral.html?level=" + exam.level + "&set=" + exam.set;
-        oral.innerHTML = "<span><strong>" + (exam.level_name || "") + (exam.set_name || "") + "口试</strong><br>口语 · 第71–75题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
+        oral.innerHTML = "<span><strong>" + (exam.level_name || "") + (exam.set_name || "") + "口试</strong><br>口语 · 第1–" + (exam.oral_item_count || 5) + "题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
         root.appendChild(oral);
       });
       if (!(catalog.exams || []).length) root.textContent = "暂无试卷。";
