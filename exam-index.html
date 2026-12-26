@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HSK 3.0 模拟考试目录</title>
+  <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">HSK</div>
+      <div>HSK 3.0 模拟考试</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card start-card">
+      <h1>可用试卷</h1>
+      <p class="lead">选择一套试卷开始模拟考试。当前先开放四级第一套，供检查后再扩展到其他级别和套题。</p>
+      <div id="set-list" class="set-list">正在加载目录…</div>
+    </section>
+  </main>
+  <p class="footer-note">学习用模拟考试 · 静态页面，无需登录</p>
+  <script>
+    fetch("exams/catalog.json").then(function (res) { return res.json(); }).then(function (catalog) {
+      const root = document.getElementById("set-list");
+      root.innerHTML = "";
+      (catalog.exams || []).forEach(function (exam) {
+        const a = document.createElement("a");
+        a.className = "set-link";
+        a.href = "exam.html?level=" + exam.level + "&set=" + exam.set;
+        a.innerHTML = "<span><strong>" + exam.title + "</strong><br>" + (exam.level_name || "") + " · " + (exam.set_name || "") + " · " + exam.item_count + " 题</span><span>进入</span>";
+        root.appendChild(a);
+      });
+      if (!(catalog.exams || []).length) root.textContent = "暂无试卷。";
+    }).catch(function () {
+      document.getElementById("set-list").textContent = "目录加载失败，请刷新页面。";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# HSK 3.0 模拟考试数据
+
+新增一套试卷时，只需增加数据，不必改考试页面：
+
+1. 建立目录 `exams/hsk{level}/{set}/`，例如 `exams/hsk4/02/`。
+2. 放入 `exam.json`（字段与本仓库 `exams/hsk4/01/exam.json` 相同）。
+3. 图片放在同一目录的 `images/` 下，`exam.json` 里用相对路径 `images/...`。
+4. 在 `exams/catalog.json` 的 `exams` 数组中追加一项，写明 `level`、`set`、`path`、`image_base`。
+
+考试页：`exam.html?level=4&set=1`  
+目录页：`exam-index.html`
+
+客观题答案（第 1–64 题的 `answer` / `answer_text`）以及书写、口语的 `model_answers` 使用 `b64:` 前缀的 Base64（UTF-8）保存。页面在交卷前不会显示这些内容。例题答案可以保持明文，因为试卷上本来就会印出例题。
+
+音频继续使用站点根目录已有的 MP3，不要把 MP3 复制进 `exams/`。
