@@ -530,6 +530,41 @@ label.field select {
   gap: 12px;
 }
 
+.oral-stage {
+  text-align: center;
+  padding: 12px 0 8px;
+}
+
+.phase-label {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.countdown-box {
+  font-size: 56px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin: 8px 0 12px;
+}
+
+.countdown-box.answer { color: var(--red); }
+
+.mic-meter {
+  height: 10px;
+  background: #eee6d4;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 8px 0 12px;
+}
+
+.mic-meter span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--green);
+}
+
 .footer-note {
   text-align: center;
   color: var(--muted);

@@ -16,7 +16,7 @@
   <main class="wrap">
     <section class="card start-card">
       <h1>可用试卷</h1>
-      <p class="lead">选择一套试卷开始模拟考试。当前先开放四级第一套，供检查后再扩展到其他级别和套题。</p>
+      <p class="lead">每套试卷分为笔试和口试。当前先开放四级第一套，供检查后再扩展到其他级别和套题。</p>
       <div id="set-list" class="set-list">正在加载目录…</div>
     </section>
   </main>
@@ -26,11 +26,16 @@
       const root = document.getElementById("set-list");
       root.innerHTML = "";
       (catalog.exams || []).forEach(function (exam) {
-        const a = document.createElement("a");
-        a.className = "set-link";
-        a.href = "exam.html?level=" + exam.level + "&set=" + exam.set;
-        a.innerHTML = "<span><strong>" + exam.title + "</strong><br>" + (exam.level_name || "") + " · " + (exam.set_name || "") + " · " + exam.item_count + " 题</span><span>进入</span>";
-        root.appendChild(a);
+        const written = document.createElement("a");
+        written.className = "set-link";
+        written.href = "exam.html?level=" + exam.level + "&set=" + exam.set;
+        written.innerHTML = "<span><strong>" + exam.title + " · 笔试</strong><br>" + (exam.level_name || "") + " · " + (exam.set_name || "") + " · 听力、阅读、书写 · " + (exam.written_item_count || 70) + " 题</span><span>进入笔试</span>";
+        root.appendChild(written);
+        const oral = document.createElement("a");
+        oral.className = "set-link";
+        oral.href = "oral.html?level=" + exam.level + "&set=" + exam.set;
+        oral.innerHTML = "<span><strong>" + (exam.level_name || "") + (exam.set_name || "") + "口试</strong><br>口语 · 第71–75题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
+        root.appendChild(oral);
       });
       if (!(catalog.exams || []).length) root.textContent = "暂无试卷。";
     }).catch(function () {

@@ -54,7 +54,6 @@
     started: false,
     submitted: false,
     listeningDone: false,
-    speakingDone: false,
     sectionId: "listening",
     sectionLeft: {},
     totalLeft: 0,
@@ -94,8 +93,15 @@
 
   function isAnswered(number) {
     if (number <= 64) return Boolean(state.answers[number]);
-    if (number <= 70) return Boolean((state.texts[number] || "").trim());
-    return Boolean((state.texts[number] || "").trim()) || Boolean(state.recorded && state.recorded[number]);
+    return Boolean((state.texts[number] || "").trim());
+  }
+
+  function writtenCount() {
+    return 70;
+  }
+
+  function writtenSections() {
+    return (state.exam.sections || []).filter(function (section) { return section.id !== "speaking"; });
   }
 
   function sectionLocked(sectionId) {
@@ -120,11 +126,9 @@
       practice: state.practice,
       answers: state.answers,
       texts: state.texts,
-      recorded: state.recorded || {},
       current: state.current,
       started: true,
       listeningDone: state.listeningDone,
-      speakingDone: state.speakingDone,
       sectionId: state.sectionId,
       sectionLeft: state.sectionLeft,
       totalLeft: state.totalLeft,
@@ -140,11 +144,10 @@
     state.practice = Boolean(saved.practice);
     state.answers = saved.answers || {};
     state.texts = saved.texts || {};
-    state.recorded = saved.recorded || {};
     state.current = saved.current || 1;
     state.listeningDone = Boolean(saved.listeningDone);
-    state.speakingDone = Boolean(saved.speakingDone);
-    state.sectionId = saved.sectionId || "listening";
+    state.sectionId = saved.sectionId === "speaking" ? "writing" : (saved.sectionId || "listening");
+    if (state.current > 70) state.current = 70;
     state.sectionLeft = saved.sectionLeft || defaultSectionTimes();
     state.totalLeft = saved.totalLeft || totalSeconds();
     state.audioPhase = saved.audioPhase || "";
@@ -155,8 +158,8 @@
 
   function defaultSectionTimes() {
     const times = {};
-    (state.exam.sections || []).forEach(function (section) {
-      const fallback = section.id === "listening" ? 20 * 60 : section.id === "reading" ? 30 * 60 : section.id === "writing" ? 25 * 60 : 10 * 60;
+    writtenSections().forEach(function (section) {
+      const fallback = section.id === "listening" ? 20 * 60 : section.id === "reading" ? 30 * 60 : 25 * 60;
       times[section.id] = Data.parseMinutes(section.time, fallback);
     });
     return times;
@@ -214,7 +217,7 @@
 
   function renderNav() {
     els.nav.innerHTML = "";
-    state.exam.sections.forEach(function (section) {
+    writtenSections().forEach(function (section) {
       const box = document.createElement("div");
       box.className = "nav-section";
       const h = document.createElement("h3");
@@ -525,60 +528,6 @@
     return box;
   }
 
-  function renderSpeaking(bundle) {
-    const item = bundle.item;
-    const box = document.createElement("div");
-    const stem = document.createElement("p");
-    stem.textContent = item.question || item.stem;
-    box.appendChild(stem);
-    if (item.pictures && item.pictures.length) {
-      const panels = item.pictures.filter(function (p) { return p.indexOf("panel") !== -1; });
-      const show = panels.length ? panels : item.pictures.slice(0, 1);
-      const row = document.createElement("div");
-      if (show.length > 1) row.className = "picture-row";
-      show.forEach(function (pic, idx) {
-        const img = document.createElement("img");
-        img.className = "picture";
-        img.src = Data.imageUrl(state.entry, pic);
-        img.alt = (item.picture_labels && item.picture_labels[idx]) || ("图" + (idx + 1));
-        row.appendChild(img);
-      });
-      box.appendChild(row);
-    }
-    const recRow = document.createElement("div");
-    recRow.className = "actions";
-    const recBtn = document.createElement("button");
-    recBtn.type = "button";
-    recBtn.className = "btn";
-    recBtn.textContent = state.recordingFor === item.number ? "停止录音" : "开始录音";
-    recBtn.onclick = function () { toggleRecord(item.number); };
-    recRow.appendChild(recBtn);
-    const playBtn = document.createElement("button");
-    playBtn.type = "button";
-    playBtn.className = "btn btn-ghost";
-    playBtn.textContent = "播放录音";
-    playBtn.onclick = function () { playRecording(item.number); };
-    recRow.appendChild(playBtn);
-    box.appendChild(recRow);
-    const note = document.createElement("p");
-    note.className = "status-line";
-    note.id = "speak-status";
-    note.textContent = state.recorded && state.recorded[item.number] ? "已保存本地录音，不会上传。" : "可使用麦克风录音，录音只保存在本机。若无法录音，可在下方写下要点。";
-    box.appendChild(note);
-    const area = document.createElement("textarea");
-    area.className = "essay";
-    area.lang = "zh-CN";
-    area.placeholder = "如无法录音，可在此写下回答要点";
-    area.value = state.texts[item.number] || "";
-    area.addEventListener("input", function () {
-      state.texts[item.number] = area.value;
-      persist();
-      renderNav();
-    });
-    box.appendChild(area);
-    return box;
-  }
-
   function renderQuestion() {
     const bundle = itemBundle(state.current);
     const item = bundle.item;
@@ -588,14 +537,14 @@
 
     const meta = document.createElement("div");
     meta.className = "q-meta";
-    meta.innerHTML = "<span>" + section.name + " · " + part.name + "</span><span>第 " + item.number + " 题 / 共 " + state.exam.item_count + " 题</span>";
+    meta.innerHTML = "<span>" + section.name + " · " + part.name + "</span><span>第 " + item.number + " 题 / 共 " + writtenCount() + " 题</span>";
     els.question.appendChild(meta);
 
-    if (section.id === "listening" || section.id === "speaking") {
+    if (section.id === "listening") {
       const banner = document.createElement("div");
       banner.className = "audio-banner";
       const left = document.createElement("span");
-      left.textContent = state.practice ? "练习模式：可重听、可跳题。" : (section.id === "listening" ? "听力音频只播放一次，题目会按录音进度自动切换。" : "请听口语提示后作答。");
+      left.textContent = state.practice ? "练习模式：可重听、可跳题。" : "听力音频只播放一次，题目会按录音进度自动切换。";
       banner.appendChild(left);
       if (state.practice) {
         const replay = document.createElement("button");
@@ -631,10 +580,8 @@
       els.question.appendChild(renderReadingMcq(bundle));
     } else if (item.type === "选句填空") {
       els.question.appendChild(renderSentenceBank(bundle));
-    } else if (item.type === "看图写句" || item.type === "写短文") {
-      els.question.appendChild(renderWriting(bundle));
     } else {
-      els.question.appendChild(renderSpeaking(bundle));
+      els.question.appendChild(renderWriting(bundle));
     }
   }
 
@@ -642,7 +589,7 @@
     const prevNum = state.current - 1;
     const nextNum = state.current + 1;
     const prevOk = prevNum >= 1 && (state.practice || sectionOf(prevNum) === state.sectionId);
-    const nextOk = nextNum <= state.exam.item_count && (state.practice || sectionOf(nextNum) === state.sectionId);
+    const nextOk = nextNum <= writtenCount() && (state.practice || sectionOf(nextNum) === state.sectionId);
     els.prev.disabled = !prevOk;
     els.next.disabled = !nextOk;
     els.prev.style.visibility = prevOk ? "visible" : "hidden";
@@ -664,10 +611,10 @@
   }
 
   function goTo(number) {
-    number = Math.max(1, Math.min(state.exam.item_count, number));
+    number = Math.max(1, Math.min(writtenCount(), number));
     const sid = sectionOf(number);
     if (!state.practice && sectionLocked(sid)) {
-      alert("听力结束后才能进入阅读、书写和口语部分。");
+      alert("听力结束后才能进入阅读和书写部分。");
       return;
     }
     if (!state.practice && sid !== state.sectionId) {
@@ -683,10 +630,10 @@
 
   function openSheet() {
     let html = "<h2>答题卡</h2><table class='sheet-table'><thead><tr><th>题号</th><th>状态</th><th>题号</th><th>状态</th></tr></thead><tbody>";
-    for (let i = 1; i <= state.exam.item_count; i += 2) {
+    for (let i = 1; i <= writtenCount(); i += 2) {
       html += "<tr>";
       [i, i + 1].forEach(function (n) {
-        if (n > state.exam.item_count) {
+        if (n > writtenCount()) {
           html += "<td></td><td></td>";
         } else {
           html += "<td>" + n + "</td><td><span class='dot" + (isAnswered(n) ? " on" : "") + "'></span></td>";
@@ -701,7 +648,7 @@
 
   function confirmSubmit() {
     const unanswered = [];
-    for (let i = 1; i <= state.exam.item_count; i += 1) {
+    for (let i = 1; i <= writtenCount(); i += 1) {
       if (!isAnswered(i)) unanswered.push(i);
     }
     const msg = unanswered.length ? ("还有 " + unanswered.length + " 题未作答，确定交卷吗？") : "确定交卷吗？交卷后将显示成绩与参考答案。";
@@ -725,7 +672,6 @@
       practice: state.practice,
       answers: state.answers,
       texts: state.texts,
-      recorded: state.recorded || {},
       submittedAt: Date.now(),
       auto: Boolean(auto),
       grade: grade
@@ -763,8 +709,6 @@
       finishListening();
     } else if (state.sectionId === "reading") {
       enterSection("writing", 65);
-    } else if (state.sectionId === "writing") {
-      enterSection("speaking", 71);
     } else {
       submitExam(true);
     }
@@ -775,7 +719,6 @@
     state.current = firstNumber;
     persist();
     renderAll();
-    if (sectionId === "speaking") startSpeakingAudio();
   }
 
   function finishListening() {
@@ -796,15 +739,6 @@
       const groupCue = b.item.audio.group_announcement_part_start_sec;
       const start = groupCue != null && b.item.number === (b.item.scope && b.item.scope[0]) ? groupCue : cue;
       if (time + 0.05 >= start) current = b.item.number;
-    });
-    return current;
-  }
-
-  function speakingCueForTime(time) {
-    const items = state.items.filter(function (b) { return b.section.id === "speaking"; });
-    let current = 71;
-    items.forEach(function (b) {
-      if (time + 0.05 >= (b.item.audio.part_track_start_sec || 0)) current = b.item.number;
     });
     return current;
   }
@@ -839,20 +773,10 @@
     playTrack(track, resume ? state.lastAudioTime : 0);
   }
 
-  function startSpeakingAudio() {
-    if (state.practice && state.audioPhase === "speaking") return;
-    state.audioPhase = "speaking";
-    playTrack(trackByFilePart(3), 0);
-  }
-
   function replayCurrentAudio() {
-    if (state.sectionId === "speaking") {
-      playTrack(trackByFilePart(3), 0);
-    } else {
-      const part = state.current >= 15 ? 2 : 1;
-      state.listenPart = part;
-      playTrack(trackByFilePart(part), 0);
-    }
+    const part = state.current >= 15 ? 2 : 1;
+    state.listenPart = part;
+    playTrack(trackByFilePart(part), 0);
   }
 
   audio.addEventListener("timeupdate", function () {
@@ -870,13 +794,6 @@
         renderAll();
       }
     }
-    if (state.audioPhase === "speaking") {
-      const q = speakingCueForTime(audio.currentTime);
-      if (q !== state.current && !state.practice) {
-        state.current = q;
-        renderAll();
-      }
-    }
   });
 
   audio.addEventListener("seeking", function () {
@@ -887,7 +804,7 @@
 
   audio.addEventListener("pause", function () {
     if (state.practice || state.switchingTrack || state.submitted) return;
-    if (!audio.ended && (state.audioPhase === "listening" || state.audioPhase === "speaking")) {
+    if (!audio.ended && state.audioPhase === "listening") {
       audio.play().catch(function () {});
     }
   });
@@ -903,57 +820,8 @@
       } else {
         finishListening();
       }
-    } else if (state.audioPhase === "speaking") {
-      state.speakingDone = true;
-      persist();
     }
   });
-
-  async function toggleRecord(number) {
-    if (state.recordingFor === number && state.recorder) {
-      state.recorder.stop();
-      return;
-    }
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-      alert("当前浏览器不能录音，请改用文字作答。");
-      return;
-    }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mime = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const rec = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
-      state.chunks = [];
-      rec.ondataavailable = function (ev) { if (ev.data && ev.data.size) state.chunks.push(ev.data); };
-      rec.onstop = async function () {
-        stream.getTracks().forEach(function (t) { t.stop(); });
-        const blob = new Blob(state.chunks, { type: rec.mimeType || "audio/webm" });
-        await Store.saveRecording(state.level, state.set, number, blob);
-        state.recorded = state.recorded || {};
-        state.recorded[number] = true;
-        state.recordingFor = 0;
-        state.recorder = null;
-        persist();
-        renderAll();
-      };
-      state.recorder = rec;
-      state.recordingFor = number;
-      rec.start();
-      renderQuestion();
-    } catch (err) {
-      alert("无法使用麦克风，请检查权限，或改用文字作答。");
-    }
-  }
-
-  async function playRecording(number) {
-    const blob = await Store.loadRecording(state.level, state.set, number);
-    if (!blob) {
-      alert("还没有本题录音。");
-      return;
-    }
-    const url = URL.createObjectURL(blob);
-    const player = new Audio(url);
-    player.play();
-  }
 
   async function headphoneTest() {
     els.startStatus.textContent = "正在播放耳机测试音…";
@@ -986,29 +854,25 @@
     state.packed = await Data.loadExam(state.level, state.set, state.catalog);
     state.exam = state.packed.exam;
     state.entry = state.packed.entry;
-    state.items = Data.flattenItems(state.exam);
+    state.items = Data.flattenItems(state.exam).filter(function (b) { return b.item.number <= 70; });
     state.byNumber = {};
     state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
     if (!fromRestore) {
       state.answers = {};
       state.texts = {};
-      state.recorded = {};
       state.current = 1;
       state.listeningDone = Boolean(state.practice);
-      state.speakingDone = false;
       state.sectionId = "listening";
       state.sectionLeft = defaultSectionTimes();
       state.totalLeft = totalSeconds();
       state.listenPart = 1;
       state.lastAudioTime = 0;
-      await Store.clearRecordings(state.level, state.set);
     }
     state.started = true;
     showExam();
     persist();
     startTimer();
     if (state.sectionId === "listening") startListeningAudio(fromRestore);
-    else if (state.sectionId === "speaking") startSpeakingAudio();
   }
 
   function bind() {
@@ -1059,7 +923,7 @@
         state.packed = await Data.loadExam(level, set, state.catalog);
         state.exam = state.packed.exam;
         state.entry = state.packed.entry;
-        state.items = Data.flattenItems(state.exam);
+        state.items = Data.flattenItems(state.exam).filter(function (b) { return b.item.number <= 70; });
         state.byNumber = {};
         state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
         restore(saved);

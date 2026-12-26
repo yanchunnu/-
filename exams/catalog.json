@@ -8,6 +8,8 @@
       "set_name": "第一套",
       "title": "HSK 3.0 四级 全真模拟试卷（一）",
       "item_count": 75,
+      "written_item_count": 70,
+      "oral_item_count": 5,
       "path": "exams/hsk4/01/exam.json",
       "image_base": "exams/hsk4/01/"
     }
