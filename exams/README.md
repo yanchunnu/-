@@ -8,7 +8,7 @@
 4. 在 `exams/catalog.json` 的 `exams` 数组中追加一项，写明 `level`、`set`、`path`、`image_base`。
 
 笔试页：`exam.html?level=4&set=1`（第 1–70 题）  
-口试页：`oral.html?level=4&set=1`（第 71–75 题）  
+口试页：`oral.html?level=4&set=1`（口试第 1–5 题）  
 目录页：`exam-index.html`
 
 客观题答案（第 1–64 题的 `answer` / `answer_text`）以及书写、口语的 `model_answers` 使用 `b64:` 前缀的 Base64（UTF-8）保存。页面在交卷前不会显示这些内容。例题答案可以保持明文，因为试卷上本来就会印出例题。

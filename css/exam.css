@@ -530,10 +530,42 @@ label.field select {
   gap: 12px;
 }
 
+.oral-layout .nav-item:disabled {
+  cursor: default;
+}
+
+.oral-question {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.draft-label {
+  margin: 12px 0 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.oral-draft {
+  min-height: 90px;
+}
+
 .oral-stage {
   text-align: center;
   padding: 12px 0 8px;
 }
+
+.oral-meter {
+  max-width: 240px;
+  margin: 0 auto 8px;
+}
+
+.oral-notes {
+  margin: 0;
+  padding-left: 1.1em;
+}
+
+.oral-notes li { margin: 0 0 6px; }
 
 .phase-label {
   font-size: 18px;

@@ -19,7 +19,9 @@
     title: document.getElementById("exam-title"),
     timer: document.getElementById("timer"),
     sectionTimer: document.getElementById("section-timer"),
+    nav: document.getElementById("nav-panel"),
     question: document.getElementById("question-panel"),
+    side: document.getElementById("side-panel"),
     submit: document.getElementById("submit-btn"),
     overlay: document.getElementById("audio-overlay"),
     overlayBtn: document.getElementById("audio-overlay-btn"),
@@ -30,7 +32,6 @@
 
   const audio = new Audio();
   audio.preload = "auto";
-  audio.crossOrigin = "anonymous";
 
   const state = {
     catalog: null,
@@ -47,15 +48,18 @@
     phase: "idle",
     left: 0,
     recorded: {},
+    drafts: {},
     stream: null,
     recorder: null,
     chunks: [],
     tickId: 0,
-    watchId: 0,
-    heardSpeech: false,
-    silentMs: 0,
+    playWatchId: 0,
+    meterId: 0,
     audioCtx: null,
-    analyser: null
+    analyser: null,
+    playToken: 0,
+    trackUrl: "",
+    trackKey: ""
   };
 
   function pad(n) { return String(n).padStart(2, "0"); }
@@ -69,15 +73,65 @@
     return "HSK 3.0  /  " + (LEVEL_NAMES[state.level] || (state.level + "级")) + "  /  " + (SET_NAMES[state.set] || ("第" + state.set + "套")) + "口试";
   }
 
+  function speakingSection() {
+    return ((state.exam && state.exam.sections) || []).find(function (section) {
+      return section.id === "speaking";
+    }) || null;
+  }
+
+  function collectOralItems(exam) {
+    const items = [];
+    ((exam && exam.sections) || []).forEach(function (section) {
+      if (section.id !== "speaking") return;
+      (section.parts || []).forEach(function (part) {
+        (part.items || []).forEach(function (item) {
+          items.push({ section: section, part: part, item: item });
+        });
+      });
+    });
+    items.sort(function (a, b) {
+      const ao = a.item.oral_number || a.item.number;
+      const bo = b.item.oral_number || b.item.number;
+      return ao - bo;
+    });
+    items.forEach(function (bundle, idx) {
+      bundle.oralNumber = bundle.item.oral_number || (idx + 1);
+    });
+    return items;
+  }
+
   function currentItem() {
     return state.items[state.index];
   }
 
-  function prepSeconds(item) {
-    if (state.practice) return 3;
-    if (item.type === "看图说话") return 20;
-    if (item.type === "回答问题") return 10;
-    return 5;
+  function oralNumber(bundle) {
+    return bundle ? bundle.oralNumber : 0;
+  }
+
+  function partRangeLabel(part) {
+    const peers = state.items.filter(function (b) { return b.part.id === part.id; });
+    if (!peers.length) return part.name;
+    const first = peers[0].oralNumber;
+    const last = peers[peers.length - 1].oralNumber;
+    const typeName = String(part.name || "").replace(/^第.+?部分\s*/, "");
+    if (first === last) return "第" + first + "题" + (typeName ? "　" + typeName : "");
+    return "第" + first + "-" + last + "题" + (typeName ? "　" + typeName : "");
+  }
+
+  function prepSeconds(bundle) {
+    if (state.practice) return prepSecondsRaw(bundle) > 0 ? 3 : 0;
+    return prepSecondsRaw(bundle);
+  }
+
+  function prepSecondsRaw(bundle) {
+    const item = bundle.item;
+    if (item.prep_seconds != null) return Number(item.prep_seconds) || 0;
+    if (bundle.part && bundle.part.prep_seconds != null) return Number(bundle.part.prep_seconds) || 0;
+    const type = item.type || "";
+    if (type.indexOf("听后复述") !== -1 || type.indexOf("听后重复") !== -1 || type.indexOf("跟读") !== -1) return 0;
+    if (type.indexOf("看图") !== -1) return state.level >= 4 ? 180 : 0;
+    if (type.indexOf("回答") !== -1) return state.level >= 4 ? 210 : 180;
+    return 0;
   }
 
   function answerSeconds(item) {
@@ -93,6 +147,7 @@
       started: true,
       index: state.index,
       recorded: state.recorded,
+      drafts: state.drafts,
       savedAt: Date.now()
     });
   }
@@ -139,15 +194,53 @@
     });
   }
 
+  function renderNav() {
+    if (!els.nav) return;
+    els.nav.innerHTML = "";
+    const title = document.createElement("div");
+    title.className = "nav-part";
+    title.textContent = "口语";
+    els.nav.appendChild(title);
+    let lastPart = "";
+    state.items.forEach(function (bundle, idx) {
+      if (bundle.part.id !== lastPart) {
+        lastPart = bundle.part.id;
+        const part = document.createElement("div");
+        part.className = "nav-part";
+        part.textContent = bundle.part.name;
+        els.nav.appendChild(part);
+      }
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "nav-item" + (idx === state.index ? " current" : "") + (state.recorded[bundle.oralNumber] ? " answered" : "");
+      btn.disabled = true;
+      btn.innerHTML = "<span>" + bundle.oralNumber + "</span><span class='dot" + (state.recorded[bundle.oralNumber] ? " on" : "") + "'></span>";
+      els.nav.appendChild(btn);
+    });
+  }
+
+  function renderSide() {
+    if (!els.side) return;
+    const section = speakingSection();
+    const notes = (section && section.instructions) || [];
+    els.side.innerHTML = "<h3>考试科目</h3><p>HSK（" + escapeHtml(LEVEL_NAMES[state.level] || (state.level + "级")) + "）口语</p>" +
+      "<p>姓名：" + escapeHtml(state.name || "未填写") + "</p>" +
+      "<div class='rules'><h2>考试提示</h2><ul class='oral-notes'>" +
+      notes.map(function (line) { return "<li>" + escapeHtml(line) + "</li>"; }).join("") +
+      "</ul></div>";
+  }
+
   function renderItem() {
     const bundle = currentItem();
     if (!bundle) return;
     const item = bundle.item;
     const part = bundle.part;
+    renderNav();
+    renderSide();
     els.question.innerHTML = "";
     const meta = document.createElement("div");
     meta.className = "q-meta";
-    meta.innerHTML = "<span>" + escapeHtml(part.name) + "</span><span>第 " + item.number + " 题 / 共 5 题</span>";
+    meta.innerHTML = "<span>" + escapeHtml(partRangeLabel(part)) + "</span><span>第 " + bundle.oralNumber + " 题 / 共 " + state.items.length + " 题</span>";
     els.question.appendChild(meta);
     const inst = document.createElement("div");
     inst.className = "instruction";
@@ -155,13 +248,14 @@
     els.question.appendChild(inst);
     const num = document.createElement("div");
     num.className = "q-number";
-    num.textContent = String(item.number);
+    num.textContent = String(bundle.oralNumber);
     els.question.appendChild(num);
     if (item.question || (item.stem && item.type === "回答问题")) {
       const stem = document.createElement("p");
+      stem.className = "oral-question";
       stem.textContent = item.question || item.stem;
       els.question.appendChild(stem);
-    } else if (item.type !== "听后复述") {
+    } else if (item.type !== "听后复述" && item.type !== "听后重复" && item.stem) {
       const stem = document.createElement("p");
       stem.textContent = item.stem;
       els.question.appendChild(stem);
@@ -180,6 +274,22 @@
       });
       els.question.appendChild(row);
     }
+    if (prepSecondsRaw(bundle) > 0) {
+      const draftLabel = document.createElement("p");
+      draftLabel.className = "draft-label";
+      draftLabel.textContent = "草稿区（不计分）";
+      const draft = document.createElement("textarea");
+      draft.className = "essay oral-draft";
+      draft.id = "oral-draft";
+      draft.placeholder = "准备时可以在这里记下要点，不计分。";
+      draft.value = state.drafts[bundle.oralNumber] || "";
+      draft.oninput = function () {
+        state.drafts[bundle.oralNumber] = draft.value;
+        persist();
+      };
+      els.question.appendChild(draftLabel);
+      els.question.appendChild(draft);
+    }
     const stage = document.createElement("div");
     stage.className = "oral-stage";
     const phase = document.createElement("div");
@@ -188,8 +298,13 @@
     const count = document.createElement("div");
     count.className = "countdown-box" + (state.phase === "answer" ? " answer" : "");
     count.id = "countdown-box";
+    const meter = document.createElement("div");
+    meter.className = "mic-meter oral-meter" + (state.phase === "answer" ? "" : " hidden");
+    meter.id = "oral-meter";
+    meter.innerHTML = "<span id='oral-meter-bar'></span>";
     stage.appendChild(phase);
     stage.appendChild(count);
+    stage.appendChild(meter);
     els.question.appendChild(stage);
     if (state.practice) {
       const replay = document.createElement("button");
@@ -203,7 +318,8 @@
   }
 
   function phaseText() {
-    if (state.phase === "prompt") return "正在播放提示";
+    if (state.phase === "intro") return "正在播放考试说明";
+    if (state.phase === "prompt") return "正在播放提示，请仔细听";
     if (state.phase === "prep") return "准备时间";
     if (state.phase === "answer") return "作答时间 · 正在录音";
     if (state.phase === "saving") return "正在保存录音";
@@ -213,12 +329,15 @@
   function updateCountdownUi() {
     const phase = document.getElementById("phase-label");
     const count = document.getElementById("countdown-box");
+    const meter = document.getElementById("oral-meter");
     if (phase) phase.textContent = phaseText();
     if (count) {
-      count.textContent = state.phase === "prompt" ? "…" : formatTime(state.left);
+      count.textContent = (state.phase === "prompt" || state.phase === "intro") ? "…" : formatTime(state.left);
       count.classList.toggle("answer", state.phase === "answer");
     }
-    els.timer.textContent = currentItem() ? ("第 " + currentItem().item.number + " 题") : "口试";
+    if (meter) meter.classList.toggle("hidden", state.phase !== "answer");
+    const bundle = currentItem();
+    els.timer.textContent = bundle ? ("第" + bundle.oralNumber + "题") : "口试";
     els.sectionTimer.textContent = phaseText();
   }
 
@@ -227,15 +346,20 @@
     state.tickId = 0;
   }
 
-  function stopWatch() {
-    if (state.watchId) clearInterval(state.watchId);
-    state.watchId = 0;
+  function stopPlayWatch() {
+    if (state.playWatchId) clearInterval(state.playWatchId);
+    state.playWatchId = 0;
   }
 
-  function rms() {
-    if (!state.analyser) return 0;
-    const data = new Uint8Array(state.analyser.fftSize);
-    state.analyser.getByteTimeDomainData(data);
+  function stopMeter() {
+    if (state.meterId) clearInterval(state.meterId);
+    state.meterId = 0;
+  }
+
+  function rmsFromAnalyser(analyser) {
+    if (!analyser) return 0;
+    const data = new Uint8Array(analyser.fftSize);
+    analyser.getByteTimeDomainData(data);
     let sum = 0;
     for (let i = 0; i < data.length; i += 1) {
       const x = (data[i] - 128) / 128;
@@ -250,6 +374,7 @@
       return;
     }
     const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
     state.audioCtx = new Ctx();
     const source = state.audioCtx.createMediaElementSource(audio);
     state.analyser = state.audioCtx.createAnalyser();
@@ -259,21 +384,94 @@
     if (state.audioCtx.state === "suspended") await state.audioCtx.resume();
   }
 
-  function trackPart3() {
+  function oralTrack() {
     const tracks = (state.exam.audio && state.exam.audio.tracks) || [];
-    return tracks.find(function (t) { return t.file && t.file.indexOf("-part3.mp3") !== -1; }) || null;
+    const section = speakingSection();
+    const role = (section && section.audio_track) || "part3";
+    return tracks.find(function (t) {
+      return t.file && (t.file.indexOf("-" + role + ".mp3") !== -1 || t.role === "口语" || (t.covers_questions && section && t.covers_questions[0] === section.item_range[0]));
+    }) || tracks.find(function (t) { return t.file && t.file.indexOf("-part3.mp3") !== -1; }) || null;
+  }
+
+  function promptWindow(bundle, index) {
+    const item = bundle.item;
+    const info = item.audio || {};
+    const cue = Number(info.part_track_start_sec) || 0;
+    let start = info.prompt_start_sec != null ? Number(info.prompt_start_sec) : cue;
+    if (info.prompt_start_sec == null && index > 0 && state.items[index - 1].part.id !== bundle.part.id && bundle.part.audio_start_sec != null) {
+      start = Number(bundle.part.audio_start_sec);
+    }
+    if (index === 0 && info.prompt_start_sec == null) start = 0;
+    let end = info.prompt_end_sec != null ? Number(info.prompt_end_sec) : null;
+    if (end == null) {
+      const next = state.items[index + 1];
+      const nextCue = next && next.item.audio && next.item.audio.part_track_start_sec;
+      const resp = item.response_seconds || info.response_seconds || 0;
+      if (nextCue != null && resp) end = Math.max(start + 1, Number(nextCue) - Number(resp));
+      else if (nextCue != null) end = Number(nextCue) - 0.15;
+      else {
+        const track = oralTrack();
+        end = track && track.duration_sec ? Number(track.duration_sec) : start + 30;
+      }
+    }
+    return { start: start, end: end };
+  }
+
+  async function ensureTrackUrl() {
+    const track = oralTrack();
+    if (!track) throw new Error("缺少口试音频");
+    const key = Data.audioSrc(track);
+    if (state.trackUrl && state.trackKey === key) return state.trackUrl;
+    const res = await fetch(key, { cache: "force-cache" });
+    if (!res.ok) throw new Error("口试音频加载失败");
+    const blob = await res.blob();
+    if (state.trackUrl) URL.revokeObjectURL(state.trackUrl);
+    state.trackUrl = URL.createObjectURL(blob);
+    state.trackKey = key;
+    return state.trackUrl;
+  }
+
+  function waitForEvent(target, name) {
+    return new Promise(function (resolve, reject) {
+      const onOk = function () {
+        target.removeEventListener(name, onOk);
+        target.removeEventListener("error", onErr);
+        resolve();
+      };
+      const onErr = function () {
+        target.removeEventListener(name, onOk);
+        target.removeEventListener("error", onErr);
+        reject(new Error("口试音频加载失败"));
+      };
+      target.addEventListener(name, onOk, { once: true });
+      target.addEventListener("error", onErr, { once: true });
+    });
+  }
+
+  async function seekAudio(startAt) {
+    const target = Math.max(0, Number(startAt) || 0);
+    if (Math.abs((audio.currentTime || 0) - target) < 0.05) return;
+    audio.currentTime = target;
+    if (Math.abs((audio.currentTime || 0) - target) < 0.35) return;
+    await Promise.race([
+      waitForEvent(audio, "seeked"),
+      new Promise(function (resolve) { setTimeout(resolve, 1500); })
+    ]);
+    if (Math.abs((audio.currentTime || 0) - target) > 0.8) {
+      audio.currentTime = target;
+    }
   }
 
   async function playFrom(startAt, endAt) {
-    const track = trackPart3();
-    if (!track) throw new Error("缺少口试音频");
     await ensureAudioGraph();
-    audio.src = Data.audioSrc(track);
-    await new Promise(function (resolve) {
-      if (audio.readyState >= 1) resolve();
-      else audio.addEventListener("loadedmetadata", resolve, { once: true });
-    });
-    audio.currentTime = startAt || 0;
+    const src = await ensureTrackUrl();
+    if (audio.src !== src) {
+      audio.src = src;
+      await waitForEvent(audio, "loadedmetadata");
+    } else if (audio.readyState < 1) {
+      await waitForEvent(audio, "loadedmetadata");
+    }
+    await seekAudio(startAt);
     try {
       await audio.play();
       els.overlay.classList.add("hidden");
@@ -281,45 +479,22 @@
       els.overlay.classList.remove("hidden");
       throw err;
     }
-    if (endAt != null) {
-      await new Promise(function (resolve) {
-        const id = setInterval(function () {
-          if (audio.paused || audio.currentTime >= endAt) {
-            clearInterval(id);
-            audio.pause();
-            resolve();
-          }
-        }, 80);
-      });
-    }
-  }
-
-  function startPromptWatch() {
-    stopWatch();
-    state.heardSpeech = false;
-    state.silentMs = 0;
-    const started = Date.now();
-    const item = currentItem().item;
-    const cue = (item.audio && item.audio.part_track_start_sec) || 0;
-    const next = state.items[state.index + 1];
-    const hardEnd = next ? ((next.item.audio && next.item.audio.part_track_start_sec) || cue + 30) - 0.2 : cue + 25;
-    state.watchId = setInterval(function () {
-      if (state.phase !== "prompt") return;
-      const level = rms();
-      if (level > 0.02) {
-        state.heardSpeech = true;
-        state.silentMs = 0;
-      } else if (state.heardSpeech) {
-        state.silentMs += 100;
-      }
-      const elapsed = Date.now() - started;
-      const longEnough = elapsed > 1200;
-      if ((state.heardSpeech && state.silentMs >= 1100 && longEnough) || audio.currentTime >= hardEnd || audio.ended) {
-        stopWatch();
-        audio.pause();
-        beginPrep();
-      }
-    }, 100);
+    const token = state.playToken;
+    await new Promise(function (resolve) {
+      stopPlayWatch();
+      state.playWatchId = setInterval(function () {
+        if (token !== state.playToken) {
+          stopPlayWatch();
+          resolve();
+          return;
+        }
+        if (audio.paused || audio.ended || (endAt != null && audio.currentTime >= endAt - 0.04)) {
+          stopPlayWatch();
+          audio.pause();
+          resolve();
+        }
+      }, 80);
+    });
   }
 
   async function startItem(replay) {
@@ -329,15 +504,18 @@
       return;
     }
     stopTick();
-    stopWatch();
+    stopPlayWatch();
+    stopMeter();
+    state.playToken += 1;
     state.phase = "prompt";
     state.left = 0;
     renderItem();
     persist();
-    const cue = (bundle.item.audio && bundle.item.audio.part_track_start_sec) || 0;
+    const win = promptWindow(bundle, state.index);
     try {
-      await playFrom(cue);
-      startPromptWatch();
+      await playFrom(win.start, win.end);
+      if (state.finished) return;
+      afterPrompt();
     } catch (err) {
       els.overlay.classList.remove("hidden");
       els.overlayBtn.onclick = function () {
@@ -346,10 +524,17 @@
     }
   }
 
+  function afterPrompt() {
+    const bundle = currentItem();
+    if (!bundle) return;
+    if (prepSeconds(bundle) > 0) beginPrep();
+    else beginAnswer();
+  }
+
   function beginPrep() {
-    const item = currentItem().item;
+    const bundle = currentItem();
     state.phase = "prep";
-    state.left = prepSeconds(item);
+    state.left = prepSeconds(bundle);
     updateCountdownUi();
     stopTick();
     state.tickId = setInterval(function () {
@@ -363,12 +548,13 @@
   }
 
   async function beginAnswer() {
-    const item = currentItem().item;
+    const bundle = currentItem();
     state.phase = "answer";
-    state.left = answerSeconds(item);
+    state.left = answerSeconds(bundle.item);
     updateCountdownUi();
     try {
       await startRecorder();
+      startAnswerMeter();
     } catch (err) {
       els.sectionTimer.textContent = "无法录音，请检查麦克风权限。本题将继续计时。";
     }
@@ -381,6 +567,24 @@
         endAnswer();
       }
     }, 1000);
+  }
+
+  function startAnswerMeter() {
+    stopMeter();
+    if (!state.stream) return;
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    const ctx = state.audioCtx || new Ctx();
+    const src = ctx.createMediaStreamSource(state.stream);
+    const analyser = ctx.createAnalyser();
+    analyser.fftSize = 512;
+    src.connect(analyser);
+    state.meterId = setInterval(function () {
+      const bar = document.getElementById("oral-meter-bar");
+      if (!bar) return;
+      const level = Math.min(100, Math.round(rmsFromAnalyser(analyser) * 280));
+      bar.style.width = level + "%";
+    }, 80);
   }
 
   async function ensureMic() {
@@ -421,11 +625,12 @@
   async function endAnswer() {
     state.phase = "saving";
     updateCountdownUi();
-    const item = currentItem().item;
+    stopMeter();
+    const bundle = currentItem();
     const blob = await stopRecorder();
     if (blob && blob.size) {
-      await Store.saveRecording(state.level, state.set, item.number, blob, "oral");
-      state.recorded[item.number] = true;
+      await Store.saveRecording(state.level, state.set, bundle.oralNumber, blob, "oral");
+      state.recorded[bundle.oralNumber] = true;
     }
     persist();
     state.index += 1;
@@ -435,8 +640,10 @@
 
   function finishOral(manual) {
     state.finished = true;
+    state.playToken += 1;
     stopTick();
-    stopWatch();
+    stopPlayWatch();
+    stopMeter();
     audio.pause();
     if (state.recorder && state.recorder.state !== "inactive") state.recorder.stop();
     if (state.stream) state.stream.getTracks().forEach(function (t) { t.stop(); });
@@ -502,15 +709,18 @@
     const packed = await Data.loadExam(state.level, state.set, state.catalog);
     state.exam = packed.exam;
     state.entry = packed.entry;
-    state.items = Data.flattenItems(state.exam).filter(function (b) { return b.item.number >= 71; });
+    state.items = collectOralItems(state.exam);
+    if (!state.items.length) throw new Error("本套试卷没有口试题");
     if (saved) {
       state.name = saved.name || state.name;
       state.practice = Boolean(saved.practice);
       state.index = Math.min(saved.index || 0, state.items.length - 1);
       state.recorded = saved.recorded || {};
+      state.drafts = saved.drafts || {};
     } else {
       state.index = 0;
       state.recorded = {};
+      state.drafts = {};
       await Store.clearRecordings(state.level, state.set, "oral");
     }
     state.started = true;
@@ -521,13 +731,6 @@
       await ensureMic();
     } catch (err) {
       alert("开始口试需要麦克风权限。");
-    }
-    if (!saved) {
-      try {
-        state.phase = "prompt";
-        renderItem();
-        await playFrom(0, (state.items[0].item.audio && state.items[0].item.audio.part_track_start_sec) || 15);
-      } catch (err) {}
     }
     startItem(false);
   }
