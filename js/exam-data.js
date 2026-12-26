@@ -157,6 +157,7 @@
     audioSrc: audioSrc,
     trackByRole: trackByRole,
     parseMinutes: parseMinutes,
+    loadJson: loadJson,
     loadCatalog: loadCatalog,
     loadOralCatalog: loadOralCatalog,
     loadExam: loadExam,
