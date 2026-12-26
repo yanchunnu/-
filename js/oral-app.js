@@ -59,7 +59,11 @@
     analyser: null,
     playToken: 0,
     trackUrl: "",
-    trackKey: ""
+    trackKey: "",
+    introCues: null,
+    openingDone: false,
+    introIndex: 0,
+    openingPhase: "welcome"
   };
 
   function pad(n) { return String(n).padStart(2, "0"); }
@@ -148,6 +152,9 @@
       index: state.index,
       recorded: state.recorded,
       drafts: state.drafts,
+      openingDone: state.openingDone,
+      introIndex: state.introIndex,
+      openingPhase: state.openingPhase,
       savedAt: Date.now()
     });
   }
@@ -201,6 +208,12 @@
     title.className = "nav-part";
     title.textContent = "口语";
     els.nav.appendChild(title);
+    const introBtn = document.createElement("button");
+    introBtn.type = "button";
+    introBtn.className = "nav-item" + (!state.openingDone ? " current" : "");
+    introBtn.disabled = true;
+    introBtn.innerHTML = "<span>开场</span><span class='dot" + (state.recorded["intro-serial"] ? " on" : "") + "'></span>";
+    els.nav.appendChild(introBtn);
     let lastPart = "";
     state.items.forEach(function (bundle, idx) {
       if (bundle.part.id !== lastPart) {
@@ -212,7 +225,7 @@
       }
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "nav-item" + (idx === state.index ? " current" : "") + (state.recorded[bundle.oralNumber] ? " answered" : "");
+      btn.className = "nav-item" + (state.openingDone && idx === state.index ? " current" : "") + (state.recorded[bundle.oralNumber] ? " answered" : "");
       btn.disabled = true;
       btn.innerHTML = "<span>" + bundle.oralNumber + "</span><span class='dot" + (state.recorded[bundle.oralNumber] ? " on" : "") + "'></span>";
       els.nav.appendChild(btn);
@@ -317,7 +330,8 @@
   }
 
   function phaseText() {
-    if (state.phase === "intro") return "正在播放考试说明";
+    if (state.phase === "intro") return "正在播放开场说明";
+    if (state.phase === "welcome") return "正在播放欢迎词";
     if (state.phase === "prompt") return "正在播放提示，请仔细听";
     if (state.phase === "prep") return "准备时间";
     if (state.phase === "answer") return "作答时间 · 正在录音";
@@ -331,12 +345,13 @@
     const meter = document.getElementById("oral-meter");
     if (phase) phase.textContent = phaseText();
     if (count) {
-      count.textContent = (state.phase === "prompt" || state.phase === "intro") ? "…" : formatTime(state.left);
+      count.textContent = (state.phase === "prompt" || state.phase === "intro" || state.phase === "welcome") ? "…" : formatTime(state.left);
       count.classList.toggle("answer", state.phase === "answer");
     }
     if (meter) meter.classList.toggle("hidden", state.phase !== "answer");
     const bundle = currentItem();
-    els.timer.textContent = bundle ? ("第" + bundle.oralNumber + "题") : "口试";
+    if (!state.openingDone) els.timer.textContent = "开场";
+    else els.timer.textContent = bundle ? ("第" + bundle.oralNumber + "题") : "口试";
     els.sectionTimer.textContent = phaseText();
   }
 
@@ -494,6 +509,180 @@
         }
       }, 80);
     });
+  }
+
+  function levelLabel() {
+    return LEVEL_NAMES[state.level] || (state.level + "级");
+  }
+
+  function welcomeText() {
+    return "欢迎参加HSK（" + levelLabel() + "）口语考试，请听问题并回答。";
+  }
+
+  function introCueSet() {
+    const key = state.level + "-" + String(state.set).padStart(2, "0");
+    return state.introCues && state.introCues.sets ? state.introCues.sets[key] : null;
+  }
+
+  function introAnswerSeconds() {
+    if (state.practice) return 4;
+    return (state.introCues && state.introCues.answer_seconds) || 10;
+  }
+
+  function renderOpening(kind, question) {
+    renderNav();
+    renderSide();
+    els.question.innerHTML = "";
+    const meta = document.createElement("div");
+    meta.className = "q-meta";
+    meta.innerHTML = "<span>开场</span><span>" + (kind === "welcome" ? "欢迎词" : "开场问题") + "</span>";
+    els.question.appendChild(meta);
+    const inst = document.createElement("div");
+    inst.className = "instruction";
+    inst.textContent = kind === "welcome" ? welcomeText() : "请听问题并回答。开场问题不计分。";
+    els.question.appendChild(inst);
+    const line = document.createElement("p");
+    line.className = "oral-question";
+    line.textContent = kind === "welcome" ? welcomeText() : ((question && question.prompt) || "");
+    els.question.appendChild(line);
+    const stage = document.createElement("div");
+    stage.className = "oral-stage";
+    const phase = document.createElement("div");
+    phase.className = "phase-label";
+    phase.id = "phase-label";
+    const count = document.createElement("div");
+    count.className = "countdown-box" + (state.phase === "answer" ? " answer" : "");
+    count.id = "countdown-box";
+    const meter = document.createElement("div");
+    meter.className = "mic-meter oral-meter" + (state.phase === "answer" ? "" : " hidden");
+    meter.id = "oral-meter";
+    meter.innerHTML = "<span id='oral-meter-bar'></span>";
+    stage.appendChild(phase);
+    stage.appendChild(count);
+    stage.appendChild(meter);
+    els.question.appendChild(stage);
+    updateCountdownUi();
+  }
+
+  async function playLocalFile(src) {
+    await ensureAudioGraph();
+    if (audio.src !== src) {
+      audio.src = src;
+      await waitForEvent(audio, "loadedmetadata");
+    }
+    await seekAudio(0);
+    try {
+      await audio.play();
+      els.overlay.classList.add("hidden");
+    } catch (err) {
+      els.overlay.classList.remove("hidden");
+      throw err;
+    }
+    const token = state.playToken;
+    await new Promise(function (resolve) {
+      stopPlayWatch();
+      state.playWatchId = setInterval(function () {
+        if (token !== state.playToken) {
+          stopPlayWatch();
+          resolve();
+          return;
+        }
+        if (audio.paused || audio.ended) {
+          stopPlayWatch();
+          audio.pause();
+          resolve();
+        }
+      }, 80);
+    });
+  }
+
+  async function beginIntroAnswer(question) {
+    state.phase = "answer";
+    state.left = introAnswerSeconds();
+    renderOpening("question", question);
+    try {
+      await startRecorder();
+      startAnswerMeter();
+    } catch (err) {
+      els.sectionTimer.textContent = "无法录音，请检查麦克风权限。本题将继续计时。";
+    }
+    stopTick();
+    state.tickId = setInterval(function () {
+      state.left -= 1;
+      updateCountdownUi();
+      if (state.left <= 0) {
+        stopTick();
+        endIntroAnswer(question);
+      }
+    }, 1000);
+  }
+
+  async function endIntroAnswer(question) {
+    state.phase = "saving";
+    updateCountdownUi();
+    stopMeter();
+    const blob = await stopRecorder();
+    const key = "intro-" + question.id;
+    if (blob && blob.size) {
+      await Store.saveRecording(state.level, state.set, key, blob, "oral");
+      state.recorded[key] = true;
+    }
+    state.introIndex += 1;
+    persist();
+    runOpening();
+  }
+
+  async function runOpening() {
+    const cues = introCueSet();
+    if (!cues) {
+      state.openingDone = true;
+      startItem(false);
+      return;
+    }
+    stopTick();
+    stopPlayWatch();
+    stopMeter();
+    state.playToken += 1;
+    try {
+      if (state.openingPhase === "welcome") {
+        state.phase = "welcome";
+        renderOpening("welcome");
+        persist();
+        const welcomeSrc = new URL("audio/oral-intro/hsk" + state.level + ".mp3", location.href).href;
+        await playLocalFile(welcomeSrc);
+        if (state.finished) return;
+        state.openingPhase = "intro";
+        state.introIndex = 0;
+      }
+      if (state.openingPhase === "intro") {
+        const questions = cues.questions || [];
+        if (state.introIndex < questions.length) {
+          const question = questions[state.introIndex];
+          state.phase = "intro";
+          renderOpening("question", question);
+          persist();
+          await playFrom(question.start, question.end);
+          if (state.finished) return;
+          await beginIntroAnswer(question);
+          return;
+        }
+        state.openingPhase = "bridge";
+      }
+      if (state.openingPhase === "bridge") {
+        state.phase = "intro";
+        renderOpening("welcome");
+        persist();
+        if (cues.bridge_end > cues.bridge_start) await playFrom(cues.bridge_start, cues.bridge_end);
+        if (state.finished) return;
+      }
+      state.openingDone = true;
+      state.openingPhase = "items";
+      persist();
+      startItem(false);
+    } catch (err) {
+      els.overlay.classList.remove("hidden");
+      els.overlayBtn.onclick = function () { runOpening(); };
+    }
   }
 
   async function startItem(replay) {
@@ -709,6 +898,7 @@
     state.exam = packed.exam;
     state.entry = packed.entry;
     state.items = collectOralItems(state.exam);
+    state.introCues = await Data.loadJson("exams/oral/intro-cues.json");
     if (!state.items.length) throw new Error("本套试卷没有口试题");
     if (saved) {
       state.name = saved.name || state.name;
@@ -716,10 +906,16 @@
       state.index = Math.min(saved.index || 0, state.items.length - 1);
       state.recorded = saved.recorded || {};
       state.drafts = saved.drafts || {};
+      state.openingDone = Boolean(saved.openingDone);
+      state.introIndex = saved.introIndex || 0;
+      state.openingPhase = saved.openingPhase || (state.openingDone ? "items" : "welcome");
     } else {
       state.index = 0;
       state.recorded = {};
       state.drafts = {};
+      state.openingDone = false;
+      state.introIndex = 0;
+      state.openingPhase = "welcome";
       await Store.clearRecordings(state.level, state.set, "oral");
     }
     state.started = true;
@@ -731,7 +927,8 @@
     } catch (err) {
       alert("开始口试需要麦克风权限。");
     }
-    startItem(false);
+    if (state.openingDone) startItem(false);
+    else runOpening();
   }
 
   function closeModal() {
@@ -748,7 +945,10 @@
       document.getElementById("ok-submit").onclick = function () { finishOral(true); };
     };
     els.modalClose.onclick = closeModal;
-    els.overlayBtn.onclick = function () { startItem(false); };
+    els.overlayBtn.onclick = function () {
+      if (state.openingDone) startItem(false);
+      else runOpening();
+    };
     window.addEventListener("beforeunload", persist);
   }
 

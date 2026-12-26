@@ -56,6 +56,38 @@
     html += "<div id='oral-results'></div></div>";
     root.innerHTML = html;
     const box = document.getElementById("oral-results");
+    const introQuestions = [
+      { key: "intro-name", title: "你好！你叫什么名字？" },
+      { key: "intro-nationality", title: "你是哪国人？" },
+      { key: "intro-serial", title: "你的序号是多少？" }
+    ];
+    const introHead = document.createElement("h2");
+    introHead.textContent = "开场问题";
+    box.appendChild(introHead);
+    const introNote = document.createElement("p");
+    introNote.textContent = "开场问题不计分，可回听自己的回答。";
+    box.appendChild(introNote);
+    for (let q = 0; q < introQuestions.length; q += 1) {
+      const question = introQuestions[q];
+      const block = document.createElement("div");
+      block.className = "open-block";
+      const title = document.createElement("h3");
+      title.textContent = question.title;
+      block.appendChild(title);
+      const blob = await Store.loadRecording(level, set, question.key, "oral");
+      if (blob) {
+        const url = URL.createObjectURL(blob);
+        const audio = document.createElement("audio");
+        audio.controls = true;
+        audio.src = url;
+        block.appendChild(audio);
+      } else {
+        const none = document.createElement("p");
+        none.textContent = "无录音";
+        block.appendChild(none);
+      }
+      box.appendChild(block);
+    }
     for (let i = 0; i < items.length; i += 1) {
       const bundle = items[i];
       const item = bundle.item;
