@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HSK 3.0 口试</title>
+  <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">HSK</div>
+      <div>HSK 3.0 模拟口试</div>
+    </div>
+    <div class="clock-mini"><a href="exam-index.html">试卷目录</a></div>
+  </header>
+
+  <main class="wrap">
+    <section id="start-screen" class="card start-card">
+      <h1>开始口试</h1>
+      <p class="lead">请选择试卷，填写姓名，并先做麦克风测试。姓名和录音只保存在本机浏览器中。</p>
+      <div class="form-grid">
+        <label class="field">级别
+          <select id="level"></select>
+        </label>
+        <label class="field">套题
+          <select id="set"></select>
+        </label>
+        <label class="field">姓名
+          <input id="candidate-name" type="text" maxlength="40" placeholder="请输入姓名" lang="zh-CN">
+        </label>
+      </div>
+      <div class="rules">
+        <h2>口试规则</h2>
+        <ol>
+          <li>口试共五题。系统会播放每题提示音，然后进入准备时间和作答时间。</li>
+          <li>作答开始后会自动录音，时间结束自动进入下一题，不能重听提示。</li>
+          <li>请使用耳机和麦克风，并在安静环境中作答。</li>
+          <li>进度和录音保存在本机，刷新页面后可以继续未完成的口试。</li>
+        </ol>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="mic-btn">麦克风测试</button>
+        <button type="button" class="btn" id="start-btn">开始口试</button>
+      </div>
+      <div class="mic-meter" aria-hidden="true"><span id="mic-level"></span></div>
+      <audio id="mic-playback" controls class="hidden"></audio>
+      <p id="start-status" class="status-line" role="status"></p>
+      <details class="practice-toggle">
+        <summary>教师 / 练习选项</summary>
+        <label><input type="checkbox" id="practice-mode"> 练习模式（缩短准备和作答时间，可重听提示）</label>
+      </details>
+    </section>
+
+    <section id="exam-screen" class="exam-shell">
+      <div class="card topbar">
+        <div class="exam-title" id="exam-title">HSK 3.0</div>
+        <div>
+          <div class="timer" id="timer">口试进行中</div>
+          <div class="status-line" id="section-timer"></div>
+        </div>
+        <button type="button" class="btn btn-orange" id="submit-btn">结束口试</button>
+      </div>
+      <section class="card question-panel" id="question-panel"></section>
+    </section>
+  </main>
+
+  <div id="audio-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2>请点击开始播放</h2>
+      <p>浏览器需要一次点击才能播放口试提示音。请确认已戴好耳机并允许使用麦克风。</p>
+      <button type="button" class="btn" id="audio-overlay-btn">开始播放</button>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button type="button" class="btn btn-ghost" id="modal-close" style="float:right">关闭</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <p class="footer-note">学习用模拟口试 · 录音仅保存在本机</p>
+
+  <script src="js/exam-data.js"></script>
+  <script src="js/exam-store.js"></script>
+  <script src="js/oral-app.js"></script>
+</body>
+</html>
