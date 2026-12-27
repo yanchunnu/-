@@ -46,7 +46,20 @@
     const params = new URLSearchParams(location.search);
     const level = Number(params.get("level") || 4);
     const set = Number(params.get("set") || 1);
-    const packed = await Data.loadExam(level, set);
+    let packed;
+    try {
+      packed = await Data.loadExam(level, set);
+    } catch (err) {
+      if (err && (err.code === "LOCKED" || err.code === "FORBIDDEN") && window.HskAccess) {
+        root.innerHTML = "<div id='access-gate-root'></div>";
+        window.HskAccess.renderGate(document.getElementById("access-gate-root"), {
+          message: err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "",
+          onSuccess: function () { location.reload(); }
+        });
+        return;
+      }
+      throw err;
+    }
     const exam = packed.exam;
     const entry = packed.entry;
     const saved = Store.loadResult(level, set);

@@ -109,20 +109,35 @@
     return loadJson("exams/oral/catalog.json");
   }
 
+  function accessApi() {
+    return (typeof window !== "undefined" && window.HskAccess) || (typeof globalThis !== "undefined" && globalThis.HskAccess) || null;
+  }
+
+  async function loadPaidExam(level, set, kind) {
+    const access = accessApi();
+    if (!access) throw new Error("이용코드 모듈을 불러오지 못했습니다.");
+    return access.fetchExamJson(level, set, kind);
+  }
+
   async function loadOralExam(level, set, catalog) {
     const cat = catalog || await loadOralCatalog();
     const entry = findOralCatalogEntry(cat, level, set);
+    const paid = Number(set) >= 2;
     const path = entry ? entry.path : oralPath(level, set);
-    const raw = await loadJson(path);
+    const raw = paid ? await loadPaidExam(level, set, "oral") : await loadJson(path);
+    const imageBase = paid && accessApi()
+      ? (accessApi().isMock()
+        ? ("exams/oral/hsk" + level + "/01/")
+        : accessApi().examAssetBase(level, set, "oral"))
+      : ((entry && entry.image_base) || ("exams/oral/hsk" + level + "/" + padSet(set) + "/"));
     return {
       catalog: cat,
-      entry: entry || {
+      entry: Object.assign({}, entry || {
         level: Number(level),
         set: Number(set),
         path: path,
-        image_base: "exams/oral/hsk" + level + "/" + padSet(set) + "/",
         title: raw.title
-      },
+      }, { image_base: imageBase }),
       raw: raw,
       exam: revealExam(raw)
     };
@@ -131,17 +146,22 @@
   async function loadExam(level, set, catalog) {
     const cat = catalog || await loadCatalog();
     const entry = findCatalogEntry(cat, level, set);
+    const paid = Number(set) >= 2;
     const path = entry ? entry.path : examPath(level, set);
-    const raw = await loadJson(path);
+    const raw = paid ? await loadPaidExam(level, set, "written") : await loadJson(path);
+    const imageBase = paid && accessApi()
+      ? (accessApi().isMock()
+        ? ("exams/hsk" + level + "/01/")
+        : accessApi().examAssetBase(level, set, "written"))
+      : ((entry && entry.image_base) || ("exams/hsk" + level + "/" + padSet(set) + "/"));
     return {
       catalog: cat,
-      entry: entry || {
+      entry: Object.assign({}, entry || {
         level: Number(level),
         set: Number(set),
         path: path,
-        image_base: "exams/hsk" + level + "/" + padSet(set) + "/",
         title: raw.title
-      },
+      }, { image_base: imageBase }),
       raw: raw,
       exam: revealExam(raw)
     };

@@ -15,3 +15,5 @@
 客观题答案（`answer` / `answer_text` / `completed_character`）以及书写的 `model_answers` 使用 `b64:` 前缀的 Base64（UTF-8）保存。页面在交卷前不会显示这些内容。例题答案可以保持明文，因为试卷上本来就会印出例题。
 
 笔试音频继续使用站点根目录已有的 MP3，不要把这些 MP3 复制进 `exams/`。口试音频使用会话站点上的 MP3 地址，写在各套 `oral.json` 中。
+
+各等级第 1 套的 `exam.json` / `oral.json` 仍放在本仓库，供免费体验直接加载。第 2–10 套的题目 JSON 不放在公开目录中，由利用码接口提供；图片目录仍保留在 `exams/hsk{level}/{set}/images/` 与 `exams/oral/hsk{level}/{set}/images/`。
