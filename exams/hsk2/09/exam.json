@@ -1,0 +1,3570 @@
+{
+  "level": 2,
+  "set": 9,
+  "title": "HSK 3.0 二级 全真模拟试卷（九）",
+  "language": "zh",
+  "exam_kind": "written",
+  "item_count": 60,
+  "structure_page": {
+    "source": "问题 booklet page titled 考试结构",
+    "columns": [
+      "题型",
+      "部分",
+      "题量",
+      "合计",
+      "时长"
+    ],
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null.",
+    "total_items": 60,
+    "total_time": "全部考试时间约为60分钟。",
+    "printed_total_including_speaking": 60
+  },
+  "scoring": {
+    "points_printed_on_structure_page": false,
+    "points_per_item": null,
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-55 by exact letter match. Items 51-55 also have the completed character in answer_text. Items 56-60 are text input; compare with answer.",
+    "objective_item_range": [
+      1,
+      55
+    ]
+  },
+  "audio": {
+    "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=2&set=9",
+    "player_wiring": "hsk-listening.html plays hsk2-set09-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "tracks": [
+      {
+        "file": "hsk2-set09-full.mp3",
+        "role": "full listening",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "duration_sec": 847.404,
+        "bytes": 6779564,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk2-set09-full.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk2-set09-full.mp3",
+        "src": "hsk2-set09-full.mp3"
+      },
+      {
+        "file": "hsk2-set09-part1.mp3",
+        "role": "听力 第一部分",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "duration_sec": 126.288,
+        "bytes": 1010636,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk2-set09-part1.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk2-set09-part1.mp3",
+        "src": "hsk2-set09-part1.mp3"
+      },
+      {
+        "file": "hsk2-set09-part2.mp3",
+        "role": "听力 第二部分",
+        "covers_questions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "duration_sec": 308.592,
+        "bytes": 2469068,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk2-set09-part2.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk2-set09-part2.mp3",
+        "src": "hsk2-set09-part2.mp3"
+      },
+      {
+        "file": "hsk2-set09-part3.mp3",
+        "role": "听力 第三部分",
+        "covers_questions": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "duration_sec": 374.112,
+        "bytes": 2993228,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk2-set09-part3.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk2-set09-part3.mp3",
+        "src": "hsk2-set09-part3.mp3"
+      }
+    ],
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track is the listening exam."
+  },
+  "images": [
+    {
+      "file": "images/l1_example_A.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 301,
+      "height": 133,
+      "bytes": 2935,
+      "source": "crop of the example illustration drawn on the question booklet page"
+    },
+    {
+      "file": "images/l1_example_B.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 300,
+      "height": 133,
+      "bytes": 4970,
+      "source": "crop of the example illustration drawn on the question booklet page"
+    },
+    {
+      "file": "images/l1_example_C.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 300,
+      "height": 133,
+      "bytes": 2504,
+      "source": "crop of the example illustration drawn on the question booklet page"
+    },
+    {
+      "file": "images/l1_01_A.jpg",
+      "used_by": 1,
+      "width": 214,
+      "height": 186,
+      "bytes": 12298,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_01_B.jpg",
+      "used_by": 1,
+      "width": 212,
+      "height": 186,
+      "bytes": 11394,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_01_C.jpg",
+      "used_by": 1,
+      "width": 215,
+      "height": 186,
+      "bytes": 11407,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_02_A.jpg",
+      "used_by": 2,
+      "width": 232,
+      "height": 186,
+      "bytes": 9495,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_02_B.jpg",
+      "used_by": 2,
+      "width": 230,
+      "height": 186,
+      "bytes": 8723,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_02_C.jpg",
+      "used_by": 2,
+      "width": 231,
+      "height": 186,
+      "bytes": 8221,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_03_A.jpg",
+      "used_by": 3,
+      "width": 212,
+      "height": 186,
+      "bytes": 10557,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_03_B.jpg",
+      "used_by": 3,
+      "width": 210,
+      "height": 186,
+      "bytes": 11231,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_03_C.jpg",
+      "used_by": 3,
+      "width": 212,
+      "height": 186,
+      "bytes": 11234,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_04_A.jpg",
+      "used_by": 4,
+      "width": 235,
+      "height": 186,
+      "bytes": 9775,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_04_B.jpg",
+      "used_by": 4,
+      "width": 233,
+      "height": 186,
+      "bytes": 12424,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_04_C.jpg",
+      "used_by": 4,
+      "width": 235,
+      "height": 186,
+      "bytes": 10521,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_05_A.jpg",
+      "used_by": 5,
+      "width": 168,
+      "height": 186,
+      "bytes": 8032,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_05_B.jpg",
+      "used_by": 5,
+      "width": 166,
+      "height": 186,
+      "bytes": 6032,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_05_C.jpg",
+      "used_by": 5,
+      "width": 167,
+      "height": 186,
+      "bytes": 11369,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_A.jpg",
+      "used_by": "听力 第二部分",
+      "width": 325,
+      "height": 212,
+      "bytes": 26531,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_B.jpg",
+      "used_by": "听力 第二部分",
+      "width": 326,
+      "height": 210,
+      "bytes": 15652,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_C.jpg",
+      "used_by": "听力 第二部分",
+      "width": 326,
+      "height": 212,
+      "bytes": 20550,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_D.jpg",
+      "used_by": "听力 第二部分",
+      "width": 313,
+      "height": 212,
+      "bytes": 23219,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_E.jpg",
+      "used_by": "听力 第二部分",
+      "width": 318,
+      "height": 212,
+      "bytes": 12670,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank0_F.jpg",
+      "used_by": "听力 第二部分",
+      "width": 314,
+      "height": 212,
+      "bytes": 11063,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_A.jpg",
+      "used_by": "听力 第二部分",
+      "width": 311,
+      "height": 212,
+      "bytes": 24424,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_B.jpg",
+      "used_by": "听力 第二部分",
+      "width": 316,
+      "height": 212,
+      "bytes": 17135,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_C.jpg",
+      "used_by": "听力 第二部分",
+      "width": 312,
+      "height": 212,
+      "bytes": 13467,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_D.jpg",
+      "used_by": "听力 第二部分",
+      "width": 313,
+      "height": 212,
+      "bytes": 15070,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_E.jpg",
+      "used_by": "听力 第二部分",
+      "width": 317,
+      "height": 212,
+      "bytes": 13430,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l2_bank1_F.jpg",
+      "used_by": "听力 第二部分",
+      "width": 312,
+      "height": 212,
+      "bytes": 19220,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_A.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 297,
+      "height": 212,
+      "bytes": 13204,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_B.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 301,
+      "height": 212,
+      "bytes": 16205,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_C.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 298,
+      "height": 212,
+      "bytes": 17961,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_D.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 200,
+      "height": 212,
+      "bytes": 9865,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_E.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 203,
+      "height": 212,
+      "bytes": 10120,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r1_bank_F.jpg",
+      "used_by": "阅读 第一部分",
+      "width": 200,
+      "height": 212,
+      "bytes": 12613,
+      "source": "embedded image in the shipped question booklet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "item_count": 25,
+      "item_range": [
+        1,
+        25
+      ],
+      "time": "约17分钟",
+      "section_max_items": 25,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "listening-1",
+          "name": "第一部分",
+          "item_range": [
+            1,
+            5
+          ],
+          "item_count": 5,
+          "instructions": "听一句话，选择正确图片。",
+          "example": {
+            "label": "例",
+            "stem": "这是一辆自行车。",
+            "options": [
+              {
+                "letter": "A",
+                "text": "",
+                "image": "images/l1_example_A.jpg"
+              },
+              {
+                "letter": "B",
+                "text": "",
+                "image": "images/l1_example_B.jpg"
+              },
+              {
+                "letter": "C",
+                "text": "",
+                "image": "images/l1_example_C.jpg"
+              }
+            ],
+            "transcript": [
+              "这是一辆自行车。"
+            ]
+          },
+          "audio_track": "part1",
+          "type": "picture_choice",
+          "items": [
+            {
+              "number": 1,
+              "type": "picture_choice",
+              "stem": "姐姐在用电脑。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_01_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_01_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_01_C.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_01_A.jpg",
+                "images/l1_01_B.jpg",
+                "images/l1_01_C.jpg"
+              ],
+              "transcript": [
+                "姐姐在用电脑。"
+              ],
+              "transcript_on_item": 1,
+              "scope": [
+                1,
+                1
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 60.01,
+                "part_track": "part1",
+                "part_track_start_sec": 23.87
+              }
+            },
+            {
+              "number": 2,
+              "type": "picture_choice",
+              "stem": "这是我的手表。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_02_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_02_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_02_C.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_02_A.jpg",
+                "images/l1_02_B.jpg",
+                "images/l1_02_C.jpg"
+              ],
+              "transcript": [
+                "这是我的手表。"
+              ],
+              "transcript_on_item": 2,
+              "scope": [
+                2,
+                2
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 80.43,
+                "part_track": "part1",
+                "part_track_start_sec": 44.3
+              }
+            },
+            {
+              "number": 3,
+              "type": "picture_choice",
+              "stem": "男孩儿在洗苹果。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_03_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_03_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_03_C.jpg"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_03_A.jpg",
+                "images/l1_03_B.jpg",
+                "images/l1_03_C.jpg"
+              ],
+              "transcript": [
+                "男孩儿在洗苹果。"
+              ],
+              "transcript_on_item": 3,
+              "scope": [
+                3,
+                3
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 100.77,
+                "part_track": "part1",
+                "part_track_start_sec": 64.64
+              }
+            },
+            {
+              "number": 4,
+              "type": "picture_choice",
+              "stem": "书在桌子上面。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_04_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_04_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_04_C.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_04_A.jpg",
+                "images/l1_04_B.jpg",
+                "images/l1_04_C.jpg"
+              ],
+              "transcript": [
+                "书在桌子上面。"
+              ],
+              "transcript_on_item": 4,
+              "scope": [
+                4,
+                4
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 121.51,
+                "part_track": "part1",
+                "part_track_start_sec": 85.38
+              }
+            },
+            {
+              "number": 5,
+              "type": "picture_choice",
+              "stem": "今天是晴天。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_05_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_05_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_05_C.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_05_A.jpg",
+                "images/l1_05_B.jpg",
+                "images/l1_05_C.jpg"
+              ],
+              "transcript": [
+                "今天是晴天。"
+              ],
+              "transcript_on_item": 5,
+              "scope": [
+                5,
+                5
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 142.04,
+                "part_track": "part1",
+                "part_track_start_sec": 105.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-2",
+          "name": "第二部分",
+          "item_range": [
+            6,
+            15
+          ],
+          "item_count": 10,
+          "instructions": "听对话，选择最匹配的图片。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "甲：他在做什么？",
+              "乙：他在游泳。"
+            ],
+            "answer": "C",
+            "printed_for": "第6-10题"
+          },
+          "audio_track": "part2",
+          "banks": [
+            {
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "item_range": [
+                6,
+                10
+              ]
+            },
+            {
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "item_range": [
+                11,
+                15
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": 6,
+              "type": "picture_bank_choice",
+              "stem": "甲：你在买菜吗？乙：对，今天晚上我做饭。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank0_A.jpg",
+                "images/l2_bank0_B.jpg",
+                "images/l2_bank0_C.jpg",
+                "images/l2_bank0_D.jpg",
+                "images/l2_bank0_E.jpg",
+                "images/l2_bank0_F.jpg"
+              ],
+              "transcript": [
+                "甲：你在买菜吗？",
+                "乙：对，今天晚上我做饭。"
+              ],
+              "transcript_on_item": 6,
+              "scope": [
+                6,
+                6
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 190.29,
+                "part_track": "part2",
+                "part_track_start_sec": 28.3
+              }
+            },
+            {
+              "number": 7,
+              "type": "picture_bank_choice",
+              "stem": "甲：你在玩儿什么？乙：我在玩儿手机，你也来看看。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank0_A.jpg",
+                "images/l2_bank0_B.jpg",
+                "images/l2_bank0_C.jpg",
+                "images/l2_bank0_D.jpg",
+                "images/l2_bank0_E.jpg",
+                "images/l2_bank0_F.jpg"
+              ],
+              "transcript": [
+                "甲：你在玩儿什么？",
+                "乙：我在玩儿手机，你也来看看。"
+              ],
+              "transcript_on_item": 7,
+              "scope": [
+                7,
+                7
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 216.93,
+                "part_track": "part2",
+                "part_track_start_sec": 54.94
+              }
+            },
+            {
+              "number": 8,
+              "type": "picture_bank_choice",
+              "stem": "甲：这么晚了，你还在工作吗？乙：是，今天的工作很多。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank0_A.jpg",
+                "images/l2_bank0_B.jpg",
+                "images/l2_bank0_C.jpg",
+                "images/l2_bank0_D.jpg",
+                "images/l2_bank0_E.jpg",
+                "images/l2_bank0_F.jpg"
+              ],
+              "transcript": [
+                "甲：这么晚了，你还在工作吗？",
+                "乙：是，今天的工作很多。"
+              ],
+              "transcript_on_item": 8,
+              "scope": [
+                8,
+                8
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 243.73,
+                "part_track": "part2",
+                "part_track_start_sec": 81.74
+              }
+            },
+            {
+              "number": 9,
+              "type": "picture_bank_choice",
+              "stem": "甲：你的狗叫什么名字？乙：它叫小白，今年两岁了。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank0_A.jpg",
+                "images/l2_bank0_B.jpg",
+                "images/l2_bank0_C.jpg",
+                "images/l2_bank0_D.jpg",
+                "images/l2_bank0_E.jpg",
+                "images/l2_bank0_F.jpg"
+              ],
+              "transcript": [
+                "甲：你的狗叫什么名字？",
+                "乙：它叫小白，今年两岁了。"
+              ],
+              "transcript_on_item": 9,
+              "scope": [
+                9,
+                9
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 272.77,
+                "part_track": "part2",
+                "part_track_start_sec": 110.78
+              }
+            },
+            {
+              "number": 10,
+              "type": "picture_bank_choice",
+              "stem": "甲：你们在唱什么歌？乙：我们在唱生日歌，今天是小王的生日。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank0_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank0_F.jpg"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank0_A.jpg",
+                "images/l2_bank0_B.jpg",
+                "images/l2_bank0_C.jpg",
+                "images/l2_bank0_D.jpg",
+                "images/l2_bank0_E.jpg",
+                "images/l2_bank0_F.jpg"
+              ],
+              "transcript": [
+                "甲：你们在唱什么歌？",
+                "乙：我们在唱生日歌，今天是小王的生日。"
+              ],
+              "transcript_on_item": 10,
+              "scope": [
+                10,
+                10
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 300.16,
+                "part_track": "part2",
+                "part_track_start_sec": 138.16
+              }
+            },
+            {
+              "number": 11,
+              "type": "picture_bank_choice",
+              "stem": "甲：你去商店买什么？乙：我想买一个白色的杯子。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank1_A.jpg",
+                "images/l2_bank1_B.jpg",
+                "images/l2_bank1_C.jpg",
+                "images/l2_bank1_D.jpg",
+                "images/l2_bank1_E.jpg",
+                "images/l2_bank1_F.jpg"
+              ],
+              "transcript": [
+                "甲：你去商店买什么？",
+                "乙：我想买一个白色的杯子。"
+              ],
+              "transcript_on_item": 11,
+              "scope": [
+                11,
+                11
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 333.29,
+                "part_track": "part2",
+                "part_track_start_sec": 171.3
+              }
+            },
+            {
+              "number": 12,
+              "type": "picture_bank_choice",
+              "stem": "甲：今天天气真好！乙：是啊，天晴了，我们出去走走吧。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank1_A.jpg",
+                "images/l2_bank1_B.jpg",
+                "images/l2_bank1_C.jpg",
+                "images/l2_bank1_D.jpg",
+                "images/l2_bank1_E.jpg",
+                "images/l2_bank1_F.jpg"
+              ],
+              "transcript": [
+                "甲：今天天气真好！",
+                "乙：是啊，天晴了，我们出去走走吧。"
+              ],
+              "transcript_on_item": 12,
+              "scope": [
+                12,
+                12
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 360.22,
+                "part_track": "part2",
+                "part_track_start_sec": 198.23
+              }
+            },
+            {
+              "number": 13,
+              "type": "picture_bank_choice",
+              "stem": "甲：现在几点了？乙：十二点了，我们去吃午饭吧。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank1_A.jpg",
+                "images/l2_bank1_B.jpg",
+                "images/l2_bank1_C.jpg",
+                "images/l2_bank1_D.jpg",
+                "images/l2_bank1_E.jpg",
+                "images/l2_bank1_F.jpg"
+              ],
+              "transcript": [
+                "甲：现在几点了？",
+                "乙：十二点了，我们去吃午饭吧。"
+              ],
+              "transcript_on_item": 13,
+              "scope": [
+                13,
+                13
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 388.77,
+                "part_track": "part2",
+                "part_track_start_sec": 226.78
+              }
+            },
+            {
+              "number": 14,
+              "type": "picture_bank_choice",
+              "stem": "甲：你买电影票了吗？乙：买了，我们晚上七点去看。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank1_A.jpg",
+                "images/l2_bank1_B.jpg",
+                "images/l2_bank1_C.jpg",
+                "images/l2_bank1_D.jpg",
+                "images/l2_bank1_E.jpg",
+                "images/l2_bank1_F.jpg"
+              ],
+              "transcript": [
+                "甲：你买电影票了吗？",
+                "乙：买了，我们晚上七点去看。"
+              ],
+              "transcript_on_item": 14,
+              "scope": [
+                14,
+                14
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 416.04,
+                "part_track": "part2",
+                "part_track_start_sec": 254.05
+              }
+            },
+            {
+              "number": 15,
+              "type": "picture_bank_choice",
+              "stem": "甲：你在等谁？乙：我在等我女儿，她快下课了。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l2_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l2_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l2_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l2_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l2_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l2_bank1_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/l2_bank1_F.jpg"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l2_bank1_A.jpg",
+                "images/l2_bank1_B.jpg",
+                "images/l2_bank1_C.jpg",
+                "images/l2_bank1_D.jpg",
+                "images/l2_bank1_E.jpg",
+                "images/l2_bank1_F.jpg"
+              ],
+              "transcript": [
+                "甲：你在等谁？",
+                "乙：我在等我女儿，她快下课了。"
+              ],
+              "transcript_on_item": 15,
+              "scope": [
+                15,
+                15
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 443.47,
+                "part_track": "part2",
+                "part_track_start_sec": 281.48
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-3",
+          "name": "第三部分",
+          "item_range": [
+            16,
+            25
+          ],
+          "item_count": 10,
+          "instructions": "听对话和问题，选择正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "甲：你今天怎么来学校？",
+              "乙：我坐公共汽车来的。",
+              "问：他怎么来学校？"
+            ],
+            "printed_lines": [
+              "甲：他在做什么？",
+              "乙：他在游泳。"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "公共汽车"
+              },
+              {
+                "letter": "B",
+                "text": "自行车"
+              },
+              {
+                "letter": "C",
+                "text": "地铁"
+              }
+            ],
+            "answer": "A"
+          },
+          "audio_track": "part3",
+          "items": [
+            {
+              "number": 16,
+              "type": "dialogue_mcq",
+              "stem": "他们几点见面？",
+              "stem_pinyin": "tā men jǐ diǎn jiàn miàn",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "十一点",
+                  "pinyin": "shí yì diǎn"
+                },
+                {
+                  "letter": "B",
+                  "text": "十二点",
+                  "pinyin": "shí èr diǎn"
+                },
+                {
+                  "letter": "C",
+                  "text": "十点",
+                  "pinyin": "shí diǎn"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：我们几点在机场见？",
+                "男：十二点，不是十一点。",
+                "问：他们几点见面？"
+              ],
+              "transcript_on_item": 16,
+              "scope": [
+                16,
+                16
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 506.49,
+                "part_track": "part3",
+                "part_track_start_sec": 36.34
+              }
+            },
+            {
+              "number": 17,
+              "type": "dialogue_mcq",
+              "stem": "他今天坐什么车？",
+              "stem_pinyin": "tā jīn tiān zuò shén me chē",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "火车",
+                  "pinyin": "huǒ chē"
+                },
+                {
+                  "letter": "B",
+                  "text": "自行车",
+                  "pinyin": "zì xíng chē"
+                },
+                {
+                  "letter": "C",
+                  "text": "公交车",
+                  "pinyin": "gōng jiāo chē"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：你怎么不骑自行车了？",
+                "男：今天下雨，我坐公交车。",
+                "问：他今天坐什么车？"
+              ],
+              "transcript_on_item": 17,
+              "scope": [
+                17,
+                17
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 540.23,
+                "part_track": "part3",
+                "part_track_start_sec": 70.09
+              }
+            },
+            {
+              "number": 18,
+              "type": "dialogue_mcq",
+              "stem": "那件衣服多少钱？",
+              "stem_pinyin": "nà jiàn yī fu duō shao qián",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一百块",
+                  "pinyin": "yì bǎi kuài"
+                },
+                {
+                  "letter": "B",
+                  "text": "八十块",
+                  "pinyin": "bā shí kuài"
+                },
+                {
+                  "letter": "C",
+                  "text": "一百八十块",
+                  "pinyin": "yì bǎi bā shí kuài"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：这件衣服一百块，那件呢？",
+                "女：那件八十块。",
+                "问：那件衣服多少钱？"
+              ],
+              "transcript_on_item": 18,
+              "scope": [
+                18,
+                18
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 574.9,
+                "part_track": "part3",
+                "part_track_start_sec": 104.75
+              }
+            },
+            {
+              "number": 19,
+              "type": "dialogue_mcq",
+              "stem": "谁教他游泳？",
+              "stem_pinyin": "shéi jiāo tā yóu yǒng",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老师",
+                  "pinyin": "lǎo shī"
+                },
+                {
+                  "letter": "B",
+                  "text": "爸爸",
+                  "pinyin": "bà ba"
+                },
+                {
+                  "letter": "C",
+                  "text": "哥哥",
+                  "pinyin": "gē ge"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：谁教你游泳？",
+                "男：我爸爸，他游得很好。",
+                "问：谁教他游泳？"
+              ],
+              "transcript_on_item": 19,
+              "scope": [
+                19,
+                19
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 609.0,
+                "part_track": "part3",
+                "part_track_start_sec": 138.85
+              }
+            },
+            {
+              "number": 20,
+              "type": "dialogue_mcq",
+              "stem": "新饭馆的菜怎么样？",
+              "stem_pinyin": "xīn fàn guǎn de cài zěn me yàng",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "好吃但很贵",
+                  "pinyin": "hǎo chī dàn hěn guì"
+                },
+                {
+                  "letter": "B",
+                  "text": "好吃又不贵",
+                  "pinyin": "hǎo chī yòu bú guì"
+                },
+                {
+                  "letter": "C",
+                  "text": "不好吃",
+                  "pinyin": "bù hǎo chī"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：新饭馆的菜好吃吗？",
+                "女：不错，而且不贵。",
+                "问：新饭馆的菜怎么样？"
+              ],
+              "transcript_on_item": 20,
+              "scope": [
+                20,
+                20
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 642.08,
+                "part_track": "part3",
+                "part_track_start_sec": 171.93
+              }
+            },
+            {
+              "number": 21,
+              "type": "dialogue_mcq",
+              "stem": "朋友住在哪儿？",
+              "stem_pinyin": "péng you zhù zài nǎ r",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "商场旁边的家",
+                  "pinyin": "shāng chǎng páng biān de jiā"
+                },
+                {
+                  "letter": "B",
+                  "text": "学校里面",
+                  "pinyin": "xué xiào lǐ miàn"
+                },
+                {
+                  "letter": "C",
+                  "text": "学校后面的酒店",
+                  "pinyin": "xué xiào hòu miàn de jiǔ diàn"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你的朋友住在哪儿？",
+                "女：住在我们学校后面的酒店。",
+                "问：朋友住在哪儿？"
+              ],
+              "transcript_on_item": 21,
+              "scope": [
+                21,
+                21
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 675.85,
+                "part_track": "part3",
+                "part_track_start_sec": 205.71
+              }
+            },
+            {
+              "number": 22,
+              "type": "dialogue_mcq",
+              "stem": "她现在要先做什么？",
+              "stem_pinyin": "tā xiàn zài yào xiān zuò shén me",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "出门",
+                  "pinyin": "chū mén"
+                },
+                {
+                  "letter": "B",
+                  "text": "洗衣服",
+                  "pinyin": "xǐ yī fu"
+                },
+                {
+                  "letter": "C",
+                  "text": "吃完饭",
+                  "pinyin": "chī wán fàn"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你现在想出去吗？",
+                "女：我先把饭吃完，一会儿出去。",
+                "问：她现在要先做什么？"
+              ],
+              "transcript_on_item": 22,
+              "scope": [
+                22,
+                22
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 708.77,
+                "part_track": "part3",
+                "part_track_start_sec": 238.63
+              }
+            },
+            {
+              "number": 23,
+              "type": "dialogue_mcq",
+              "stem": "他每周游泳几次？",
+              "stem_pinyin": "tā měi zhōu yóu yǒng jǐ cì",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一次",
+                  "pinyin": "yí cì"
+                },
+                {
+                  "letter": "B",
+                  "text": "六次",
+                  "pinyin": "liù cì"
+                },
+                {
+                  "letter": "C",
+                  "text": "两次",
+                  "pinyin": "liǎng cì"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：你每周游泳几次？",
+                "男：周二一次，周六一次。",
+                "问：他每周游泳几次？"
+              ],
+              "transcript_on_item": 23,
+              "scope": [
+                23,
+                23
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 742.92,
+                "part_track": "part3",
+                "part_track_start_sec": 272.78
+              }
+            },
+            {
+              "number": 24,
+              "type": "dialogue_mcq",
+              "stem": "她为什么高兴？",
+              "stem_pinyin": "tā wèi shén me gāo xìng",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "买了新衣服",
+                  "pinyin": "mǎi le xīn yī fu"
+                },
+                {
+                  "letter": "B",
+                  "text": "要过生日",
+                  "pinyin": "yào guò shēng rì"
+                },
+                {
+                  "letter": "C",
+                  "text": "考试考得好",
+                  "pinyin": "kǎo shì kǎo de hǎo"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你怎么这么高兴？",
+                "女：我今天的考试考得很好。",
+                "问：她为什么高兴？"
+              ],
+              "transcript_on_item": 24,
+              "scope": [
+                24,
+                24
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 776.97,
+                "part_track": "part3",
+                "part_track_start_sec": 306.83
+              }
+            },
+            {
+              "number": 25,
+              "type": "dialogue_mcq",
+              "stem": "小李现在在做什么？",
+              "stem_pinyin": "xiǎo lǐ xiàn zài zài zuò shén me",
+              "stem_printed": true,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "吃饭",
+                  "pinyin": "chī fàn"
+                },
+                {
+                  "letter": "B",
+                  "text": "等人",
+                  "pinyin": "děng rén"
+                },
+                {
+                  "letter": "C",
+                  "text": "看书",
+                  "pinyin": "kàn shū"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：小李走了吗？",
+                "女：还没有，他在门口等你。",
+                "问：小李现在在做什么？"
+              ],
+              "transcript_on_item": 25,
+              "scope": [
+                25,
+                25
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 810.28,
+                "part_track": "part3",
+                "part_track_start_sec": 340.14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "item_count": 25,
+      "item_range": [
+        26,
+        50
+      ],
+      "time": "25分钟",
+      "section_max_items": 25,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "reading-1",
+          "name": "第一部分",
+          "item_range": [
+            26,
+            30
+          ],
+          "item_count": 5,
+          "instructions": "选择与句子相符的图片。",
+          "example": {
+            "label": "例",
+            "stem": "他在用电脑。",
+            "stem_pinyin": "tā zài yòng diàn nǎo",
+            "answer": "A"
+          },
+          "banks": [
+            {
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "item_range": [
+                26,
+                30
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": 26,
+              "type": "picture_bank_choice",
+              "stem": "她在买面包。",
+              "stem_pinyin": "tā zài mǎi miàn bāo",
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r1_bank_A.jpg",
+                "images/r1_bank_B.jpg",
+                "images/r1_bank_C.jpg",
+                "images/r1_bank_D.jpg",
+                "images/r1_bank_E.jpg",
+                "images/r1_bank_F.jpg"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_bank_choice",
+              "stem": "他在穿衣服。",
+              "stem_pinyin": "tā zài chuān yī fu",
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r1_bank_A.jpg",
+                "images/r1_bank_B.jpg",
+                "images/r1_bank_C.jpg",
+                "images/r1_bank_D.jpg",
+                "images/r1_bank_E.jpg",
+                "images/r1_bank_F.jpg"
+              ]
+            },
+            {
+              "number": 28,
+              "type": "picture_bank_choice",
+              "stem": "男孩儿在踢足球。",
+              "stem_pinyin": "nán hái r zài tī zú qiú",
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r1_bank_A.jpg",
+                "images/r1_bank_B.jpg",
+                "images/r1_bank_C.jpg",
+                "images/r1_bank_D.jpg",
+                "images/r1_bank_E.jpg",
+                "images/r1_bank_F.jpg"
+              ]
+            },
+            {
+              "number": 29,
+              "type": "picture_bank_choice",
+              "stem": "路上有很多车。",
+              "stem_pinyin": "lù shang yǒu hěn duō chē",
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r1_bank_A.jpg",
+                "images/r1_bank_B.jpg",
+                "images/r1_bank_C.jpg",
+                "images/r1_bank_D.jpg",
+                "images/r1_bank_E.jpg",
+                "images/r1_bank_F.jpg"
+              ]
+            },
+            {
+              "number": 30,
+              "type": "picture_bank_choice",
+              "stem": "她在教室里读书。",
+              "stem_pinyin": "tā zài jiào shì li dú shū",
+              "bank_id": "picture_bank_r1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/r1_bank_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/r1_bank_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/r1_bank_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/r1_bank_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/r1_bank_E.jpg"
+                },
+                {
+                  "letter": "F",
+                  "text": "",
+                  "image": "images/r1_bank_F.jpg"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r1_bank_A.jpg",
+                "images/r1_bank_B.jpg",
+                "images/r1_bank_C.jpg",
+                "images/r1_bank_D.jpg",
+                "images/r1_bank_E.jpg",
+                "images/r1_bank_F.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reading-2",
+          "name": "第二部分",
+          "item_range": [
+            31,
+            35
+          ],
+          "item_count": 5,
+          "instructions": "选择合适的词语填空。",
+          "example": {
+            "label": "例",
+            "printed": "我想买一条（F）。",
+            "answer": "F"
+          },
+          "banks": [
+            {
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                31,
+                35
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": 31,
+              "type": "选词填空",
+              "stem": "我（ ）明年能去中国学习。",
+              "stem_pinyin": "wǒ míng nián néng qù zhōng guó xué xí",
+              "stem_lines": [
+                "我（ ）明年能去中国学习。"
+              ],
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5biM5pyb",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 32,
+              "type": "选词填空",
+              "stem": "这本书很（ ），我还想再看一次。",
+              "stem_pinyin": "zhè běn shū hěn wǒ hái xiǎng zài kàn yí cì",
+              "stem_lines": [
+                "这本书很（ ），我还想再看一次。"
+              ],
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5pyJ5oSP5oCd",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 33,
+              "type": "选词填空",
+              "stem": "那（ ）医生是我爸爸的朋友。",
+              "stem_pinyin": "nà yī shēng shì wǒ bà ba de péng you",
+              "stem_lines": [
+                "那（ ）医生是我爸爸的朋友。"
+              ],
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5L2N",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 34,
+              "type": "选词填空",
+              "stem": "房间里太热了，请（ ）窗户。",
+              "stem_pinyin": "fáng jiān lǐ tài rè le qǐng chuāng hù",
+              "stem_lines": [
+                "房间里太热了，请（ ）窗户。"
+              ],
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5omT5byA",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 35,
+              "type": "选词填空",
+              "stem": "我每（ ）去两次游泳馆。",
+              "stem_pinyin": "wǒ měi qù liǎng cì yóu yǒng guǎn",
+              "stem_lines": [
+                "我每（ ）去两次游泳馆。"
+              ],
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周",
+                  "pinyin": "zhōu"
+                },
+                {
+                  "letter": "B",
+                  "text": "位",
+                  "pinyin": "wèi"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望",
+                  "pinyin": "xī wàng"
+                },
+                {
+                  "letter": "D",
+                  "text": "有意思",
+                  "pinyin": "yǒu yì si"
+                },
+                {
+                  "letter": "E",
+                  "text": "打开",
+                  "pinyin": "dǎ kāi"
+                },
+                {
+                  "letter": "F",
+                  "text": "裤子",
+                  "pinyin": "kù zi"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5ZGo",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-3",
+          "name": "第三部分",
+          "item_range": [
+            36,
+            45
+          ],
+          "item_count": 10,
+          "instructions": "选择与句子相应的回答。",
+          "example": {
+            "label": "例",
+            "stem": "这张桌子大吗？",
+            "answer": "C"
+          },
+          "banks": [
+            {
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                36,
+                40
+              ]
+            },
+            {
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                41,
+                45
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": 36,
+              "type": "response_bank_choice",
+              "stem": "你在哪里等我？",
+              "stem_pinyin": "nǐ zài nǎ lǐ děng wǒ",
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:5Zyo5a2m5qCh6Zeo5Y+j562J5L2g44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 37,
+              "type": "response_bank_choice",
+              "stem": "你今天为什么没吃早饭？",
+              "stem_pinyin": "nǐ jīn tiān wèi shén me méi chī zǎo fàn",
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:6LW35bqK5aSq5pma5LqG77yM5rKh5pyJ5pe26Ze044CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 38,
+              "type": "response_bank_choice",
+              "stem": "你学汉语多久了？",
+              "stem_pinyin": "nǐ xué hàn yǔ duō jiǔ le",
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5bey57uP5a2m5LqG5Y2K5bm044CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 39,
+              "type": "response_bank_choice",
+              "stem": "谁会做中国菜？",
+              "stem_pinyin": "shéi huì zuò zhōng guó cài",
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5oiR54i454i45Lya77yM5LuW5YGa5b6X5b6I5aW95ZCD44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 40,
+              "type": "response_bank_choice",
+              "stem": "你想去哪儿买东西？",
+              "stem_pinyin": "nǐ xiǎng qù nǎ r mǎi dōng xi",
+              "bank_id": "response_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "去前面的那家商场。",
+                  "pinyin": "qù qián miàn de nà jiā shāng chǎng"
+                },
+                {
+                  "letter": "B",
+                  "text": "我爸爸会，他做得很好吃。",
+                  "pinyin": "wǒ bà ba huì tā zuò de hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "这张桌子很小。",
+                  "pinyin": "zhè zhāng zhuō zi hěn xiǎo"
+                },
+                {
+                  "letter": "D",
+                  "text": "已经学了半年。",
+                  "pinyin": "yǐ jīng xué le bàn nián"
+                },
+                {
+                  "letter": "E",
+                  "text": "起床太晚了，没有时间。",
+                  "pinyin": "qǐ chuáng tài wǎn le méi yǒu shí jiān"
+                },
+                {
+                  "letter": "F",
+                  "text": "在学校门口等你。",
+                  "pinyin": "zài xué xiào mén kǒu děng nǐ"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5Y675YmN6Z2i55qE6YKj5a625ZWG5Zy644CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 41,
+              "type": "response_bank_choice",
+              "stem": "今天的作业多吗？",
+              "stem_pinyin": "jīn tiān de zuò yè duō ma",
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5LiN5aSa77yM5Y+q5pyJ5LqU6YGT6aKY44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 42,
+              "type": "response_bank_choice",
+              "stem": "我能借你的笔用一下吗？",
+              "stem_pinyin": "wǒ néng jiè nǐ de bǐ yòng yí xià ma",
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:57uZ5L2g77yM55So5a6M6L+Y5oiR5bCx5aW944CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 43,
+              "type": "response_bank_choice",
+              "stem": "你奶奶身体怎么样？",
+              "stem_pinyin": "nǐ nǎi nai shēn tǐ zěn me yàng",
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5b6I5aW977yM5aW55q+P5aSp6YO95Ye65Y676LWw6LWw44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 44,
+              "type": "response_bank_choice",
+              "stem": "你看完电影了吗？",
+              "stem_pinyin": "nǐ kàn wán diàn yǐng le ma",
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:55yL5a6M5LqG77yM5b6I5aW955yL44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 45,
+              "type": "response_bank_choice",
+              "stem": "快要下雨了，我们走吧。",
+              "stem_pinyin": "kuài yào xià yǔ le wǒ men zǒu ba",
+              "bank_id": "response_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不多，只有五道题。",
+                  "pinyin": "bù duō zhǐ yǒu wǔ dào tí"
+                },
+                {
+                  "letter": "B",
+                  "text": "她的名字叫小红。",
+                  "pinyin": "tā de míng zi jiào xiǎo hóng"
+                },
+                {
+                  "letter": "C",
+                  "text": "看完了，很好看。",
+                  "pinyin": "kàn wán le hěn hǎo kàn"
+                },
+                {
+                  "letter": "D",
+                  "text": "很好，她每天都出去走走。",
+                  "pinyin": "hěn hǎo tā měi tiān dōu chū qù zǒu zǒu"
+                },
+                {
+                  "letter": "E",
+                  "text": "好，我去拿伞。",
+                  "pinyin": "hǎo wǒ qù ná sǎn"
+                },
+                {
+                  "letter": "F",
+                  "text": "给你，用完还我就好。",
+                  "pinyin": "gěi nǐ yòng wán huán wǒ jiù hǎo"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5aW977yM5oiR5Y675ou/5Lye44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-4",
+          "name": "第四部分",
+          "item_range": [
+            46,
+            50
+          ],
+          "item_count": 5,
+          "instructions": "阅读短文，选择正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "小李明天坐火车去北京。",
+            "stem": "问：小李什么时候去北京？",
+            "options": [
+              {
+                "letter": "A",
+                "text": "今天",
+                "pinyin": "jīn tiān"
+              },
+              {
+                "letter": "B",
+                "text": "明天",
+                "pinyin": "míng tiān"
+              },
+              {
+                "letter": "C",
+                "text": "后天",
+                "pinyin": "hòu tiān"
+              }
+            ],
+            "answer": "B"
+          },
+          "items": [
+            {
+              "number": 46,
+              "type": "reading_mcq",
+              "passage": "小雨想去看电影，但今天的票已经卖完了。她买了明天下午的票。",
+              "passage_lines": [
+                "小雨想去看电影，但今天的票已经卖",
+                "完了。她买了明天下午的票。"
+              ],
+              "passage_pinyin": [
+                "xiǎo yǔ xiǎng qù kàn diàn yǐng dàn jīn tiān de piào yǐ jīng mài",
+                "wán le tā mǎi le míng tiān xià wǔ de piào"
+              ],
+              "stem": "问：小雨什么时候看电影？",
+              "stem_pinyin": "wèn xiǎo yǔ shén me shí hou kàn diàn yǐng",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "今天下午",
+                  "pinyin": "jīn tiān xià wǔ"
+                },
+                {
+                  "letter": "B",
+                  "text": "明天上午",
+                  "pinyin": "míng tiān shàng wǔ"
+                },
+                {
+                  "letter": "C",
+                  "text": "明天下午",
+                  "pinyin": "míng tiān xià wǔ"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 46,
+              "scope": [
+                46,
+                46
+              ]
+            },
+            {
+              "number": 47,
+              "type": "reading_mcq",
+              "passage": "我每天走路上学，大约要十五分钟。下雨的时候，我坐爸爸的车去，只要五分钟。",
+              "passage_lines": [
+                "我每天走路上学，大约要十五分钟。",
+                "下雨的时候，我坐爸爸",
+                "的车去，只要五分钟。"
+              ],
+              "passage_pinyin": [
+                "wǒ měi tiān zǒu lù shàng xué dà yuē yào shí wǔ fēn zhōng",
+                "xià yǔ de shí hou wǒ zuò bà ba",
+                "de chē qù zhǐ yào wǔ fēn zhōng"
+              ],
+              "stem": "问：下雨时，我怎么上学？",
+              "stem_pinyin": "wèn xià yǔ shí wǒ zěn me shàng xué",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "走路",
+                  "pinyin": "zǒu lù"
+                },
+                {
+                  "letter": "B",
+                  "text": "坐爸爸的车",
+                  "pinyin": "zuò bà ba de chē"
+                },
+                {
+                  "letter": "C",
+                  "text": "坐地铁",
+                  "pinyin": "zuò dì tiě"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 47,
+              "scope": [
+                47,
+                47
+              ]
+            },
+            {
+              "number": 48,
+              "type": "reading_mcq",
+              "passage": "这家饭馆不大，但是很干净。老板做的面特别好吃，所以中午来的人很多。",
+              "passage_lines": [
+                "这家饭馆不大，但是很干净。老板做的",
+                "面特别好吃，所以中午来的人很多。"
+              ],
+              "passage_pinyin": [
+                "zhè jiā fàn guǎn bú dà dàn shì hěn gān jìng lǎo bǎn zuò de",
+                "miàn tè bié hǎo chī suǒ yǐ zhōng wǔ lái de rén hěn duō"
+              ],
+              "stem": "问：中午来的人多，是因为什么？",
+              "stem_pinyin": "wèn zhōng wǔ lái de rén duō shì yīn wèi shén me",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "饭馆很大",
+                  "pinyin": "fàn guǎn hěn dà"
+                },
+                {
+                  "letter": "B",
+                  "text": "面很好吃",
+                  "pinyin": "miàn hěn hǎo chī"
+                },
+                {
+                  "letter": "C",
+                  "text": "不用花钱",
+                  "pinyin": "bú yòng huā qián"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 48,
+              "scope": [
+                48,
+                48
+              ]
+            },
+            {
+              "number": 49,
+              "type": "reading_mcq",
+              "passage": "爷爷今年七十二岁，奶奶比爷爷小两岁。他们每天一起运动，身体都很好。",
+              "passage_lines": [
+                "爷爷今年七十二岁，奶奶比爷爷小两",
+                "岁。他们每天一起运动，身体都很好。"
+              ],
+              "passage_pinyin": [
+                "yé ye jīn nián qī shí èr suì nǎi nai bǐ yé ye xiǎo liǎng",
+                "suì tā men měi tiān yì qǐ yùn dòng shēn tǐ dōu hěn hǎo"
+              ],
+              "stem": "问：奶奶今年几岁？",
+              "stem_pinyin": "wèn nǎi nai jīn nián jǐ suì",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "七十二岁",
+                  "pinyin": "qī shí èr suì"
+                },
+                {
+                  "letter": "B",
+                  "text": "七十岁",
+                  "pinyin": "qī shí suì"
+                },
+                {
+                  "letter": "C",
+                  "text": "七十四岁",
+                  "pinyin": "qī shí sì suì"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 49,
+              "scope": [
+                49,
+                49
+              ]
+            },
+            {
+              "number": 50,
+              "type": "reading_mcq",
+              "passage": "小李本来想周六去买东西，可是周六要考试。他决定周日吃完早饭再去商场。",
+              "passage_lines": [
+                "小李本来想周六去买东西，可是周六",
+                "要考试。他决定周日",
+                "吃完早饭再去商场。"
+              ],
+              "passage_pinyin": [
+                "xiǎo lǐ běn lái xiǎng zhōu liù qù mǎi dōng xi kě shì zhōu liù",
+                "yào kǎo shì tā jué dìng zhōu rì",
+                "chī wán zǎo fàn zài qù shāng chǎng"
+              ],
+              "stem": "问：小李最后决定什么时候去商场？",
+              "stem_pinyin": "wèn xiǎo lǐ zuì hòu jué dìng shén me shí hou qù shāng chǎng",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周日早饭后",
+                  "pinyin": "zhōu rì zǎo fàn hòu"
+                },
+                {
+                  "letter": "B",
+                  "text": "周六考试前",
+                  "pinyin": "zhōu liù kǎo shì qián"
+                },
+                {
+                  "letter": "C",
+                  "text": "周六早饭后",
+                  "pinyin": "zhōu liù zǎo fàn hòu"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 50,
+              "scope": [
+                50,
+                50
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "书写",
+      "item_count": 10,
+      "item_range": [
+        51,
+        60
+      ],
+      "time": "10分钟",
+      "section_max_items": 10,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "writing-1",
+          "name": "第一部分",
+          "item_range": [
+            51,
+            55
+          ],
+          "item_count": 5,
+          "instructions": "选择合适的汉字部件，写出完整的汉字。",
+          "example": {
+            "label": "例",
+            "printed": "日 ＋（月）→ 明",
+            "pinyin": "míng",
+            "completed_character": "明"
+          },
+          "items": [
+            {
+              "number": 51,
+              "type": "部件选择写汉字",
+              "stem": "méi",
+              "pinyin": "méi",
+              "given_component": "殳",
+              "layout": "left_right",
+              "missing_position": "left",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "木",
+                  "pinyin": "mù"
+                },
+                {
+                  "letter": "B",
+                  "text": "扌",
+                  "pinyin": "shǒu"
+                },
+                {
+                  "letter": "C",
+                  "text": "氵",
+                  "pinyin": "shuǐ"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5rKh",
+              "completed_character": "b64:5rKh",
+              "answer_mode": "letter_and_character",
+              "pictures": []
+            },
+            {
+              "number": 52,
+              "type": "部件选择写汉字",
+              "stem": "mèi",
+              "pinyin": "mèi",
+              "given_component": "未",
+              "layout": "left_right",
+              "missing_position": "left",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "女",
+                  "pinyin": "nǚ"
+                },
+                {
+                  "letter": "B",
+                  "text": "亻",
+                  "pinyin": "rén"
+                },
+                {
+                  "letter": "C",
+                  "text": "木",
+                  "pinyin": "mù"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5aa5",
+              "completed_character": "b64:5aa5",
+              "answer_mode": "letter_and_character",
+              "pictures": []
+            },
+            {
+              "number": 53,
+              "type": "部件选择写汉字",
+              "stem": "gěi",
+              "pinyin": "gěi",
+              "given_component": "合",
+              "layout": "left_right",
+              "missing_position": "left",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "亻",
+                  "pinyin": "rén"
+                },
+                {
+                  "letter": "B",
+                  "text": "纟",
+                  "pinyin": "sī"
+                },
+                {
+                  "letter": "C",
+                  "text": "目",
+                  "pinyin": "mù"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:57uZ",
+              "completed_character": "b64:57uZ",
+              "answer_mode": "letter_and_character",
+              "pictures": []
+            },
+            {
+              "number": 54,
+              "type": "部件选择写汉字",
+              "stem": "lù",
+              "pinyin": "lù",
+              "given_component": "各",
+              "layout": "left_right",
+              "missing_position": "left",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "亻",
+                  "pinyin": "rén"
+                },
+                {
+                  "letter": "B",
+                  "text": "女",
+                  "pinyin": "nǚ"
+                },
+                {
+                  "letter": "C",
+                  "text": "足",
+                  "pinyin": "zú"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:6Lev",
+              "completed_character": "b64:6Lev",
+              "answer_mode": "letter_and_character",
+              "pictures": []
+            },
+            {
+              "number": 55,
+              "type": "部件选择写汉字",
+              "stem": "qián",
+              "pinyin": "qián",
+              "given_component": "戋",
+              "layout": "left_right",
+              "missing_position": "left",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "亻",
+                  "pinyin": "rén"
+                },
+                {
+                  "letter": "B",
+                  "text": "钅",
+                  "pinyin": "jīn"
+                },
+                {
+                  "letter": "C",
+                  "text": "口",
+                  "pinyin": "kǒu"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:6ZKx",
+              "completed_character": "b64:6ZKx",
+              "answer_mode": "letter_and_character",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "writing-2",
+          "name": "第二部分",
+          "item_range": [
+            56,
+            60
+          ],
+          "item_count": 5,
+          "instructions": "根据拼音写出正确的词语。",
+          "example": {
+            "label": "例",
+            "printed": "学校离我家很近。"
+          },
+          "items": [
+            {
+              "number": 56,
+              "type": "拼音写词语",
+              "stem": "这件工作做了＿＿才做完。",
+              "pinyin": "bàn tiān",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5Y2K5aSp",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5Y2K5aSp"
+              ]
+            },
+            {
+              "number": 57,
+              "type": "拼音写词语",
+              "stem": "我＿＿二十岁。",
+              "pinyin": "jīn nián",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5LuK5bm0",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5LuK5bm0"
+              ]
+            },
+            {
+              "number": 58,
+              "type": "拼音写词语",
+              "stem": "我们准备＿＿去旅游。",
+              "pinyin": "wǔ yuè",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5LqU5pyI",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5LqU5pyI"
+              ]
+            },
+            {
+              "number": 59,
+              "type": "拼音写词语",
+              "stem": "今天是六月＿＿。",
+              "pinyin": "sān rì",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5LiJ5pel",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5LiJ5pel"
+              ]
+            },
+            {
+              "number": 60,
+              "type": "拼音写词语",
+              "stem": "那个＿＿是我爸爸。",
+              "pinyin": "nán rén",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:55S35Lq6",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:55S35Lq6"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers_obfuscation": "b64"
+}

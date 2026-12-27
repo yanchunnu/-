@@ -5,6 +5,7 @@
 
   const LEVEL_NAMES = { 1: "一级", 2: "二级", 3: "三级", 4: "四级", 5: "五级", 6: "六级" };
   const SET_NAMES = ["", "第一套", "第二套", "第三套", "第四套", "第五套", "第六套", "第七套", "第八套", "第九套", "第十套"];
+  const TOTAL_MINUTES = { 1: 40, 2: 60, 3: 83, 4: 80, 5: 110, 6: 125 };
 
   const els = {
     start: document.getElementById("start-screen"),
@@ -16,6 +17,7 @@
     startBtn: document.getElementById("start-btn"),
     phoneBtn: document.getElementById("headphone-btn"),
     startStatus: document.getElementById("start-status"),
+    rulesCount: document.getElementById("rules-count"),
     title: document.getElementById("exam-title"),
     timer: document.getElementById("timer"),
     sectionTimer: document.getElementById("section-timer"),
@@ -64,10 +66,7 @@
     segmentActive: false,
     segmentEnd: null,
     timerId: 0,
-    saveId: 0,
-    recorder: null,
-    chunks: [],
-    recordingFor: 0
+    saveId: 0
   };
 
   function pad(n) { return String(n).padStart(2, "0"); }
@@ -93,32 +92,46 @@
     return bundle ? bundle.section.id : "listening";
   }
 
-  function isAnswered(number) {
-    if (number <= 64) return Boolean(state.answers[number]);
-    return Boolean((state.texts[number] || "").trim());
-  }
-
   function writtenCount() {
-    return 70;
+    return (state.exam && state.exam.item_count) || state.items.length || 0;
   }
 
   function writtenSections() {
-    return (state.exam.sections || []).filter(function (section) { return section.id !== "speaking"; });
+    return ((state.exam && state.exam.sections) || []).filter(function (section) { return section.id !== "speaking"; });
+  }
+
+  function sectionById(id) {
+    return writtenSections().find(function (section) { return section.id === id; }) || null;
+  }
+
+  function firstNumber(sectionId) {
+    const section = sectionById(sectionId);
+    if (section && section.item_range) return section.item_range[0];
+    const found = state.items.find(function (bundle) { return bundle.section.id === sectionId; });
+    return found ? found.item.number : 1;
+  }
+
+  function isOpenWriting(item) {
+    return Score.isOpenWriting(item);
+  }
+
+  function isAnswered(number) {
+    const bundle = itemBundle(number);
+    if (!bundle) return false;
+    const item = bundle.item;
+    if (item.answer_mode === "letter_and_character") {
+      return Boolean(state.answers[number]) && Boolean((state.texts[number] || "").trim());
+    }
+    if (item.answer_mode === "text_input" || isOpenWriting(item)) {
+      return Boolean((state.texts[number] || "").trim());
+    }
+    return Boolean(state.answers[number]);
   }
 
   function sectionLocked(sectionId) {
     if (state.practice) return false;
     if (sectionId === "listening") return false;
     return !state.listeningDone;
-  }
-
-  function canOpen(number) {
-    const sid = sectionOf(number);
-    if (state.practice) return true;
-    if (sectionLocked(sid)) return false;
-    if (sid === "listening" && state.listeningDone) return true;
-    if (sid === "listening" && !state.practice) return true;
-    return sid === state.sectionId || state.practice;
   }
 
   function persist() {
@@ -148,8 +161,8 @@
     state.texts = saved.texts || {};
     state.current = saved.current || 1;
     state.listeningDone = Boolean(saved.listeningDone);
-    state.sectionId = saved.sectionId === "speaking" ? "writing" : (saved.sectionId || "listening");
-    if (state.current > 70) state.current = 70;
+    state.sectionId = saved.sectionId === "speaking" ? (sectionById("writing") ? "writing" : "reading") : (saved.sectionId || "listening");
+    if (state.current > writtenCount()) state.current = writtenCount();
     state.sectionLeft = saved.sectionLeft || defaultSectionTimes();
     state.totalLeft = saved.totalLeft || totalSeconds();
     state.audioPhase = saved.audioPhase || "";
@@ -168,6 +181,9 @@
   }
 
   function totalSeconds() {
+    const printed = Data.parseMinutes(state.exam && state.exam.structure_page && state.exam.structure_page.total_time, 0);
+    if (printed) return printed;
+    if (TOTAL_MINUTES[state.level]) return TOTAL_MINUTES[state.level] * 60;
     const times = defaultSectionTimes();
     return Object.keys(times).reduce(function (sum, key) { return sum + times[key]; }, 0);
   }
@@ -178,6 +194,23 @@
 
   function trackByFilePart(part) {
     return tracks().find(function (t) { return t.file && t.file.indexOf("-part" + part + ".mp3") !== -1; }) || null;
+  }
+
+  function listeningPartNumbers() {
+    const section = sectionById("listening");
+    const nums = [];
+    ((section && section.parts) || []).forEach(function (part) {
+      const n = Number(String(part.audio_track || "").replace("part", ""));
+      if (n && nums.indexOf(n) === -1) nums.push(n);
+    });
+    return nums;
+  }
+
+  function firstListeningNumber(partNumber) {
+    const found = state.items.find(function (bundle) {
+      return bundle.section.id === "listening" && bundle.item.audio && bundle.item.audio.part_track === ("part" + partNumber);
+    });
+    return found ? found.item.number : firstNumber("listening");
   }
 
   function showStart() {
@@ -212,9 +245,22 @@
         opt.textContent = e.set_name || SET_NAMES[e.set] || ("第" + e.set + "套");
         els.set.appendChild(opt);
       });
+      updateRules();
     }
     els.level.onchange = fillSets;
+    els.set.onchange = updateRules;
     fillSets();
+  }
+
+  function updateRules() {
+    if (!els.rulesCount) return;
+    const lv = Number(els.level.value);
+    const entry = ((state.catalog && state.catalog.exams) || []).find(function (row) {
+      return Number(row.level) === lv && Number(row.set) === Number(els.set.value);
+    });
+    const count = (entry && (entry.written_item_count || entry.item_count)) || "";
+    const hasWriting = lv !== 1;
+    els.rulesCount.textContent = "本试卷为笔试，共" + count + "题，不含口试。" + (hasWriting ? "" : "本级没有书写部分。");
   }
 
   function renderNav() {
@@ -242,10 +288,7 @@
             btn.type = "button";
             btn.className = "nav-item" + (item.scope.indexOf(state.current) !== -1 || (state.current >= item.scope[0] && state.current <= item.scope[1]) ? " current" : "");
             if (sectionLocked(section.id)) btn.classList.add("locked");
-            const answered = item.scope.every(function (n) {
-              const it = itemBundle(n);
-              return it && isAnswered(n);
-            });
+            const answered = item.scope.every(function (n) { return isAnswered(n); });
             if (answered) btn.classList.add("answered");
             btn.innerHTML = "<span>" + item.scope[0] + "-" + item.scope[1] + "</span><span class='dot" + (answered ? " on" : "") + "'></span>";
             btn.onclick = function () { goTo(item.scope[0]); };
@@ -292,9 +335,19 @@
   }
 
   function escapeHtml(text) {
-    return String(text).replace(/[&<>"']/g, function (ch) {
+    return String(text == null ? "" : text).replace(/[&<>"']/g, function (ch) {
       return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch];
     });
+  }
+
+  function pinyinHtml(pinyin) {
+    if (!pinyin) return "";
+    const lines = Array.isArray(pinyin) ? pinyin : [pinyin];
+    return "<div class='pinyin'>" + lines.map(escapeHtml).join("<br>") + "</div>";
+  }
+
+  function imageSrc(rel) {
+    return Data.imageUrl(state.entry, rel);
   }
 
   function currentExample(bundle) {
@@ -307,7 +360,10 @@
     }
     if (part.example && bundle.item.number === part.item_range[0]) return part.example;
     if (part.banks) {
-      const bank = part.banks.find(function (b) { return b.bank_id === bundle.item.bank_id; });
+      const bank = part.banks.find(function (b) {
+        if (b.bank_id && bundle.item.bank_id) return b.bank_id === bundle.item.bank_id;
+        return b.item_range && bundle.item.number >= b.item_range[0] && bundle.item.number <= b.item_range[1];
+      });
       if (bank && bank.example && bundle.item.number === bank.item_range[0]) return bank.example;
     }
     return null;
@@ -320,15 +376,30 @@
     if (example.passage) html += "<p>" + escapeHtml(example.passage) + "</p>";
     if (example.printed) html += "<p>" + escapeHtml(example.printed) + "</p>";
     if (example.printed_lines) html += "<p>" + example.printed_lines.map(escapeHtml).join("<br>") + "</p>";
+    if (example.lines) html += "<p>" + example.lines.map(escapeHtml).join("<br>") + "</p>";
+    if (example.stem_pinyin) html += pinyinHtml(example.stem_pinyin);
     if (example.stem) html += "<p>" + escapeHtml(example.stem) + "</p>";
+    if (example.pinyin) html += pinyinHtml(example.pinyin);
     if (example.hint) html += "<p>提示词：<span class='hint-word'>" + escapeHtml(example.hint) + "</span></p>";
     if (example.pictures) {
       example.pictures.forEach(function (pic) {
-        html += "<img class='picture' src='" + escapeHtml(Data.imageUrl(state.entry, pic)) + "' alt='例题图片'>";
+        html += "<img class='picture' src='" + escapeHtml(imageSrc(pic)) + "' alt='例题图片'>";
+      });
+    }
+    if (example.paragraphs) {
+      example.paragraphs.forEach(function (para) {
+        html += "<p>" + escapeHtml(para.letter || "") + " " + escapeHtml(para.text || para) + "</p>";
       });
     }
     if (example.options) {
-      html += "<p>" + example.options.map(function (op) { return op.letter + " " + escapeHtml(op.text); }).join("　") + "</p>";
+      html += "<div class='example-options'>";
+      example.options.forEach(function (op) {
+        html += "<div>" + escapeHtml(op.letter) + " ";
+        if (op.image) html += "<img class='picture picture-sm' src='" + escapeHtml(imageSrc(op.image)) + "' alt='" + escapeHtml(op.letter) + "'>";
+        if (op.pinyin) html += pinyinHtml(op.pinyin);
+        html += escapeHtml(op.text || "") + "</div>";
+      });
+      html += "</div>";
     }
     if (example.questions) {
       example.questions.forEach(function (q) {
@@ -336,20 +407,31 @@
       });
     }
     if (example.prompt) html += "<p>" + escapeHtml(example.prompt) + "</p>";
-    if (example.answer) html += "<p>例题答案：" + escapeHtml(example.answer) + (example.answer_text ? " " + escapeHtml(example.answer_text) : "") + "</p>";
+    if (example.answer) html += "<p>例题答案：" + escapeHtml(example.answer) + (example.answer_text ? " " + escapeHtml(example.answer_text) : "") + (example.completed_character ? " " + escapeHtml(example.completed_character) : "") + "</p>";
+    if (example.correct_order) html += "<p>例题顺序：" + escapeHtml(example.correct_order.join ? example.correct_order.join("") : example.correct_order) + "</p>";
     if (example.model_answer) html += "<p>参考：" + escapeHtml(example.model_answer) + "</p>";
     html += "</div>";
     return html;
   }
 
+  function optionInner(op) {
+    let html = "<span class='letter'>" + escapeHtml(op.letter) + "</span><span class='option-body'>";
+    if (op.pinyin) html += pinyinHtml(op.pinyin);
+    if (op.image) html += "<img class='picture option-picture' src='" + escapeHtml(imageSrc(op.image)) + "' alt='选项" + escapeHtml(op.letter) + "'>";
+    if (op.text) html += "<span>" + escapeHtml(op.text) + "</span>";
+    html += "</span>";
+    return html;
+  }
+
   function renderOptions(item) {
     const wrap = document.createElement("div");
-    wrap.className = "options";
+    const pictureOnly = (item.options || []).some(function (op) { return op.image; }) && (item.options || []).every(function (op) { return !op.text; });
+    wrap.className = "options" + (pictureOnly ? " picture-options" : "");
     (item.options || []).forEach(function (op) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "option" + (state.answers[item.number] === op.letter ? " selected" : "");
-      btn.innerHTML = "<span class='letter'>" + op.letter + "</span><span>" + escapeHtml(op.text) + "</span>";
+      btn.innerHTML = optionInner(op);
       btn.onclick = function () {
         state.answers[item.number] = op.letter;
         persist();
@@ -362,73 +444,161 @@
 
   function bankFor(item) {
     const part = itemBundle(item.number).part;
-    return (part.banks || []).find(function (b) { return b.bank_id === item.bank_id; });
+    return (part.banks || []).find(function (b) {
+      if (item.bank_id) return b.bank_id === item.bank_id;
+      return b.item_range && item.number >= b.item_range[0] && item.number <= b.item_range[1];
+    }) || null;
+  }
+
+  function itemsInRange(range) {
+    return state.items.filter(function (b) { return b.item.number >= range[0] && b.item.number <= range[1]; });
   }
 
   function usedLetters(bank) {
     const used = {};
-    const partItems = state.items.filter(function (b) { return b.item.bank_id === bank.bank_id; });
-    partItems.forEach(function (b) {
+    const range = bank.item_range || [0, 0];
+    itemsInRange(range).forEach(function (b) {
       const letter = state.answers[b.item.number];
       if (letter) used[letter] = b.item.number;
     });
     return used;
   }
 
-  function chooseBankLetter(item, letter) {
-    const bank = bankFor(item);
-    const used = usedLetters(bank);
-    if (used[letter] && used[letter] !== item.number) {
-      delete state.answers[used[letter]];
+  function chooseBankLetter(item, letter, exclusive) {
+    const bank = bankFor(item) || { item_range: [item.number, item.number] };
+    if (exclusive !== false) {
+      const used = usedLetters(bank);
+      if (used[letter] && used[letter] !== item.number) delete state.answers[used[letter]];
     }
     state.answers[item.number] = letter;
     persist();
     renderAll();
   }
 
-  function renderWordBank(bundle) {
+  function blankMarkers(item) {
+    const markers = [];
+    if (item.blank) markers.push(item.blank);
+    markers.push("（ ）", "（）", "（　　）", "（  ）", "＿＿", "___" + item.number + "___", "__" + item.number + "__", "（" + item.number + "）____________", "（" + item.number + "）");
+    return markers;
+  }
+
+  function fillBlankHtml(text, item, replacement) {
+    let html = escapeHtml(text || "");
+    const markers = blankMarkers(item);
+    for (let i = 0; i < markers.length; i += 1) {
+      const raw = markers[i];
+      const escaped = escapeHtml(raw);
+      if (html.indexOf(escaped) !== -1) {
+        return html.replace(escaped, "<span class='blank-slot'>" + replacement + "</span>");
+      }
+    }
+    return html;
+  }
+
+  function chosenBankText(bank, letter) {
+    if (!letter || !bank) return "";
+    const op = (bank.options || []).find(function (row) { return row.letter === letter; });
+    return op ? (op.text || letter) : letter;
+  }
+
+  function renderBankButtons(bank, item, picture) {
+    const used = usedLetters(bank);
+    const bankEl = document.createElement("div");
+    bankEl.className = picture ? "bank picture-bank" : "bank";
+    (bank.options || []).forEach(function (op) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      if (picture || op.image) {
+        btn.className = "picture-choice";
+        btn.innerHTML = "<strong>" + escapeHtml(op.letter) + "</strong>" + (op.image ? "<img class='picture' src='" + escapeHtml(imageSrc(op.image)) + "' alt='选项" + escapeHtml(op.letter) + "'>" : "");
+      } else {
+        btn.innerHTML = "<strong>" + escapeHtml(op.letter) + "</strong> " + (op.pinyin ? "<span class='pinyin'>" + escapeHtml(op.pinyin) + "</span> " : "") + escapeHtml(op.text || "");
+      }
+      if (used[op.letter]) btn.classList.add("used");
+      if (state.answers[item.number] === op.letter) btn.classList.add("selected");
+      btn.onclick = function () { chooseBankLetter(item, op.letter, true); };
+      bankEl.appendChild(btn);
+    });
+    return bankEl;
+  }
+
+  function renderSharedBank(bundle, picture) {
     const item = bundle.item;
     const bank = bankFor(item);
     const box = document.createElement("div");
-    const used = usedLetters(bank);
-    const bankEl = document.createElement("div");
-    bankEl.className = "bank";
-    bank.options.forEach(function (op) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.textContent = op.letter + " " + op.text;
-      if (used[op.letter]) btn.classList.add("used");
-      if (state.answers[item.number] === op.letter) btn.classList.add("selected");
-      btn.onclick = function () { chooseBankLetter(item, op.letter); };
-      bankEl.appendChild(btn);
-    });
-    box.appendChild(bankEl);
-    state.items.filter(function (b) { return b.item.bank_id === bank.bank_id; }).forEach(function (b) {
+    if (!bank) {
+      box.appendChild(renderOptions(item));
+      return box;
+    }
+    if (bank.pictures) {
+      bank.pictures.forEach(function (pic) {
+        const img = document.createElement("img");
+        img.className = "picture";
+        img.src = imageSrc(pic);
+        img.alt = "题组图片";
+        box.appendChild(img);
+      });
+    }
+    if (bundle.section.id !== "listening" || item.stem_printed) {
+      if (item.stem_pinyin) box.insertAdjacentHTML("beforeend", pinyinHtml(item.stem_pinyin));
+      if (item.stem) {
+        const stem = document.createElement("p");
+        stem.className = "printed-stem";
+        stem.textContent = item.stem;
+        box.appendChild(stem);
+      }
+    }
+    box.appendChild(renderBankButtons(bank, item, picture));
+    itemsInRange(bank.item_range).forEach(function (b) {
       const row = document.createElement("div");
       row.className = "fill-item" + (b.item.number === item.number ? " current" : "");
       const chosen = state.answers[b.item.number];
-      const word = chosen ? ((bank.options.find(function (op) { return op.letter === chosen; }) || {}).text || chosen) : "";
-      const stem = (b.item.stem || "").replace("（ ）", "<span class='blank-slot'>" + (word ? escapeHtml(word) : "　　") + "</span>");
-      row.innerHTML = "<strong>" + b.item.number + ".</strong> " + stem;
+      const word = chosen ? chosenBankText(bank, chosen) : "";
+      const showStem = bundle.section.id !== "listening" || b.item.stem_printed;
+      let stemHtml = "";
+      if (showStem) {
+        stemHtml = fillBlankHtml(b.item.stem || "", b.item, word ? escapeHtml(word) : "　　");
+        if ((b.item.stem || "").indexOf("（") === -1 && (b.item.stem || "").indexOf("_") === -1 && (b.item.stem || "").indexOf("＿") === -1) {
+          stemHtml = escapeHtml(b.item.stem || "") + " <span class='blank-slot'>" + (chosen ? escapeHtml(chosen + (word && word !== chosen ? " " + word : "")) : "　　") + "</span>";
+        }
+      } else {
+        stemHtml = "听录音后选择。<span class='blank-slot'>" + (chosen ? escapeHtml(chosen) : "　　") + "</span>";
+      }
+      row.innerHTML = (showStem && b.item.stem_pinyin ? pinyinHtml(b.item.stem_pinyin) : "") + "<strong>" + b.item.number + ".</strong> " + stemHtml;
       row.onclick = function () { goTo(b.item.number); };
       box.appendChild(row);
     });
     return box;
   }
 
+  function renderWordBank(bundle) {
+    return renderSharedBank(bundle, false);
+  }
+
   function renderSentenceBank(bundle) {
     const item = bundle.item;
     const bank = bankFor(item);
     const box = document.createElement("div");
+    if (!bank) return box;
     const used = usedLetters(bank);
-    let passage = bank.passage;
-    bank.item_range && null;
-    (state.items.filter(function (b) { return b.item.bank_id === bank.bank_id; })).forEach(function (b) {
+    let passage = escapeHtml(bank.passage || item.passage || "");
+    itemsInRange(bank.item_range).forEach(function (b) {
       const chosen = state.answers[b.item.number];
-      const text = chosen ? ((bank.options.find(function (op) { return op.letter === chosen; }) || {}).text || chosen) : "____________";
+      const text = chosen ? (chosenBankText(bank, chosen) || chosen) : "____________";
       const marker = "（" + b.item.number + "）____________";
-      passage = passage.replace(marker, "（" + b.item.number + "）<span class='blank-slot'>" + escapeHtml(text) + "</span>");
+      if (passage.indexOf(marker) !== -1) {
+        passage = passage.replace(marker, "（" + b.item.number + "）<span class='blank-slot'>" + escapeHtml(text) + "</span>");
+      }
     });
+    if (bank.pictures) {
+      bank.pictures.forEach(function (pic) {
+        const img = document.createElement("img");
+        img.className = "picture";
+        img.src = imageSrc(pic);
+        img.alt = "阅读图片";
+        box.appendChild(img);
+      });
+    }
     const p = document.createElement("div");
     p.className = "passage";
     p.innerHTML = passage;
@@ -441,28 +611,123 @@
       btn.textContent = op.letter + " " + op.text;
       if (used[op.letter]) btn.classList.add("used");
       if (state.answers[item.number] === op.letter) btn.classList.add("selected");
-      btn.onclick = function () { chooseBankLetter(item, op.letter); };
+      btn.onclick = function () { chooseBankLetter(item, op.letter, true); };
       bankEl.appendChild(btn);
     });
     box.appendChild(bankEl);
     const hint = document.createElement("p");
     hint.className = "status-line";
-    hint.textContent = "请为第" + item.number + "空选择句子。每个选项只能用一次。";
+    hint.textContent = bank.distractor ? ("请为第" + item.number + "空选择句子。有一个选项是多余的。") : ("请为第" + item.number + "空选择句子。每个选项只能用一次。");
     box.appendChild(hint);
+    return box;
+  }
+
+  function renderCloze(bundle) {
+    const item = bundle.item;
+    const bank = bankFor(item);
+    const box = document.createElement("div");
+    const range = (bank && bank.item_range) || item.scope || [item.number, item.number];
+    let passage = escapeHtml((bank && bank.passage) || item.passage || "");
+    itemsInRange(range).forEach(function (b) {
+      const chosen = state.answers[b.item.number];
+      const op = chosen ? ((b.item.options || []).find(function (row) { return row.letter === chosen; }) || {}) : {};
+      const text = chosen ? (op.text || chosen) : "____";
+      ["___" + b.item.number + "___", "__" + b.item.number + "__", "（" + b.item.number + "）"].forEach(function (marker) {
+        if (passage.indexOf(marker) !== -1) {
+          passage = passage.split(marker).join("<span class='blank-slot'>" + escapeHtml(text) + "</span>");
+        }
+      });
+    });
+    const p = document.createElement("div");
+    p.className = "passage";
+    p.innerHTML = passage;
+    box.appendChild(p);
+    const stem = document.createElement("p");
+    stem.innerHTML = "<strong>第" + item.number + "空</strong>";
+    box.appendChild(stem);
+    box.appendChild(renderOptions(item));
+    return box;
+  }
+
+  function orderBlock(item) {
+    const part = itemBundle(item.number).part;
+    return (part.blocks || []).find(function (b) {
+      return item.number >= b.item_range[0] && item.number <= b.item_range[1];
+    }) || null;
+  }
+
+  function renderOrder(bundle) {
+    const item = bundle.item;
+    const block = orderBlock(item);
+    const box = document.createElement("div");
+    const paragraphs = (block && block.paragraphs) || [];
+    paragraphs.forEach(function (para) {
+      const row = document.createElement("div");
+      row.className = "fill-item";
+      const letter = para.letter || "";
+      const text = para.text || para;
+      row.innerHTML = "<strong>" + escapeHtml(letter) + "</strong> " + escapeHtml(text);
+      box.appendChild(row);
+    });
+    const used = {};
+    const range = (block && block.item_range) || [item.number, item.number];
+    itemsInRange(range).forEach(function (b) {
+      if (state.answers[b.item.number]) used[state.answers[b.item.number]] = b.item.number;
+    });
+    const bankEl = document.createElement("div");
+    bankEl.className = "bank";
+    (item.options || []).forEach(function (op) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = op.letter;
+      if (used[op.letter]) btn.classList.add("used");
+      if (state.answers[item.number] === op.letter) btn.classList.add("selected");
+      btn.onclick = function () {
+        if (used[op.letter] && used[op.letter] !== item.number) delete state.answers[used[op.letter]];
+        state.answers[item.number] = op.letter;
+        persist();
+        renderAll();
+      };
+      bankEl.appendChild(btn);
+    });
+    box.appendChild(bankEl);
+    itemsInRange(range).forEach(function (b) {
+      const row = document.createElement("div");
+      row.className = "fill-item" + (b.item.number === item.number ? " current" : "");
+      const chosen = state.answers[b.item.number] || "　";
+      row.innerHTML = "<strong>第" + (b.item.position || "") + "段（第" + b.item.number + "题）</strong> <span class='blank-slot'>" + escapeHtml(chosen) + "</span>";
+      row.onclick = function () { goTo(b.item.number); };
+      box.appendChild(row);
+    });
     return box;
   }
 
   function renderReadingMcq(bundle) {
     const item = bundle.item;
     const box = document.createElement("div");
+    if (item.pictures && item.pictures.length) {
+      item.pictures.forEach(function (pic) {
+        const img = document.createElement("img");
+        img.className = "picture";
+        img.src = imageSrc(pic);
+        img.alt = "第" + item.number + "题图片";
+        box.appendChild(img);
+      });
+    }
+    if (item.passage_title) {
+      const title = document.createElement("h3");
+      title.className = "passage-title";
+      title.textContent = item.passage_title;
+      box.appendChild(title);
+    }
     if (item.passage) {
       const p = document.createElement("div");
       p.className = "passage";
-      p.textContent = item.passage;
+      p.innerHTML = (item.passage_pinyin ? pinyinHtml(item.passage_pinyin) : "") + escapeHtml(item.passage);
       box.appendChild(p);
     }
     const stem = document.createElement("p");
-    stem.innerHTML = "<strong>" + escapeHtml(item.stem_printed_marker || "") + " " + escapeHtml(item.stem) + "</strong>";
+    stem.innerHTML = (item.stem_pinyin ? pinyinHtml(item.stem_pinyin) : "") + "<strong>" + escapeHtml(item.stem_printed_marker || "") + " " + escapeHtml(item.stem) + "</strong>";
     box.appendChild(stem);
     box.appendChild(renderOptions(item));
     return box;
@@ -472,39 +737,114 @@
     return Array.from(String(text || "").replace(/\s/g, "")).length;
   }
 
+  function isEssayItem(item) {
+    return Boolean(item.min_chars) || item.type === "写短文" || item.type === "看图写作" || item.type === "话题作文" || item.type === "应用文写作";
+  }
+
+  function renderComponentWriting(bundle) {
+    const item = bundle.item;
+    const box = document.createElement("div");
+    if (item.pinyin) box.insertAdjacentHTML("beforeend", pinyinHtml(item.pinyin));
+    const layout = document.createElement("div");
+    layout.className = "component-layout " + (item.layout || "left_right");
+    const given = document.createElement("div");
+    given.className = "component-cell given";
+    given.textContent = item.given_component || "";
+    const missing = document.createElement("div");
+    missing.className = "component-cell missing";
+    const chosen = (item.options || []).find(function (op) { return op.letter === state.answers[item.number]; });
+    missing.textContent = chosen ? chosen.text : "？";
+    if (item.missing_position === "left" || item.missing_position === "top") {
+      layout.appendChild(missing);
+      layout.appendChild(given);
+    } else {
+      layout.appendChild(given);
+      layout.appendChild(missing);
+    }
+    box.appendChild(layout);
+    box.appendChild(renderOptions(item));
+    const label = document.createElement("p");
+    label.textContent = "请写出完整的汉字：";
+    box.appendChild(label);
+    const input = document.createElement("input");
+    input.className = "text-input";
+    input.type = "text";
+    input.lang = "zh-CN";
+    input.autocomplete = "off";
+    input.maxLength = 4;
+    input.placeholder = "写出完整汉字";
+    input.value = state.texts[item.number] || "";
+    input.addEventListener("input", function () {
+      state.texts[item.number] = input.value;
+      persist();
+      renderNav();
+    });
+    box.appendChild(input);
+    return box;
+  }
+
+  function renderPinyinWord(bundle) {
+    const item = bundle.item;
+    const box = document.createElement("div");
+    if (item.pinyin) box.insertAdjacentHTML("beforeend", pinyinHtml(item.pinyin));
+    const stem = document.createElement("p");
+    stem.className = "passage";
+    stem.textContent = item.stem || "";
+    box.appendChild(stem);
+    const input = document.createElement("input");
+    input.className = "text-input";
+    input.type = "text";
+    input.lang = "zh-CN";
+    input.autocomplete = "off";
+    input.placeholder = "请根据拼音写出汉字";
+    input.value = state.texts[item.number] || "";
+    input.addEventListener("input", function () {
+      state.texts[item.number] = input.value;
+      persist();
+      renderNav();
+    });
+    box.appendChild(input);
+    return box;
+  }
+
   function renderWriting(bundle) {
     const item = bundle.item;
     const box = document.createElement("div");
     if (item.pictures && item.pictures[0]) {
-      const img = document.createElement("img");
-      img.className = "picture";
-      img.src = Data.imageUrl(state.entry, item.pictures[0]);
-      img.alt = "第" + item.number + "题图片";
-      box.appendChild(img);
+      item.pictures.forEach(function (pic) {
+        const img = document.createElement("img");
+        img.className = "picture";
+        img.src = imageSrc(pic);
+        img.alt = "第" + item.number + "题图片";
+        box.appendChild(img);
+      });
     }
     if (item.hint) {
       const hint = document.createElement("p");
       hint.innerHTML = "提示词：<span class='hint-word'>" + escapeHtml(item.hint) + "</span>";
       box.appendChild(hint);
     }
-    if (item.number === 70) {
+    if (item.printed_task || item.prompt || item.stem) {
       const prompt = document.createElement("p");
-      prompt.textContent = item.prompt || item.stem;
+      prompt.textContent = item.prompt || item.printed_task || item.stem;
       box.appendChild(prompt);
+    }
+    if (isEssayItem(item)) {
       const area = document.createElement("textarea");
       area.className = "essay";
       area.lang = "zh-CN";
-      area.value = state.texts[70] || "";
-      area.placeholder = "请在此输入短文";
+      area.value = state.texts[item.number] || "";
+      area.placeholder = "请在此输入作文";
       const counter = document.createElement("div");
       counter.className = "counter";
+      const minChars = item.min_chars || 80;
       function refresh() {
         const n = countChars(area.value);
-        counter.textContent = "已写 " + n + " 字（不少于 " + (item.min_chars || 80) + " 字）";
-        counter.classList.toggle("short", n < (item.min_chars || 80));
+        counter.textContent = "已写 " + n + " 字（不少于 " + minChars + " 字）";
+        counter.classList.toggle("short", n < minChars);
       }
       area.addEventListener("input", function () {
-        state.texts[70] = area.value;
+        state.texts[item.number] = area.value;
         refresh();
         persist();
         renderNav();
@@ -526,6 +866,18 @@
         renderNav();
       });
       box.appendChild(input);
+    }
+    return box;
+  }
+
+  function renderPrintedStem(item) {
+    const box = document.createElement("div");
+    if (item.stem_pinyin) box.insertAdjacentHTML("beforeend", pinyinHtml(item.stem_pinyin));
+    if (item.stem) {
+      const p = document.createElement("p");
+      p.className = "printed-stem";
+      p.textContent = item.stem;
+      box.appendChild(p);
     }
     return box;
   }
@@ -574,14 +926,28 @@
     num.textContent = String(item.number);
     els.question.appendChild(num);
 
-    if (item.type === "dialogue_mcq" || item.type === "passage_mcq") {
+    const showStem = section.id !== "listening" || item.stem_printed;
+    if (showStem && item.type !== "reading_mcq" && item.type !== "部件选择写汉字" && item.type !== "拼音写词语" && item.type !== "拼音写汉字" && !isOpenWriting(item) && item.type !== "选词填空" && item.type !== "选句填空" && item.type !== "段落排序" && item.type !== "picture_bank_choice" && item.type !== "response_bank_choice" && item.type !== "句子匹配") {
+      els.question.appendChild(renderPrintedStem(item));
+    }
+
+    if (item.type === "picture_choice" || item.type === "dialogue_mcq" || item.type === "passage_mcq" || item.type === "question_response_mcq" || item.type === "sentence_question_mcq") {
       els.question.appendChild(renderOptions(item));
-    } else if (item.type === "选词填空") {
-      els.question.appendChild(renderWordBank(bundle));
+    } else if (item.type === "picture_bank_choice") {
+      els.question.appendChild(renderSharedBank(bundle, true));
+    } else if (item.type === "response_bank_choice" || item.type === "句子匹配" || item.type === "选词填空") {
+      if (item.type === "选词填空" && !item.bank_id) els.question.appendChild(renderCloze(bundle));
+      else els.question.appendChild(renderWordBank(bundle));
     } else if (item.type === "reading_mcq") {
       els.question.appendChild(renderReadingMcq(bundle));
     } else if (item.type === "选句填空") {
       els.question.appendChild(renderSentenceBank(bundle));
+    } else if (item.type === "段落排序") {
+      els.question.appendChild(renderOrder(bundle));
+    } else if (item.type === "部件选择写汉字") {
+      els.question.appendChild(renderComponentWriting(bundle));
+    } else if (item.type === "拼音写词语" || item.type === "拼音写汉字") {
+      els.question.appendChild(renderPinyinWord(bundle));
     } else {
       els.question.appendChild(renderWriting(bundle));
     }
@@ -601,7 +967,8 @@
     els.timer.textContent = "剩余 " + formatTime(state.totalLeft);
     els.timer.classList.toggle("warn", state.totalLeft <= 300);
     const left = state.sectionLeft[state.sectionId] || 0;
-    els.sectionTimer.textContent = (state.exam.sections.find(function (s) { return s.id === state.sectionId; }) || {}).name + " " + formatTime(left);
+    const section = sectionById(state.sectionId);
+    els.sectionTimer.textContent = ((section && section.name) || "") + " " + formatTime(left);
   }
 
   function renderAll() {
@@ -616,7 +983,7 @@
     number = Math.max(1, Math.min(writtenCount(), number));
     const sid = sectionOf(number);
     if (!state.practice && sectionLocked(sid)) {
-      alert("听力结束后才能进入阅读和书写部分。");
+      alert(sectionById("writing") ? "听力结束后才能进入阅读和书写部分。" : "听力结束后才能进入阅读部分。");
       return;
     }
     if (!state.practice && sid !== state.sectionId) {
@@ -669,7 +1036,7 @@
     state.submitted = true;
     audio.pause();
     stopTimer();
-    const grade = Score.gradeObjective(state.exam, state.answers);
+    const grade = Score.gradeObjective(state.exam, state.answers, state.texts);
     const result = {
       name: state.name,
       practice: state.practice,
@@ -711,15 +1078,16 @@
     if (state.sectionId === "listening") {
       finishListening();
     } else if (state.sectionId === "reading") {
-      enterSection("writing", 65);
+      if (sectionById("writing")) enterSection("writing", firstNumber("writing"));
+      else submitExam(true);
     } else {
       submitExam(true);
     }
   }
 
-  function enterSection(sectionId, firstNumber) {
+  function enterSection(sectionId, first) {
     state.sectionId = sectionId;
-    state.current = firstNumber;
+    state.current = first;
     persist();
     renderAll();
   }
@@ -729,7 +1097,7 @@
     state.listeningDone = true;
     state.audioPhase = "listening-done";
     audio.pause();
-    enterSection("reading", 33);
+    enterSection("reading", firstNumber("reading"));
   }
 
   function cueQuestionForTime(part, time) {
@@ -771,7 +1139,8 @@
 
   function startListeningAudio(resume) {
     state.audioPhase = "listening";
-    const part = state.listenPart || 1;
+    const parts = listeningPartNumbers();
+    const part = state.listenPart || parts[0] || 1;
     const track = trackByFilePart(part);
     playTrack(track, resume ? state.lastAudioTime : 0);
   }
@@ -887,11 +1256,13 @@
 
   audio.addEventListener("ended", function () {
     if (state.audioPhase === "listening") {
-      if (state.listenPart === 1) {
-        state.listenPart = 2;
-        state.current = 15;
+      const parts = listeningPartNumbers();
+      const idx = parts.indexOf(state.listenPart);
+      if (idx >= 0 && idx + 1 < parts.length) {
+        state.listenPart = parts[idx + 1];
+        state.current = firstListeningNumber(state.listenPart);
         persist();
-        playTrack(trackByFilePart(2), 0);
+        playTrack(trackByFilePart(state.listenPart), 0);
         renderAll();
       } else {
         finishListening();
@@ -911,7 +1282,11 @@
       gain.connect(ctx.destination);
       osc.start();
       setTimeout(function () { osc.stop(); ctx.close(); }, 700);
-      const sample = new Audio("hsk4-set01-part1.mp3");
+      const packed = await Data.loadExam(Number(els.level.value), Number(els.set.value), state.catalog);
+      const track = ((packed.exam.audio && packed.exam.audio.tracks) || []).find(function (t) {
+        return t.file && t.file.indexOf("-part1.mp3") !== -1;
+      });
+      const sample = new Audio(Data.audioSrc(track) || "hsk4-set01-part1.mp3");
       sample.currentTime = 0;
       await sample.play();
       setTimeout(function () { sample.pause(); }, 3500);
@@ -921,18 +1296,22 @@
     }
   }
 
+  function loadExamState(packed) {
+    state.packed = packed;
+    state.exam = packed.exam;
+    state.entry = packed.entry;
+    state.items = Data.flattenItems(state.exam).filter(function (b) { return b.section.id !== "speaking"; });
+    state.byNumber = {};
+    state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
+  }
+
   async function beginExam(fromRestore) {
     state.level = Number(els.level.value);
     state.set = Number(els.set.value);
     state.name = els.name.value.trim();
     state.practice = els.practice.checked;
     localStorage.setItem("hsk-exam-name", state.name);
-    state.packed = await Data.loadExam(state.level, state.set, state.catalog);
-    state.exam = state.packed.exam;
-    state.entry = state.packed.entry;
-    state.items = Data.flattenItems(state.exam).filter(function (b) { return b.item.number <= 70; });
-    state.byNumber = {};
-    state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
+    loadExamState(await Data.loadExam(state.level, state.set, state.catalog));
     if (!fromRestore) {
       state.answers = {};
       state.texts = {};
@@ -941,7 +1320,7 @@
       state.sectionId = "listening";
       state.sectionLeft = defaultSectionTimes();
       state.totalLeft = totalSeconds();
-      state.listenPart = 1;
+      state.listenPart = listeningPartNumbers()[0] || 1;
       state.lastAudioTime = 0;
     }
     state.started = true;
@@ -977,6 +1356,7 @@
     if ([].slice.call(els.level.options).some(function (o) { return Number(o.value) === level; })) els.level.value = String(level);
     els.level.onchange();
     if ([].slice.call(els.set.options).some(function (o) { return Number(o.value) === set; })) els.set.value = String(set);
+    updateRules();
     const savedName = localStorage.getItem("hsk-exam-name") || "";
     els.name.value = savedName;
     const saved = Store.loadProgress(level, set);
@@ -996,12 +1376,7 @@
         els.set.value = String(set);
         els.name.value = saved.name || savedName;
         els.practice.checked = Boolean(saved.practice);
-        state.packed = await Data.loadExam(level, set, state.catalog);
-        state.exam = state.packed.exam;
-        state.entry = state.packed.entry;
-        state.items = Data.flattenItems(state.exam).filter(function (b) { return b.item.number <= 70; });
-        state.byNumber = {};
-        state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
+        loadExamState(await Data.loadExam(level, set, state.catalog));
         restore(saved);
         state.level = level;
         state.set = set;

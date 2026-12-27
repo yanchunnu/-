@@ -1,0 +1,3361 @@
+{
+  "level": 5,
+  "set": 3,
+  "title": "HSK 3.0 五级 全真模拟试卷（三）",
+  "language": "zh",
+  "exam_kind": "written",
+  "item_count": 72,
+  "structure_page": {
+    "source": "问题 booklet page titled 考试结构",
+    "columns": [
+      "题型",
+      "部分",
+      "题量",
+      "合计",
+      "时长"
+    ],
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null. The printed total includes the separate speaking exam, which is not in this written bundle.",
+    "total_items": 72,
+    "total_time": "全部考试时间约为110分钟。",
+    "printed_total_including_speaking": 77
+  },
+  "scoring": {
+    "points_printed_on_structure_page": false,
+    "points_per_item": null,
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-70 by exact letter match. Items 71-72 are open essays with model answers.",
+    "objective_item_range": [
+      1,
+      70
+    ]
+  },
+  "audio": {
+    "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=5&set=3",
+    "player_wiring": "hsk-listening.html plays hsk5-set03-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "tracks": [
+      {
+        "file": "hsk5-set03-full.mp3",
+        "role": "full listening + speaking",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "duration_sec": 3030.516,
+        "bytes": 24244460,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk5-set03-full.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk5-set03-full.mp3",
+        "src": "hsk5-set03-full.mp3"
+      },
+      {
+        "file": "hsk5-set03-part1.mp3",
+        "role": "听力 第一部分",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "duration_sec": 970.632,
+        "bytes": 7765388,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk5-set03-part1.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk5-set03-part1.mp3",
+        "src": "hsk5-set03-part1.mp3"
+      },
+      {
+        "file": "hsk5-set03-part2.mp3",
+        "role": "听力 第二部分",
+        "covers_questions": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "duration_sec": 648.144,
+        "bytes": 5185484,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk5-set03-part2.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk5-set03-part2.mp3",
+        "src": "hsk5-set03-part2.mp3"
+      }
+    ],
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track includes the speaking section after listening."
+  },
+  "images": [
+    {
+      "file": "images/writing_example.jpg",
+      "used_by": "写作 第一部分 例",
+      "width": 1334,
+      "height": 1014,
+      "bytes": 146985,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w71.jpg",
+      "used_by": 71,
+      "width": 1334,
+      "height": 1014,
+      "bytes": 142720,
+      "source": "embedded image in the shipped question booklet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "item_count": 35,
+      "item_range": [
+        1,
+        35
+      ],
+      "time": "约25分钟",
+      "section_max_items": 35,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "listening-1",
+          "name": "第一部分",
+          "item_range": [
+            1,
+            19
+          ],
+          "item_count": 19,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "女：小周，你的相机借我用一下行吗？我想拍几张校园里的银杏。",
+              "男：可以，不过电池可能不太够，你最好先充一会儿电再带走。",
+              "女：那我先在你这儿充电，充满了再去拍。",
+              "男：好，充电器在抽屉里，你自己拿就行。",
+              "问：女的下一步最可能做什么？"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "去商店买新电池"
+              },
+              {
+                "letter": "B",
+                "text": "先给相机充电"
+              },
+              {
+                "letter": "C",
+                "text": "改到明天再拍照"
+              },
+              {
+                "letter": "D",
+                "text": "请男的帮她拍照"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "先给相机充电"
+          },
+          "audio_track": "part1",
+          "items": [
+            {
+              "number": 1,
+              "type": "dialogue_mcq",
+              "stem": "问：男的建议女的先怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "直接换到别的楼"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消今天的预约"
+                },
+                {
+                  "letter": "C",
+                  "text": "去服务台开临时通行证"
+                },
+                {
+                  "letter": "D",
+                  "text": "在门口一直等待"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                1,
+                1
+              ],
+              "transcript": [
+                "女：我预约的自习室门锁着，刷卡一直没有反应，里面好像也没人。",
+                "男：可能是系统还没同步，你先到一楼服务台开一张临时通行证。",
+                "女：那我的预约会不会被取消？",
+                "男：不会，跟他们说明房间号和时间，他们会帮你远程开门。",
+                "女：好，那我现在下去。要是还是打不开怎么办？",
+                "男：那就换一间同楼层的空房间，服务台可以改预约。",
+                "女：明白了，我先去服务台。",
+                "男：对，把预约短信也给他们看一下。"
+              ],
+              "transcript_on_item": 1,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 45.46,
+                "part_track": "part1",
+                "part_track_start_sec": 11.1
+              }
+            },
+            {
+              "number": 2,
+              "type": "dialogue_mcq",
+              "stem": "问：关于这次市集，可以知道什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "必须重新买票"
+                },
+                {
+                  "letter": "B",
+                  "text": "改到室内且原凭证有效"
+                },
+                {
+                  "letter": "C",
+                  "text": "因下雨取消活动"
+                },
+                {
+                  "letter": "D",
+                  "text": "时间改到晚上"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                2,
+                2
+              ],
+              "transcript": [
+                "男：周末的露天市集还去吗？我看天气预报说下午可能下雨。",
+                "女：主办方刚刚通知，活动改到附近体育馆的室内场地，时间不变。",
+                "男：那还要重新买票吗？",
+                "女：原来的入场凭证继续有效，只要在门口换成室内座位号。",
+                "男：好，那我还是按原计划过去。",
+                "女：记得提前十五分钟到，换号可能会排队。",
+                "男：行，我十点十分出发。",
+                "女：到了发我一句，我在西门等你。"
+              ],
+              "transcript_on_item": 2,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 100.57,
+                "part_track": "part1",
+                "part_track_start_sec": 66.21
+              }
+            },
+            {
+              "number": 3,
+              "type": "dialogue_mcq",
+              "stem": "问：女的现在先要做什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻申请配新钥匙"
+                },
+                {
+                  "letter": "B",
+                  "text": "找同学借住一晚"
+                },
+                {
+                  "letter": "C",
+                  "text": "等教室管理员开门"
+                },
+                {
+                  "letter": "D",
+                  "text": "去宿管处办临时门卡"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                3,
+                3
+              ],
+              "transcript": [
+                "女：我把宿舍钥匙落在教室了，现在门打不开。",
+                "男：先别着急，宿管处可以先给你一张临时门卡。",
+                "女：临时门卡能用多久？",
+                "男：可以用到明天中午，你找到原钥匙后再还回去。",
+                "女：那我现在就去一趟。钥匙要是找不到呢？",
+                "男：再申请配一把，费用按宿舍规定走。",
+                "女：宿管处现在还上班吗？",
+                "男：晚上十一点前都有人，你现在去还来得及。",
+                "女：好，我先办临时卡，回头再去教室找。",
+                "男：对，先保证今晚能进门。"
+              ],
+              "transcript_on_item": 3,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 154.7,
+                "part_track": "part1",
+                "part_track_start_sec": 120.33
+              }
+            },
+            {
+              "number": 4,
+              "type": "dialogue_mcq",
+              "stem": "问：女的建议男的改做什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "改为室内慢游"
+                },
+                {
+                  "letter": "B",
+                  "text": "继续上跳操课"
+                },
+                {
+                  "letter": "C",
+                  "text": "在家完全休息"
+                },
+                {
+                  "letter": "D",
+                  "text": "改约力量训练"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                4,
+                4
+              ],
+              "transcript": [
+                "男：今天下午的健身课我想取消，脚踝还有点疼，怕跳操会加重。",
+                "女：那别勉强，室内游泳池还开放，你可以改成慢游。",
+                "男：游泳会不会也对脚踝不好？",
+                "女：慢游时不需要用力蹬壁，比跳操安全得多。",
+                "男：那我去跟教练改一下预约。",
+                "女：改的时候说明情况，他们一般会保留你的课时。",
+                "男：好，我现在就打电话。",
+                "女：游完如果还有不适，就彻底休息一天。"
+              ],
+              "transcript_on_item": 4,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 213.83,
+                "part_track": "part1",
+                "part_track_start_sec": 179.47
+              }
+            },
+            {
+              "number": 5,
+              "type": "dialogue_mcq",
+              "stem": "问：女的接下来最可能怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻申请退回驿站"
+                },
+                {
+                  "letter": "B",
+                  "text": "等快递员再送来"
+                },
+                {
+                  "letter": "C",
+                  "text": "先去B座快递柜取件"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消这张订单"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                5,
+                5
+              ],
+              "transcript": [
+                "女：我的快递显示已入柜，可是这个楼的快递柜里找不到。",
+                "男：看看短信里的柜号，也许放进了对面那栋楼。",
+                "女：还真是，地址写的是B座。",
+                "男：那你现在去B座取就行，超时前都能开柜。",
+                "女：要是今天来不及取呢？",
+                "男：可以在应用里申请延期，或者让它退回驿站。",
+                "女：取件码会不会也不一样？",
+                "男：码还是原来的，只是柜子换了地方。",
+                "女：好，我先过去取。",
+                "男：记得核对取件码，别开错格口。"
+              ],
+              "transcript_on_item": 5,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 265.89,
+                "part_track": "part1",
+                "part_track_start_sec": 231.53
+              }
+            },
+            {
+              "number": 6,
+              "type": "dialogue_mcq",
+              "stem": "问：女的建议男的先怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "等老师回来再交"
+                },
+                {
+                  "letter": "B",
+                  "text": "先发电子版并说明截止时间"
+                },
+                {
+                  "letter": "C",
+                  "text": "只交纸质版"
+                },
+                {
+                  "letter": "D",
+                  "text": "申请延长一周"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                6,
+                6
+              ],
+              "transcript": [
+                "男：实习报告明天截止，可是指导老师这周外出，办公室没人。",
+                "女：你可以先把电子版发到他的邮箱，并在题目里写明截止日期。",
+                "男：那还要不要交纸质版？",
+                "女：先交电子版，等他回来再补签字。",
+                "男：这样会不会算迟交？",
+                "女：一般不会，你把发送时间截图保存就行。",
+                "男：好，那我今晚先发邮件。",
+                "女：发完把副本也抄送给教学秘书，更稳妥。"
+              ],
+              "transcript_on_item": 6,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 321.46,
+                "part_track": "part1",
+                "part_track_start_sec": 287.1
+              }
+            },
+            {
+              "number": 7,
+              "type": "dialogue_mcq",
+              "stem": "问：男的建议女的先怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "改买周末场次"
+                },
+                {
+                  "letter": "B",
+                  "text": "在门口等退票的人"
+                },
+                {
+                  "letter": "C",
+                  "text": "放弃这次演出"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记候补并提前到达"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                7,
+                7
+              ],
+              "transcript": [
+                "女：这场音乐会官网显示票已经卖完了，还有别的办法吗？",
+                "男：可以登记候补名单，当天如果有人退票，会按顺序通知。",
+                "女：候补一定能进去吗？",
+                "男：不一定，不过你提前四十分钟到售票处，机会会大一些。",
+                "女：那我登记一下。要不要再看别的场次？",
+                "男：先登记这场，如果下午还没消息，再考虑周末那场。",
+                "女：好，我现在就提交申请。",
+                "男：提交后把短信通知打开，别错过电话。"
+              ],
+              "transcript_on_item": 7,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 372.69,
+                "part_track": "part1",
+                "part_track_start_sec": 338.33
+              }
+            },
+            {
+              "number": 8,
+              "type": "dialogue_mcq",
+              "stem": "问：女的建议男的去哪里吃饭？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "先去沙拉吧"
+                },
+                {
+                  "letter": "B",
+                  "text": "等素食窗口重开"
+                },
+                {
+                  "letter": "C",
+                  "text": "去外面餐馆"
+                },
+                {
+                  "letter": "D",
+                  "text": "回宿舍吃带的饭"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                8,
+                8
+              ],
+              "transcript": [
+                "男：食堂的素食窗口今天怎么关闭了？我中午想吃清淡一点的。",
+                "女：厨师培训，只开到下午三点。你可以先去沙拉吧，那里也有热汤。",
+                "男：沙拉吧要排队吗？",
+                "女：现在还好，过了十二点半会慢很多。",
+                "男：那我现在过去。能不能帮我占个座位？",
+                "女：可以，我先坐靠窗这边。",
+                "男：沙拉吧有没有清淡的汤？",
+                "女：有蔬菜汤，跟他们说一下就可以。",
+                "男：好，我取完就过来。",
+                "女：记得带上餐盘，那边不提供托盘。"
+              ],
+              "transcript_on_item": 8,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 427.63,
+                "part_track": "part1",
+                "part_track_start_sec": 393.26
+              }
+            },
+            {
+              "number": 9,
+              "type": "dialogue_mcq",
+              "stem": "问：关于这次乘车，可以知道什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "座位号也一起改了"
+                },
+                {
+                  "letter": "B",
+                  "text": "火车将会晚点出发"
+                },
+                {
+                  "letter": "C",
+                  "text": "车厢改到9车但座位号不变"
+                },
+                {
+                  "letter": "D",
+                  "text": "需要重新取票"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                9,
+                9
+              ],
+              "transcript": [
+                "女：我买的是7车12A，怎么站台上写的是9车？",
+                "男：临时调换了车厢，座位号不变，你到9车找12A就行。",
+                "女：行李可以照常放吗？",
+                "男：可以，行李架位置一样，上车后对一下票面信息。",
+                "女：会不会晚点？",
+                "男：目前显示正点，检票口也没改。",
+                "女：换乘会不会受影响？",
+                "男：你这是直达，不用换车，按新的车厢上车就行。",
+                "女：那我现在去9车排队。",
+                "男：对，别再在7车门口等了。"
+              ],
+              "transcript_on_item": 9,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 486.57,
+                "part_track": "part1",
+                "part_track_start_sec": 452.21
+              }
+            },
+            {
+              "number": 10,
+              "type": "dialogue_mcq",
+              "stem": "问：女的建议男的现在怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "马上取消对练"
+                },
+                {
+                  "letter": "B",
+                  "text": "先再等一会儿并准备联系"
+                },
+                {
+                  "letter": "C",
+                  "text": "改去教室门口等"
+                },
+                {
+                  "letter": "D",
+                  "text": "立刻另外约别人"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                10,
+                10
+              ],
+              "transcript": [
+                "男：和我对练汉语的同学迟到了，已经过了十五分钟。",
+                "女：先在咖啡店再等一会儿，也许她只是地铁误点。",
+                "男：要是还是不来呢？",
+                "女：二十分钟后给她发消息，再决定是取消还是改到晚上。",
+                "男：好，那我先点杯水坐着。",
+                "女：别离开座位，她如果到了会先去原桌找你。",
+                "男：明白。万一改到晚上，你有空一起吗？",
+                "女：晚上我有课，你们俩自己约就行。"
+              ],
+              "transcript_on_item": 10,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 541.99,
+                "part_track": "part1",
+                "part_track_start_sec": 507.63
+              }
+            },
+            {
+              "number": 11,
+              "type": "dialogue_mcq",
+              "stem": "问：旧衣互换对衣物有什么要求？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "必须是今年新买的"
+                },
+                {
+                  "letter": "B",
+                  "text": "只能是儿童服装"
+                },
+                {
+                  "letter": "C",
+                  "text": "必须带着原价标签"
+                },
+                {
+                  "letter": "D",
+                  "text": "只要干净且无明显破损"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                11,
+                11
+              ],
+              "transcript": [
+                "女：小区想办一次旧衣互换，把还能穿的衣服拿出来交换，减少浪费。",
+                "男：这个想法好，不过要先有个分类标准，否则大家不知道哪些能拿来。",
+                "女：是的，主办方打算只收干净、无明显破损的衣物，并按季节分开摆放。",
+                "男：场地呢？活动室周末有人上课。",
+                "女：那就改到一楼大厅，傍晚六点以后用两个小时。",
+                "男：时间挺合适，下班的人也能参加。",
+                "女：我们再做一张说明，写清楚交换规则和剩余衣物的去向。",
+                "男：对，剩余的可以捐给附近的援助站。",
+                "女：要是有人把旧衣直接堆在大厅不管呢？",
+                "男：我们安排两名志愿者在现场提醒，结束后再清理一次。"
+              ],
+              "transcript_on_item": 11,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 652.08,
+                "part_track": "part1",
+                "part_track_start_sec": 617.72
+              }
+            },
+            {
+              "number": 12,
+              "type": "dialogue_mcq",
+              "stem": "问：活动计划在哪里举行？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一楼大厅"
+                },
+                {
+                  "letter": "B",
+                  "text": "周末的活动室"
+                },
+                {
+                  "letter": "C",
+                  "text": "附近援助站"
+                },
+                {
+                  "letter": "D",
+                  "text": "小区门外的空地"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                12,
+                12
+              ],
+              "transcript": [],
+              "transcript_on_item": 12,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 671.0,
+                "part_track": "part1",
+                "part_track_start_sec": 636.64
+              }
+            },
+            {
+              "number": 13,
+              "type": "dialogue_mcq",
+              "stem": "问：女的建议男的怎么安排？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消这次烧制"
+                },
+                {
+                  "letter": "B",
+                  "text": "改用自己家里的炉子"
+                },
+                {
+                  "letter": "C",
+                  "text": "改到周六下午的共用批次"
+                },
+                {
+                  "letter": "D",
+                  "text": "等到下周六上午"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                13,
+                13
+              ],
+              "transcript": [
+                "男：我想预约陶艺教室的窑炉，可是周六上午已经排满了。",
+                "女：你做的是小杯，可以改到下午的共用批次，温度够用。",
+                "男：下午会不会人很多，作品挤在一起容易碰坏？",
+                "女：共用批次会给每件作品编号和隔板，比想象中安全。",
+                "男：那我改到下午。材料还要再买吗？",
+                "女：你上次剩的泥还够做两件，釉料可以在教室按用量登记。",
+                "男：下午共用批次大概要等多久？",
+                "女：从进窑到取件大约三小时，你晚上再来取就行。",
+                "男：好，我现在就改预约。",
+                "女：改好后把时间发到小组里，避免别人再占同一批次。"
+              ],
+              "transcript_on_item": 13,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 741.59,
+                "part_track": "part1",
+                "part_track_start_sec": 707.23
+              }
+            },
+            {
+              "number": 14,
+              "type": "dialogue_mcq",
+              "stem": "问：关于材料，可以知道什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "必须重新购买全部泥料"
+                },
+                {
+                  "letter": "B",
+                  "text": "剩的泥还够用，釉料可按量登记"
+                },
+                {
+                  "letter": "C",
+                  "text": "釉料不能在教室使用"
+                },
+                {
+                  "letter": "D",
+                  "text": "材料费已经包含在预约里"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                14,
+                14
+              ],
+              "transcript": [],
+              "transcript_on_item": 14,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 760.02,
+                "part_track": "part1",
+                "part_track_start_sec": 725.66
+              }
+            },
+            {
+              "number": 15,
+              "type": "dialogue_mcq",
+              "stem": "问：女的为什么要改预约？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "医生当天不出诊"
+                },
+                {
+                  "letter": "B",
+                  "text": "诊所设备检修"
+                },
+                {
+                  "letter": "C",
+                  "text": "她想换成别的医生"
+                },
+                {
+                  "letter": "D",
+                  "text": "她上午有考试"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                15,
+                15
+              ],
+              "transcript": [
+                "女：我想把周五上午的牙科预约改到下午，那天上午有考试。",
+                "男：你给诊所打电话了吗？下午号源可能不多。",
+                "女：还没打，我想先问问你上次改约是否顺利。",
+                "男：我是提前两天打的，他们给调到了同一位医生的晚些时段。",
+                "女：那我现在就打。如果下午没有号呢？",
+                "男：可以先问周一，尽量别改医生，病历连续更清楚。",
+                "女：电话会不会占线？",
+                "男：你可以先在网上提交改约，不成功再打电话。",
+                "女：好，我先要求周五下午，不行再看周一。",
+                "男：打完把新时间发给我，我可以提醒你带上病历卡。"
+              ],
+              "transcript_on_item": 15,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 829.44,
+                "part_track": "part1",
+                "part_track_start_sec": 795.08
+              }
+            },
+            {
+              "number": 16,
+              "type": "dialogue_mcq",
+              "stem": "问：如果周五下午没有号，男的建议怎么办？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "改问周一并尽量找同一位医生"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消这次就诊"
+                },
+                {
+                  "letter": "C",
+                  "text": "直接去排队候诊"
+                },
+                {
+                  "letter": "D",
+                  "text": "自己买药处理"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                16,
+                16
+              ],
+              "transcript": [],
+              "transcript_on_item": 16,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 847.52,
+                "part_track": "part1",
+                "part_track_start_sec": 813.15
+              }
+            },
+            {
+              "number": 17,
+              "type": "dialogue_mcq",
+              "stem": "问：相机最晚要什么时候归还？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周五下午"
+                },
+                {
+                  "letter": "B",
+                  "text": "周一早上"
+                },
+                {
+                  "letter": "C",
+                  "text": "周日晚上"
+                },
+                {
+                  "letter": "D",
+                  "text": "拍完当场"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                17,
+                17
+              ],
+              "transcript": [
+                "男：这周日摄影课要外出拍校园四季墙，老师让我们自己准备器材。",
+                "女：我可以借用学院两台相机，不过要今天下午登记，周日晚上还。",
+                "男：存储卡和备用电池呢？",
+                "女：相机里有卡，电池要自己充电，我晚上可以帮你充一组。",
+                "男：集合地点还没定，有人说东门，有人说喷泉旁。",
+                "女：我刚看到通知，改在图书馆北侧台阶，八点半准时出发。",
+                "男：要是那天有雾，光线不够怎么办？",
+                "女：老师说先拍墙面的细节和说明牌，雾散了再拍全景。",
+                "男：好，那我下午跟你一起去登记相机。",
+                "女：行，记得带学生证，没有证件不能外借。"
+              ],
+              "transcript_on_item": 17,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 921.72,
+                "part_track": "part1",
+                "part_track_start_sec": 887.35
+              }
+            },
+            {
+              "number": 18,
+              "type": "dialogue_mcq",
+              "stem": "问：周日集合地点在哪里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "校园东门"
+                },
+                {
+                  "letter": "B",
+                  "text": "图书馆北侧台阶"
+                },
+                {
+                  "letter": "C",
+                  "text": "喷泉旁边"
+                },
+                {
+                  "letter": "D",
+                  "text": "四季墙前"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                18,
+                18
+              ],
+              "transcript": [],
+              "transcript_on_item": 18,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 940.43,
+                "part_track": "part1",
+                "part_track_start_sec": 906.07
+              }
+            },
+            {
+              "number": 19,
+              "type": "dialogue_mcq",
+              "stem": "问：如果遇到大雾，老师的安排是什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消外出改为室内讲课"
+                },
+                {
+                  "letter": "B",
+                  "text": "只拍远处全景"
+                },
+                {
+                  "letter": "C",
+                  "text": "改到下周同一时间"
+                },
+                {
+                  "letter": "D",
+                  "text": "先拍细节和说明牌，雾散再拍全景"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                19,
+                19
+              ],
+              "transcript": [],
+              "transcript_on_item": 19,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 958.7,
+                "part_track": "part1",
+                "part_track_start_sec": 924.33
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-2",
+          "name": "第二部分",
+          "item_range": [
+            20,
+            35
+          ],
+          "item_count": 16,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "学校下个月将举办秋季校运动会。为了顺利安排比赛，老师要求参加的同学本周五之前提交项目报名表，并且至少参加一次赛前训练。比赛当天，家人可以免费入场，但需要提前在网上登记。",
+              "问：参加比赛的学生必须先做什么？"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "请家人来帮忙售票"
+              },
+              {
+                "letter": "B",
+                "text": "周五前交项目报名表"
+              },
+              {
+                "letter": "C",
+                "text": "自己在网上买门票"
+              },
+              {
+                "letter": "D",
+                "text": "把训练改到比赛当天"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "周五前交项目报名表"
+          },
+          "audio_track": "part2",
+          "items": [
+            {
+              "number": 20,
+              "type": "passage_mcq",
+              "stem": "问：校内游泳池哪几天暂停开放？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "本周三至周五"
+                },
+                {
+                  "letter": "B",
+                  "text": "只在周六一天"
+                },
+                {
+                  "letter": "C",
+                  "text": "本周一至周三"
+                },
+                {
+                  "letter": "D",
+                  "text": "整个下周"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                20,
+                20
+              ],
+              "transcript": [
+                "各位同学请注意。因滤水设备检修，校内游泳池将于本周三至周五暂停开放。持有校园卡的同学，可在上述三天前往市区游泳馆使用学生通道，开放时间为上午九点至下午五点，无需另购门票，但须提前在体育学院网页预约时段。周六早上八点，校内游泳池恢复通常开放时间。请自备游泳帽，市区场馆不提供租赁。更衣室储物柜需使用一元硬币，用完请及时取出个人物品。未预约的同学将被安排到当天剩余时段，额满为止。请勿在检修期间进入泳池区域。如预约遇到问题，请拨打体育办公室电话咨询。"
+              ],
+              "transcript_on_item": 20,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1044.52,
+                "part_track": "part2",
+                "part_track_start_sec": 66.9
+              }
+            },
+            {
+              "number": 21,
+              "type": "passage_mcq",
+              "stem": "问：去市区游泳馆需要做什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "另外购买门票"
+                },
+                {
+                  "letter": "B",
+                  "text": "找教练签字"
+                },
+                {
+                  "letter": "C",
+                  "text": "提前在网页预约时段"
+                },
+                {
+                  "letter": "D",
+                  "text": "改到晚上才能进"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                21,
+                21
+              ],
+              "transcript": [],
+              "transcript_on_item": 21,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1063.55,
+                "part_track": "part2",
+                "part_track_start_sec": 85.92
+              }
+            },
+            {
+              "number": 22,
+              "type": "passage_mcq",
+              "stem": "问：作者不赞同哪种做法？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "跟着短对话朗读"
+                },
+                {
+                  "letter": "B",
+                  "text": "把全部时间用来背单词表"
+                },
+                {
+                  "letter": "C",
+                  "text": "把用错过的词记下来"
+                },
+                {
+                  "letter": "D",
+                  "text": "用学过的结构说自己的句子"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                22,
+                22
+              ],
+              "transcript": [
+                "有人觉得，学外语最有效的办法就是反复背单词表，一天记下的词越多越好。我并不这样看。单词离开句子和使用场合，很快就会被忘掉。更稳妥的做法是在听一段短对话时跟着读，然后试着用同样的结构说出自己的句子。这样记住的不是一个个孤立的词，而是它们在实际交流中的位置。当然，适量的单词整理仍然有用，尤其是把刚用错过的词记下来。只是不要让背诵清单占据全部时间，否则表面进度很快，真正能开口的内容却很少。如果第二天能用新学的句子和别人做一次简短交流，印象往往会更深。"
+              ],
+              "transcript_on_item": 22,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1135.76,
+                "part_track": "part2",
+                "part_track_start_sec": 158.14
+              }
+            },
+            {
+              "number": 23,
+              "type": "passage_mcq",
+              "stem": "问：作者认为更稳妥的学习方式是什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "每天只记五个单词"
+                },
+                {
+                  "letter": "B",
+                  "text": "先把语法书全部看完"
+                },
+                {
+                  "letter": "C",
+                  "text": "避免任何单词整理"
+                },
+                {
+                  "letter": "D",
+                  "text": "在语境中跟读并尝试使用"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                23,
+                23
+              ],
+              "transcript": [],
+              "transcript_on_item": 23,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1154.21,
+                "part_track": "part2",
+                "part_track_start_sec": 176.59
+              }
+            },
+            {
+              "number": 24,
+              "type": "passage_mcq",
+              "stem": "问：刘师傅通常在什么时候开展活动？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "每周六上午"
+                },
+                {
+                  "letter": "B",
+                  "text": "每周日晚上"
+                },
+                {
+                  "letter": "C",
+                  "text": "每个工作日中午"
+                },
+                {
+                  "letter": "D",
+                  "text": "只在节假日"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                24,
+                24
+              ],
+              "transcript": [
+                "退休以后，刘师傅把社区活动室的一间侧房改成了活字体验角。每周六上午，他带着几箱铅字和一台旧压印机，教邻居排版、上墨，印自己的名字或一句短诗。他并不收费，只希望大家先学会爱惜工具，印完把字模放回原格。开始时来的人不多，后来有中学生把节日贺卡拿到这里印，也有老人把旧家训重新排出来送给孩子。刘师傅说，这些字看起来过时，却能让人慢下来，亲手完成一张纸上的内容。活动室管理员只要求他结束后把桌面擦干净，并在门口贴上预约表，避免一次进来太多人。"
+              ],
+              "transcript_on_item": 24,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1225.74,
+                "part_track": "part2",
+                "part_track_start_sec": 248.11
+              }
+            },
+            {
+              "number": 25,
+              "type": "passage_mcq",
+              "stem": "问：参加者需要注意什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "必须购买自己的铅字"
+                },
+                {
+                  "letter": "B",
+                  "text": "只能印自己的名字"
+                },
+                {
+                  "letter": "C",
+                  "text": "印完后把字模放回原格"
+                },
+                {
+                  "letter": "D",
+                  "text": "需要先交材料费"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                25,
+                25
+              ],
+              "transcript": [],
+              "transcript_on_item": 25,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1245.04,
+                "part_track": "part2",
+                "part_track_start_sec": 267.42
+              }
+            },
+            {
+              "number": 26,
+              "type": "passage_mcq",
+              "stem": "问：管理员提出了什么要求？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "把活动改到室外"
+                },
+                {
+                  "letter": "B",
+                  "text": "结束要擦桌并贴预约表"
+                },
+                {
+                  "letter": "C",
+                  "text": "只允许中学生参加"
+                },
+                {
+                  "letter": "D",
+                  "text": "增加门票收入"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                26,
+                26
+              ],
+              "transcript": [],
+              "transcript_on_item": 26,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1263.35,
+                "part_track": "part2",
+                "part_track_start_sec": 285.73
+              }
+            },
+            {
+              "number": 27,
+              "type": "passage_mcq",
+              "stem": "问：这项制度主要保护哪段时间？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周五下午"
+                },
+                {
+                  "letter": "B",
+                  "text": "每天晚上"
+                },
+                {
+                  "letter": "C",
+                  "text": "周二全天"
+                },
+                {
+                  "letter": "D",
+                  "text": "周三上午"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                27,
+                27
+              ],
+              "transcript": [
+                "一家公司试行“周三上午不安排会议”的制度，把这段时间留给员工处理需要连续思考的工作。刚开始，有的部门担心沟通会变慢，便把讨论改到周二下午集中进行。试行两个月后，需要长时间写方案的人表示效率明显提高，临时插进来的短会也减少了。当然，遇到紧急情况仍可以破例，但必须写明理由。负责人认为，这项安排不是让大家少说话，而是避免把完整的上午切成许多碎片。后来他们还在日历上用统一颜色标出这段保护时间，提醒大家不要习惯性地发出邀请。"
+              ],
+              "transcript_on_item": 27,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1328.12,
+                "part_track": "part2",
+                "part_track_start_sec": 350.5
+              }
+            },
+            {
+              "number": 28,
+              "type": "passage_mcq",
+              "stem": "问：试行之后，写方案的人有什么变化？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "效率明显提高"
+                },
+                {
+                  "letter": "B",
+                  "text": "沟通完全停止"
+                },
+                {
+                  "letter": "C",
+                  "text": "加班时间增加"
+                },
+                {
+                  "letter": "D",
+                  "text": "都改去其他部门"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                28,
+                28
+              ],
+              "transcript": [],
+              "transcript_on_item": 28,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1347.22,
+                "part_track": "part2",
+                "part_track_start_sec": 369.59
+              }
+            },
+            {
+              "number": 29,
+              "type": "passage_mcq",
+              "stem": "问：紧急情况下可以怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "自动取消当天工作"
+                },
+                {
+                  "letter": "B",
+                  "text": "把会议改到周末"
+                },
+                {
+                  "letter": "C",
+                  "text": "可以破例开会但须写明理由"
+                },
+                {
+                  "letter": "D",
+                  "text": "不需要任何说明"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                29,
+                29
+              ],
+              "transcript": [],
+              "transcript_on_item": 29,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1366.89,
+                "part_track": "part2",
+                "part_track_start_sec": 389.27
+              }
+            },
+            {
+              "number": 30,
+              "type": "passage_mcq",
+              "stem": "问：共享柜里的器材主要来自哪里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "体育部新采购的装备"
+                },
+                {
+                  "letter": "B",
+                  "text": "毕业学生捐出的旧物"
+                },
+                {
+                  "letter": "C",
+                  "text": "校外商家免费投放"
+                },
+                {
+                  "letter": "D",
+                  "text": "比赛奖励发放的礼品"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                30,
+                30
+              ],
+              "transcript": [
+                "体育馆在更衣室旁设置了“运动器材共享柜”，同学可以短期借用球拍、护膝和瑜伽垫。这些器材主要来自毕业离校时捐出的旧物，管理员会先检查是否安全，再贴上编号。借用不超过三天，归还时如果发现破损，需要立刻登记，以便修理或停用。柜子上还有简单的使用说明，提醒大家不要把私人水杯或衣物放进去。实行一个学期后，许多偶尔运动的人不必再为一次活动购买新装备。体育部认为，共享的意义不在于东西多么新，而在于让闲置的器材重新被使用。"
+              ],
+              "transcript_on_item": 30,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1435.47,
+                "part_track": "part2",
+                "part_track_start_sec": 457.85
+              }
+            },
+            {
+              "number": 31,
+              "type": "passage_mcq",
+              "stem": "问：借用期限一般是多久？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只能当天归还"
+                },
+                {
+                  "letter": "B",
+                  "text": "至少一周"
+                },
+                {
+                  "letter": "C",
+                  "text": "没有时间限制"
+                },
+                {
+                  "letter": "D",
+                  "text": "不超过三天"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                31,
+                31
+              ],
+              "transcript": [],
+              "transcript_on_item": 31,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1454.64,
+                "part_track": "part2",
+                "part_track_start_sec": 477.02
+              }
+            },
+            {
+              "number": 32,
+              "type": "passage_mcq",
+              "stem": "问：归还时发现破损应当怎么做？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻登记以便修理或停用"
+                },
+                {
+                  "letter": "B",
+                  "text": "悄悄放回去再借别的"
+                },
+                {
+                  "letter": "C",
+                  "text": "等到学期末一起说"
+                },
+                {
+                  "letter": "D",
+                  "text": "自己先拿去外面修"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                32,
+                32
+              ],
+              "transcript": [],
+              "transcript_on_item": 32,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1473.25,
+                "part_track": "part2",
+                "part_track_start_sec": 495.63
+              }
+            },
+            {
+              "number": 33,
+              "type": "passage_mcq",
+              "stem": "问：作者最初把那种叫声当成了什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "画里的装饰"
+                },
+                {
+                  "letter": "B",
+                  "text": "风吹树叶的声音"
+                },
+                {
+                  "letter": "C",
+                  "text": "常见的麻雀"
+                },
+                {
+                  "letter": "D",
+                  "text": "船上的哨声"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                33,
+                33
+              ],
+              "transcript": [
+                "我每天清晨沿河边散步时，常把听到的鸟叫录下来，回去对照图鉴。有一次我把一种叫声当成了常见的麻雀，一位常在河边画画的邻居却说，节奏更短，应该是另一种候鸟刚刚路过。第二天我们一起去听，果然在对岸的树上看到了它。从那以后，我不再急着给声音命名，而是先记下时间、天气和周围的环境。邻居说，辨认不是为了满足好奇心，而是为了更准确地理解这条河的变化。现在我的笔记本里少了一些确定的名字，多了一些谨慎的观察，走同样的路，却觉得每天都不完全一样。"
+              ],
+              "transcript_on_item": 33,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1539.41,
+                "part_track": "part2",
+                "part_track_start_sec": 561.79
+              }
+            },
+            {
+              "number": 34,
+              "type": "passage_mcq",
+              "stem": "问：邻居建议作者辨认时先注意什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "先给它起一个新名字"
+                },
+                {
+                  "letter": "B",
+                  "text": "先记下时间、天气和环境"
+                },
+                {
+                  "letter": "C",
+                  "text": "先把鸟带回家观察"
+                },
+                {
+                  "letter": "D",
+                  "text": "先在网上发布录音"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                34,
+                34
+              ],
+              "transcript": [],
+              "transcript_on_item": 34,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1558.92,
+                "part_track": "part2",
+                "part_track_start_sec": 581.3
+              }
+            },
+            {
+              "number": 35,
+              "type": "passage_mcq",
+              "stem": "问：这段文字主要说明什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints the item number and the options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边不适合清晨散步"
+                },
+                {
+                  "letter": "B",
+                  "text": "所有鸟叫都可以快速命名"
+                },
+                {
+                  "letter": "C",
+                  "text": "图鉴已经没有参考价值"
+                },
+                {
+                  "letter": "D",
+                  "text": "仔细观察比急于下结论更重要"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                35,
+                35
+              ],
+              "transcript": [],
+              "transcript_on_item": 35,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1578.34,
+                "part_track": "part2",
+                "part_track_start_sec": 600.71
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "item_count": 35,
+      "item_range": [
+        36,
+        70
+      ],
+      "time": "35分钟",
+      "section_max_items": 35,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "reading-1",
+          "name": "第一部分",
+          "item_range": [
+            36,
+            45
+          ],
+          "item_count": 10,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "有人把旧报纸堆在楼道里，既影响通行，也有安全隐患。物业在通知里写明，这些报纸将在本周三被集中清理，希望住户及时把还要保留的材料拿回去。通知还说，以后纸类回收（　C　）每周五下午进行。",
+            "options": [
+              {
+                "letter": "A",
+                "text": "偶然"
+              },
+              {
+                "letter": "B",
+                "text": "临时"
+              },
+              {
+                "letter": "C",
+                "text": "固定"
+              },
+              {
+                "letter": "D",
+                "text": "突然"
+              }
+            ],
+            "answer": "C",
+            "answer_text": "固定"
+          },
+          "banks": [
+            {
+              "bank_id": "cloze_0",
+              "passage": "几栋楼的院子里放上了收集雨水的木桶。管理员希望把浇灌花池的自来水用量降下来，并___36___居民对水资源的意识。木桶上方装了简易的过滤网，使用前应___37___是否有落叶堵塞。实行一个雨季以后，花池依然保持绿色，邻居也开始在阳台准备小桶。管理者表示，这项安排并不复杂，关键是让大家看见雨水同样可以___38___。",
+              "item_range": [
+                36,
+                38
+              ],
+              "range_label": "36-38"
+            },
+            {
+              "bank_id": "cloze_1",
+              "passage": "图书馆北侧开辟了预约讨论席，供小组短时间使用。和普通阅览区不同，这里允许低声交流，但须提前在网上___39___时段，每次不超过两小时。使用者离开时要把桌面清理干净，并把挪动过的椅子___40___原位。管理员说，设置这些座位不是为了增加管理负担，而是给确实需要讨论的同学一个___41___的地方，避免他们占用安静区。",
+              "item_range": [
+                39,
+                41
+              ],
+              "range_label": "39-41"
+            },
+            {
+              "bank_id": "cloze_2",
+              "passage": "运动会期间，学校在观众入口设了志愿翻译台，为来访家长和外国学生提供简短说明。志愿者不需要完成整场陪同，只需帮助对方看懂时间表、场地指示和___42___项目规则。开始前，他们会接受一次培训，学习常用表达，并___43___遇到无法回答的问题时该把谁请来。这项服务结束后，不少家长表示减少了走错场地的情况。负责人认为，志愿工作的价值不在于会多少种语言，而在于能及时、清楚地___44___关键信息，让第一次来的人也感到___45___。",
+              "item_range": [
+                42,
+                45
+              ],
+              "range_label": "42-45"
+            }
+          ],
+          "type": "选词填空",
+          "items": [
+            {
+              "number": 36,
+              "type": "选词填空",
+              "stem": "___36___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "几栋楼的院子里放上了收集雨水的木桶。管理员希望把浇灌花池的自来水用量降下来，并___36___居民对水资源的意识。木桶上方装了简易的过滤网，使用前应___37___是否有落叶堵塞。实行一个雨季以后，花池依然保持绿色，邻居也开始在阳台准备小桶。管理者表示，这项安排并不复杂，关键是让大家看见雨水同样可以___38___。",
+              "passage_on_item": 36,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "提高"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消"
+                },
+                {
+                  "letter": "C",
+                  "text": "隐瞒"
+                },
+                {
+                  "letter": "D",
+                  "text": "推迟"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5o+Q6auY",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 37,
+              "type": "选词填空",
+              "stem": "___37___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "几栋楼的院子里放上了收集雨水的木桶。管理员希望把浇灌花池的自来水用量降下来，并___36___居民对水资源的意识。木桶上方装了简易的过滤网，使用前应___37___是否有落叶堵塞。实行一个雨季以后，花池依然保持绿色，邻居也开始在阳台准备小桶。管理者表示，这项安排并不复杂，关键是让大家看见雨水同样可以___38___。",
+              "passage_on_item": 36,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "欣赏"
+                },
+                {
+                  "letter": "B",
+                  "text": "庆祝"
+                },
+                {
+                  "letter": "C",
+                  "text": "检查"
+                },
+                {
+                  "letter": "D",
+                  "text": "忽视"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5qOA5p+l",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 38,
+              "type": "选词填空",
+              "stem": "___38___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "几栋楼的院子里放上了收集雨水的木桶。管理员希望把浇灌花池的自来水用量降下来，并___36___居民对水资源的意识。木桶上方装了简易的过滤网，使用前应___37___是否有落叶堵塞。实行一个雨季以后，花池依然保持绿色，邻居也开始在阳台准备小桶。管理者表示，这项安排并不复杂，关键是让大家看见雨水同样可以___38___。",
+              "passage_on_item": 36,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "被浪费"
+                },
+                {
+                  "letter": "B",
+                  "text": "被利用"
+                },
+                {
+                  "letter": "C",
+                  "text": "被污染"
+                },
+                {
+                  "letter": "D",
+                  "text": "被出售"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:6KKr5Yip55So",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 39,
+              "type": "选词填空",
+              "stem": "___39___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "图书馆北侧开辟了预约讨论席，供小组短时间使用。和普通阅览区不同，这里允许低声交流，但须提前在网上___39___时段，每次不超过两小时。使用者离开时要把桌面清理干净，并把挪动过的椅子___40___原位。管理员说，设置这些座位不是为了增加管理负担，而是给确实需要讨论的同学一个___41___的地方，避免他们占用安静区。",
+              "passage_on_item": 39,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消"
+                },
+                {
+                  "letter": "B",
+                  "text": "浪费"
+                },
+                {
+                  "letter": "C",
+                  "text": "关闭"
+                },
+                {
+                  "letter": "D",
+                  "text": "预约"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:6aKE57qm",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 40,
+              "type": "选词填空",
+              "stem": "___40___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "图书馆北侧开辟了预约讨论席，供小组短时间使用。和普通阅览区不同，这里允许低声交流，但须提前在网上___39___时段，每次不超过两小时。使用者离开时要把桌面清理干净，并把挪动过的椅子___40___原位。管理员说，设置这些座位不是为了增加管理负担，而是给确实需要讨论的同学一个___41___的地方，避免他们占用安静区。",
+              "passage_on_item": 39,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "放回"
+                },
+                {
+                  "letter": "B",
+                  "text": "搬走"
+                },
+                {
+                  "letter": "C",
+                  "text": "出售"
+                },
+                {
+                  "letter": "D",
+                  "text": "拆掉"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5pS+5Zue",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 41,
+              "type": "选词填空",
+              "stem": "___41___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "图书馆北侧开辟了预约讨论席，供小组短时间使用。和普通阅览区不同，这里允许低声交流，但须提前在网上___39___时段，每次不超过两小时。使用者离开时要把桌面清理干净，并把挪动过的椅子___40___原位。管理员说，设置这些座位不是为了增加管理负担，而是给确实需要讨论的同学一个___41___的地方，避免他们占用安静区。",
+              "passage_on_item": 39,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "更吵闹"
+                },
+                {
+                  "letter": "B",
+                  "text": "更昂贵"
+                },
+                {
+                  "letter": "C",
+                  "text": "更合适"
+                },
+                {
+                  "letter": "D",
+                  "text": "更临时"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5pu05ZCI6YCC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 42,
+              "type": "选词填空",
+              "stem": "___42___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "运动会期间，学校在观众入口设了志愿翻译台，为来访家长和外国学生提供简短说明。志愿者不需要完成整场陪同，只需帮助对方看懂时间表、场地指示和___42___项目规则。开始前，他们会接受一次培训，学习常用表达，并___43___遇到无法回答的问题时该把谁请来。这项服务结束后，不少家长表示减少了走错场地的情况。负责人认为，志愿工作的价值不在于会多少种语言，而在于能及时、清楚地___44___关键信息，让第一次来的人也感到___45___。",
+              "passage_on_item": 42,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "修改"
+                },
+                {
+                  "letter": "B",
+                  "text": "理解"
+                },
+                {
+                  "letter": "C",
+                  "text": "隐瞒"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:55CG6Kej",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 43,
+              "type": "选词填空",
+              "stem": "___43___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "运动会期间，学校在观众入口设了志愿翻译台，为来访家长和外国学生提供简短说明。志愿者不需要完成整场陪同，只需帮助对方看懂时间表、场地指示和___42___项目规则。开始前，他们会接受一次培训，学习常用表达，并___43___遇到无法回答的问题时该把谁请来。这项服务结束后，不少家长表示减少了走错场地的情况。负责人认为，志愿工作的价值不在于会多少种语言，而在于能及时、清楚地___44___关键信息，让第一次来的人也感到___45___。",
+              "passage_on_item": 42,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "忘记"
+                },
+                {
+                  "letter": "B",
+                  "text": "拒绝"
+                },
+                {
+                  "letter": "C",
+                  "text": "怀疑"
+                },
+                {
+                  "letter": "D",
+                  "text": "清楚"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5riF5qWa",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 44,
+              "type": "选词填空",
+              "stem": "___44___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "运动会期间，学校在观众入口设了志愿翻译台，为来访家长和外国学生提供简短说明。志愿者不需要完成整场陪同，只需帮助对方看懂时间表、场地指示和___42___项目规则。开始前，他们会接受一次培训，学习常用表达，并___43___遇到无法回答的问题时该把谁请来。这项服务结束后，不少家长表示减少了走错场地的情况。负责人认为，志愿工作的价值不在于会多少种语言，而在于能及时、清楚地___44___关键信息，让第一次来的人也感到___45___。",
+              "passage_on_item": 42,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "传递"
+                },
+                {
+                  "letter": "B",
+                  "text": "打断"
+                },
+                {
+                  "letter": "C",
+                  "text": "删除"
+                },
+                {
+                  "letter": "D",
+                  "text": "隐瞒"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5Lyg6YCS",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 45,
+              "type": "选词填空",
+              "stem": "___45___",
+              "stem_note": "The blank is inside the shared passage. Show the passage once.",
+              "passage": "运动会期间，学校在观众入口设了志愿翻译台，为来访家长和外国学生提供简短说明。志愿者不需要完成整场陪同，只需帮助对方看懂时间表、场地指示和___42___项目规则。开始前，他们会接受一次培训，学习常用表达，并___43___遇到无法回答的问题时该把谁请来。这项服务结束后，不少家长表示减少了走错场地的情况。负责人认为，志愿工作的价值不在于会多少种语言，而在于能及时、清楚地___44___关键信息，让第一次来的人也感到___45___。",
+              "passage_on_item": 42,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "紧张"
+                },
+                {
+                  "letter": "B",
+                  "text": "失望"
+                },
+                {
+                  "letter": "C",
+                  "text": "方便"
+                },
+                {
+                  "letter": "D",
+                  "text": "内疚"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5pa55L6/",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-2",
+          "name": "第二部分",
+          "item_range": [
+            46,
+            55
+          ],
+          "item_count": 10,
+          "instructions": "段落排序。",
+          "example": {
+            "label": "例",
+            "paragraphs": [
+              {
+                "letter": "A",
+                "text": "到了河边，他看见水面被风吹得轻轻晃动，就找了个合适的位置停下。"
+              },
+              {
+                "letter": "B",
+                "text": "拍了将近一个小时，天空忽然暗下来，他只好把相机收进包里。"
+              },
+              {
+                "letter": "C",
+                "text": "周日早晨，周平准备去城外拍照，出门前仔细检查了相机和记事本。"
+              },
+              {
+                "letter": "D",
+                "text": "回家路上，他想：天气虽然变了，但这一次练习仍然很有收获。"
+              },
+              {
+                "letter": "E",
+                "text": "因为听说那儿的光线最好，他决定比平时更早出发。"
+              }
+            ],
+            "correct_order": [
+              "C",
+              "E",
+              "A",
+              "B",
+              "D"
+            ]
+          },
+          "blocks": [
+            {
+              "bank_id": "order_0",
+              "range_label": "46-50",
+              "item_range": [
+                46,
+                50
+              ],
+              "paragraphs": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "bank_id": "order_1",
+              "range_label": "51-55",
+              "item_range": [
+                51,
+                55
+              ],
+              "paragraphs": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            }
+          ],
+          "type": "段落排序",
+          "items": [
+            {
+              "number": 46,
+              "type": "段落排序",
+              "stem": "1.",
+              "position": 1,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:56S+5Yy66K6h5YiS5Zyo5bm05bqV6Z+z5LmQ5Lya5YmN57uE5bu65LiA5pSv5Lia5L2Z5ZCI5ZSx6Zif77yM5bm25Zyo5YWs5ZGK5qCP5YWs5biD5oql5ZCN5pa55byP44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "number": 47,
+              "type": "段落排序",
+              "stem": "2.",
+              "position": 2,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5oql5ZCN5ZCO77yM57uE57uH6ICF5Lya5qC55o2u5aOw6YOo5Lq65pWw6L+b6KGM5YiG57uE77yM5bm25ZGK55+l5q+P5ZGo55qE5Zu65a6a57uD5Lmg5pe26Ze044CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "number": 48,
+              "type": "段落排序",
+              "stem": "3.",
+              "position": 3,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5aaC5p6c5p+Q5LiA5aOw6YOo5Lq65pWw6L+H5aSa77yM5Lya5a6J5o6S566A5Y2V55qE6K+V5ZSx77yM5YaN56Gu5a6a5pyA57uI5ZCN5Y2V44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "number": 49,
+              "type": "段落排序",
+              "stem": "4.",
+              "position": 4,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5ZCN5Y2V56Gu5a6a5Lul5ZCO77yM56ys5LiA5qyh5ZCI57uD5Zyo5rS75Yqo5a6k5Li+6KGM77yM55Sx5LiA5L2N5pyJ57uP6aqM55qE5bGF5rCR5bim552A6K+G6LCx44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "number": 50,
+              "type": "段落排序",
+              "stem": "5.",
+              "position": 5,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "报名后，组织者会根据声部人数进行分组，并告知每周的固定练习时间。"
+                },
+                {
+                  "letter": "B",
+                  "text": "演出结束后，合唱队还会把录音发给参加者，方便大家回家复习。"
+                },
+                {
+                  "letter": "C",
+                  "text": "如果某一声部人数过多，会安排简单的试唱，再确定最终名单。"
+                },
+                {
+                  "letter": "D",
+                  "text": "社区计划在年底音乐会前组建一支业余合唱队，并在公告栏公布报名方式。"
+                },
+                {
+                  "letter": "E",
+                  "text": "名单确定以后，第一次合练在活动室举行，由一位有经验的居民带着识谱。"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5ryU5Ye657uT5p2f5ZCO77yM5ZCI5ZSx6Zif6L+Y5Lya5oqK5b2V6Z+z5Y+R57uZ5Y+C5Yqg6ICF77yM5pa55L6/5aSn5a625Zue5a625aSN5Lmg44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "D",
+                "A",
+                "C",
+                "E",
+                "B"
+              ]
+            },
+            {
+              "number": 51,
+              "type": "段落排序",
+              "stem": "1.",
+              "position": 1,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:6KGX6YGT5Yaz5a6a5Zyo5ZGo5pyr5Li+5Yqe5LiA5qyh5pen54mp6ZuG5biC77yM5bm25o+Q5YmN5YWs5biD5Y+C5Yqg5Yqe5rOV44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            },
+            {
+              "number": 52,
+              "type": "段落排序",
+              "stem": "2.",
+              "position": 2,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5bGF5rCR5YWI5Zyo572R5LiK55m76K6w5ouf5Ye65ZSu55qE54mp5ZOB5ZKM5biM5pyb5L2/55So55qE5pGK5L2N5aSn5bCP44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            },
+            {
+              "number": 53,
+              "type": "段落排序",
+              "stem": "3.",
+              "position": 3,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:55m76K6w57uT5p2f5ZCO77yM5aeU5ZGY5Lya5oyJ54mp5ZOB57G75Yir5YiG6YWN5L2N572u77yM6YG/5YWN5ZCM57G75pGK5L2N5oyk5Zyo5LiA6LW344CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            },
+            {
+              "number": 54,
+              "type": "段落排序",
+              "stem": "4.",
+              "position": 4,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5rS75Yqo5b2T5aSp5pep5pmo77yM5pGK5Li75oyJ57yW5Y+35bCx5L2N77yM5bm26aKG5Y+W57uf5LiA55qE5Lu35qC85Y2h54mH44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            },
+            {
+              "number": 55,
+              "type": "段落排序",
+              "stem": "5.",
+              "position": 5,
+              "stem_note": "Each numbered position is one place in the paragraph order. Choose the paragraph letter that belongs in this position.",
+              "bank_id": "order_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "活动当天早晨，摊主按编号就位，并领取统一的价格卡片。"
+                },
+                {
+                  "letter": "B",
+                  "text": "居民先在网上登记拟出售的物品和希望使用的摊位大小。"
+                },
+                {
+                  "letter": "C",
+                  "text": "结束后，卖不掉的物品可以放到捐赠箱，由社区转交援助站点。"
+                },
+                {
+                  "letter": "D",
+                  "text": "登记结束后，委员会按物品类别分配位置，避免同类摊位挤在一起。"
+                },
+                {
+                  "letter": "E",
+                  "text": "街道决定在周末举办一次旧物集市，并提前公布参加办法。"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:57uT5p2f5ZCO77yM5Y2W5LiN5o6J55qE54mp5ZOB5Y+v5Lul5pS+5Yiw5o2Q6LWg566x77yM55Sx56S+5Yy66L2s5Lqk5o+05Yqp56uZ54K544CC",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "correct_order": [
+                "E",
+                "B",
+                "D",
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reading-3",
+          "name": "第三部分",
+          "item_range": [
+            56,
+            70
+          ],
+          "item_count": 15,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "社区诊所新增加了晚间挂号服务，上班的居民可以在下班以后再来看病。试行两个月后，晚上挂号的人明显多了，白天窗口的排队也缩短了。医生说，调整开放时间，往往比单纯增加工作人员更能解决问题。",
+            "stem": "晚间挂号服务带来了什么变化？",
+            "options": [
+              {
+                "letter": "A",
+                "text": "诊所决定减少白天的医生"
+              },
+              {
+                "letter": "B",
+                "text": "晚上就诊的人增加了"
+              },
+              {
+                "letter": "C",
+                "text": "居民被要求提前住院"
+              },
+              {
+                "letter": "D",
+                "text": "周末的门诊被取消了"
+              }
+            ],
+            "answer": "B"
+          },
+          "items": [
+            {
+              "number": 56,
+              "type": "reading_mcq",
+              "stem": "有人最初建议怎么做？",
+              "passage": "一栋旧教学楼在改造时，有人建议把所有窗户换成不能打开的玻璃，以减少灰尘和噪音。设计组没有完全接受，而是保留了部分可开启的高窗，并在窗外加装细密的防护网。使用一个学期后，老师们发现，课间打开高窗几分钟，室内的气味和闷热感明显减轻，而课本被吹乱的情况并不常见。底层教室仍然以封闭为主，因为靠近马路。负责人说，改造不是把所有风险都挡在外面，而是让不同楼层根据实际需要选择开或关。后来，学校还在每个房间贴了一张简短说明，提醒什么时候适合通风。",
+              "passage_title": "把窗户留给风",
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                58
+              ],
+              "scope_label": "56-58",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "把教学楼全部拆除"
+                },
+                {
+                  "letter": "B",
+                  "text": "把所有窗户换成不能打开的"
+                },
+                {
+                  "letter": "C",
+                  "text": "只在底层安装高窗"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消所有防护网"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 57,
+              "type": "reading_mcq",
+              "stem": "使用之后，老师们发现什么？",
+              "passage": "一栋旧教学楼在改造时，有人建议把所有窗户换成不能打开的玻璃，以减少灰尘和噪音。设计组没有完全接受，而是保留了部分可开启的高窗，并在窗外加装细密的防护网。使用一个学期后，老师们发现，课间打开高窗几分钟，室内的气味和闷热感明显减轻，而课本被吹乱的情况并不常见。底层教室仍然以封闭为主，因为靠近马路。负责人说，改造不是把所有风险都挡在外面，而是让不同楼层根据实际需要选择开或关。后来，学校还在每个房间贴了一张简短说明，提醒什么时候适合通风。",
+              "passage_title": "把窗户留给风",
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                58
+              ],
+              "scope_label": "56-58",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "课本经常被吹到地上"
+                },
+                {
+                  "letter": "B",
+                  "text": "马路噪音完全消失"
+                },
+                {
+                  "letter": "C",
+                  "text": "高窗无法打开"
+                },
+                {
+                  "letter": "D",
+                  "text": "课间开窗能减轻闷热"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 58,
+              "type": "reading_mcq",
+              "stem": "这段文字主要说明什么？",
+              "passage": "一栋旧教学楼在改造时，有人建议把所有窗户换成不能打开的玻璃，以减少灰尘和噪音。设计组没有完全接受，而是保留了部分可开启的高窗，并在窗外加装细密的防护网。使用一个学期后，老师们发现，课间打开高窗几分钟，室内的气味和闷热感明显减轻，而课本被吹乱的情况并不常见。底层教室仍然以封闭为主，因为靠近马路。负责人说，改造不是把所有风险都挡在外面，而是让不同楼层根据实际需要选择开或关。后来，学校还在每个房间贴了一张简短说明，提醒什么时候适合通风。",
+              "passage_title": "把窗户留给风",
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                58
+              ],
+              "scope_label": "56-58",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "改造应依照不同位置的实际需要"
+                },
+                {
+                  "letter": "B",
+                  "text": "旧楼不适合继续上课"
+                },
+                {
+                  "letter": "C",
+                  "text": "封闭的教室一定更好"
+                },
+                {
+                  "letter": "D",
+                  "text": "通风说明没有必要"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 59,
+              "type": "reading_mcq",
+              "stem": "工作室面向哪些人开放？",
+              "passage": "社区把一间闲置的储藏室改成了夜间手工工作室，开放时间是晚上九点到十点半，面向下班较晚的居民。起初有人担心时间太晚，来的人会很少，也有人担心噪音影响楼上。管理方把电动工具的使用限制在十点以前，并把桌椅加上软垫以减少碰撞声。两个月后，这里常有人做木工小件、缝补衣物或整理家庭相册，彼此很少大声交谈。住在楼上的居民反馈，噪音比预期低。负责人认为，公共空间不必只在白天热闹，只要把结束时间和声音规则说清楚，夜晚也可以安静地被使用。后来他们还增加了预约名额，避免一次进入过多的人。",
+              "passage_title": "九点以后的工作室",
+              "passage_on_item": 59,
+              "scope": [
+                59,
+                62
+              ],
+              "scope_label": "59-62",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只对中小学生"
+                },
+                {
+                  "letter": "B",
+                  "text": "只对专业木工"
+                },
+                {
+                  "letter": "C",
+                  "text": "下班较晚的居民"
+                },
+                {
+                  "letter": "D",
+                  "text": "外来游客"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 60,
+              "type": "reading_mcq",
+              "stem": "为了减少噪音，管理方做了什么？",
+              "passage": "社区把一间闲置的储藏室改成了夜间手工工作室，开放时间是晚上九点到十点半，面向下班较晚的居民。起初有人担心时间太晚，来的人会很少，也有人担心噪音影响楼上。管理方把电动工具的使用限制在十点以前，并把桌椅加上软垫以减少碰撞声。两个月后，这里常有人做木工小件、缝补衣物或整理家庭相册，彼此很少大声交谈。住在楼上的居民反馈，噪音比预期低。负责人认为，公共空间不必只在白天热闹，只要把结束时间和声音规则说清楚，夜晚也可以安静地被使用。后来他们还增加了预约名额，避免一次进入过多的人。",
+              "passage_title": "九点以后的工作室",
+              "passage_on_item": 59,
+              "scope": [
+                59,
+                62
+              ],
+              "scope_label": "59-62",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消全部开放时间"
+                },
+                {
+                  "letter": "B",
+                  "text": "限制电动工具时间并给桌椅加软垫"
+                },
+                {
+                  "letter": "C",
+                  "text": "把工作室搬到室外"
+                },
+                {
+                  "letter": "D",
+                  "text": "要求每人戴耳机"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 61,
+              "type": "reading_mcq",
+              "stem": "楼上居民后来的反馈是什么？",
+              "passage": "社区把一间闲置的储藏室改成了夜间手工工作室，开放时间是晚上九点到十点半，面向下班较晚的居民。起初有人担心时间太晚，来的人会很少，也有人担心噪音影响楼上。管理方把电动工具的使用限制在十点以前，并把桌椅加上软垫以减少碰撞声。两个月后，这里常有人做木工小件、缝补衣物或整理家庭相册，彼此很少大声交谈。住在楼上的居民反馈，噪音比预期低。负责人认为，公共空间不必只在白天热闹，只要把结束时间和声音规则说清楚，夜晚也可以安静地被使用。后来他们还增加了预约名额，避免一次进入过多的人。",
+              "passage_title": "九点以后的工作室",
+              "passage_on_item": 59,
+              "scope": [
+                59,
+                62
+              ],
+              "scope_label": "59-62",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "完全无法休息"
+                },
+                {
+                  "letter": "B",
+                  "text": "要求立即关闭"
+                },
+                {
+                  "letter": "C",
+                  "text": "希望改到凌晨"
+                },
+                {
+                  "letter": "D",
+                  "text": "噪音比预期低"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 62,
+              "type": "reading_mcq",
+              "stem": "负责人的主要看法是什么？",
+              "passage": "社区把一间闲置的储藏室改成了夜间手工工作室，开放时间是晚上九点到十点半，面向下班较晚的居民。起初有人担心时间太晚，来的人会很少，也有人担心噪音影响楼上。管理方把电动工具的使用限制在十点以前，并把桌椅加上软垫以减少碰撞声。两个月后，这里常有人做木工小件、缝补衣物或整理家庭相册，彼此很少大声交谈。住在楼上的居民反馈，噪音比预期低。负责人认为，公共空间不必只在白天热闹，只要把结束时间和声音规则说清楚，夜晚也可以安静地被使用。后来他们还增加了预约名额，避免一次进入过多的人。",
+              "passage_title": "九点以后的工作室",
+              "passage_on_item": 59,
+              "scope": [
+                59,
+                62
+              ],
+              "scope_label": "59-62",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只要规则清楚，夜晚也能安静使用空间"
+                },
+                {
+                  "letter": "B",
+                  "text": "夜间不适合任何公共活动"
+                },
+                {
+                  "letter": "C",
+                  "text": "电动工具应该通宵使用"
+                },
+                {
+                  "letter": "D",
+                  "text": "工作室只能整理相册"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 63,
+              "type": "reading_mcq",
+              "stem": "这个早市主要出售什么？",
+              "passage": "河对岸有一个只在清晨营业的早市，摊位不多，主要卖当季蔬菜和热乎的面食。以前我总觉得过桥太麻烦，后来因为一次早起，才走进去看看。摊主彼此认识，报价写在小黑板上，买的人不必大声讨价。最吸引我的不是价格，而是那种短促而清楚的节奏：天还没完全亮，交易已经开始，不到八点又陆续收摊，把空地还给散步的人。我逐渐明白，城市里不是没有慢的地方，而是它们常常出现在我们还没出门的时刻。现在若没有课，我会偶尔早起一次，带一把青菜回家，也把那种安静的开始带进一天。",
+              "passage_title": "河对岸的早市",
+              "passage_on_item": 63,
+              "scope": [
+                63,
+                66
+              ],
+              "scope_label": "63-66",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "进口零食和饮料"
+                },
+                {
+                  "letter": "B",
+                  "text": "旧家具和衣服"
+                },
+                {
+                  "letter": "C",
+                  "text": "当季蔬菜和热的面食"
+                },
+                {
+                  "letter": "D",
+                  "text": "门票和纪念品"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 64,
+              "type": "reading_mcq",
+              "stem": "作者最初为什么很少去？",
+              "passage": "河对岸有一个只在清晨营业的早市，摊位不多，主要卖当季蔬菜和热乎的面食。以前我总觉得过桥太麻烦，后来因为一次早起，才走进去看看。摊主彼此认识，报价写在小黑板上，买的人不必大声讨价。最吸引我的不是价格，而是那种短促而清楚的节奏：天还没完全亮，交易已经开始，不到八点又陆续收摊，把空地还给散步的人。我逐渐明白，城市里不是没有慢的地方，而是它们常常出现在我们还没出门的时刻。现在若没有课，我会偶尔早起一次，带一把青菜回家，也把那种安静的开始带进一天。",
+              "passage_title": "河对岸的早市",
+              "passage_on_item": 63,
+              "scope": [
+                63,
+                66
+              ],
+              "scope_label": "63-66",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "价格太高"
+                },
+                {
+                  "letter": "B",
+                  "text": "觉得过桥麻烦"
+                },
+                {
+                  "letter": "C",
+                  "text": "摊主不让询问"
+                },
+                {
+                  "letter": "D",
+                  "text": "早市已经关闭"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 65,
+              "type": "reading_mcq",
+              "stem": "早市通常什么时候结束？",
+              "passage": "河对岸有一个只在清晨营业的早市，摊位不多，主要卖当季蔬菜和热乎的面食。以前我总觉得过桥太麻烦，后来因为一次早起，才走进去看看。摊主彼此认识，报价写在小黑板上，买的人不必大声讨价。最吸引我的不是价格，而是那种短促而清楚的节奏：天还没完全亮，交易已经开始，不到八点又陆续收摊，把空地还给散步的人。我逐渐明白，城市里不是没有慢的地方，而是它们常常出现在我们还没出门的时刻。现在若没有课，我会偶尔早起一次，带一把青菜回家，也把那种安静的开始带进一天。",
+              "passage_title": "河对岸的早市",
+              "passage_on_item": 63,
+              "scope": [
+                63,
+                66
+              ],
+              "scope_label": "63-66",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一直营业到晚上"
+                },
+                {
+                  "letter": "B",
+                  "text": "中午才开始收摊"
+                },
+                {
+                  "letter": "C",
+                  "text": "只在周末开放"
+                },
+                {
+                  "letter": "D",
+                  "text": "不到八点陆续收摊"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 66,
+              "type": "reading_mcq",
+              "stem": "作者从早市中体会到什么？",
+              "passage": "河对岸有一个只在清晨营业的早市，摊位不多，主要卖当季蔬菜和热乎的面食。以前我总觉得过桥太麻烦，后来因为一次早起，才走进去看看。摊主彼此认识，报价写在小黑板上，买的人不必大声讨价。最吸引我的不是价格，而是那种短促而清楚的节奏：天还没完全亮，交易已经开始，不到八点又陆续收摊，把空地还给散步的人。我逐渐明白，城市里不是没有慢的地方，而是它们常常出现在我们还没出门的时刻。现在若没有课，我会偶尔早起一次，带一把青菜回家，也把那种安静的开始带进一天。",
+              "passage_title": "河对岸的早市",
+              "passage_on_item": 63,
+              "scope": [
+                63,
+                66
+              ],
+              "scope_label": "63-66",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "安静的节奏其实就在清晨"
+                },
+                {
+                  "letter": "B",
+                  "text": "城市里不存在慢的节奏"
+                },
+                {
+                  "letter": "C",
+                  "text": "讨价还价越大声越好"
+                },
+                {
+                  "letter": "D",
+                  "text": "买菜必须每天都去"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 67,
+              "type": "reading_mcq",
+              "stem": "老师首先让学生做什么？",
+              "passage": "地理课上，老师没有先打开地图软件，而是让我们分组沿校园走一圈，用脚步估算道路长度，并记录拐弯、坡度和遮阴情况。一开始有的同学觉得这是浪费时间，手机不是更准确吗？走完以后才发现，软件里的直线距离，并不能说明哪里雨后积水，哪里中午最晒。各组把记录汇总，画成一张更贴近日常行走的示意图，后来还被学生会用来安排迎新路线。老师说，测量的意义不在于得到一个完美数字，而在于让脚和眼睛先认识这块地方。现在再看电子地图，我们会下意识地补上那些软件没有写出的细节。",
+              "passage_title": "用脚步测量校园",
+              "passage_on_item": 67,
+              "scope": [
+                67,
+                70
+              ],
+              "scope_label": "67-70",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "直接使用地图软件测算"
+                },
+                {
+                  "letter": "B",
+                  "text": "在教室里背诵路线"
+                },
+                {
+                  "letter": "C",
+                  "text": "分组步行并记录校园路况"
+                },
+                {
+                  "letter": "D",
+                  "text": "采访学校保安"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 68,
+              "type": "reading_mcq",
+              "stem": "有的同学最初为什么不情愿？",
+              "passage": "地理课上，老师没有先打开地图软件，而是让我们分组沿校园走一圈，用脚步估算道路长度，并记录拐弯、坡度和遮阴情况。一开始有的同学觉得这是浪费时间，手机不是更准确吗？走完以后才发现，软件里的直线距离，并不能说明哪里雨后积水，哪里中午最晒。各组把记录汇总，画成一张更贴近日常行走的示意图，后来还被学生会用来安排迎新路线。老师说，测量的意义不在于得到一个完美数字，而在于让脚和眼睛先认识这块地方。现在再看电子地图，我们会下意识地补上那些软件没有写出的细节。",
+              "passage_title": "用脚步测量校园",
+              "passage_on_item": 67,
+              "scope": [
+                67,
+                70
+              ],
+              "scope_label": "67-70",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "担心老师不给成绩"
+                },
+                {
+                  "letter": "B",
+                  "text": "认为用手机测量更准确"
+                },
+                {
+                  "letter": "C",
+                  "text": "校园不允许行走"
+                },
+                {
+                  "letter": "D",
+                  "text": "当天下雨无法出门"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 69,
+              "type": "reading_mcq",
+              "stem": "这张示意图后来被用来做什么？",
+              "passage": "地理课上，老师没有先打开地图软件，而是让我们分组沿校园走一圈，用脚步估算道路长度，并记录拐弯、坡度和遮阴情况。一开始有的同学觉得这是浪费时间，手机不是更准确吗？走完以后才发现，软件里的直线距离，并不能说明哪里雨后积水，哪里中午最晒。各组把记录汇总，画成一张更贴近日常行走的示意图，后来还被学生会用来安排迎新路线。老师说，测量的意义不在于得到一个完美数字，而在于让脚和眼睛先认识这块地方。现在再看电子地图，我们会下意识地补上那些软件没有写出的细节。",
+              "passage_title": "用脚步测量校园",
+              "passage_on_item": 67,
+              "scope": [
+                67,
+                70
+              ],
+              "scope_label": "67-70",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "替代所有电子地图"
+                },
+                {
+                  "letter": "B",
+                  "text": "作为考试的唯一答案"
+                },
+                {
+                  "letter": "C",
+                  "text": "给校外车辆导航"
+                },
+                {
+                  "letter": "D",
+                  "text": "帮助学生会安排迎新路线"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 70,
+              "type": "reading_mcq",
+              "stem": "老师认为这次测量最重要的是什么？",
+              "passage": "地理课上，老师没有先打开地图软件，而是让我们分组沿校园走一圈，用脚步估算道路长度，并记录拐弯、坡度和遮阴情况。一开始有的同学觉得这是浪费时间，手机不是更准确吗？走完以后才发现，软件里的直线距离，并不能说明哪里雨后积水，哪里中午最晒。各组把记录汇总，画成一张更贴近日常行走的示意图，后来还被学生会用来安排迎新路线。老师说，测量的意义不在于得到一个完美数字，而在于让脚和眼睛先认识这块地方。现在再看电子地图，我们会下意识地补上那些软件没有写出的细节。",
+              "passage_title": "用脚步测量校园",
+              "passage_on_item": 67,
+              "scope": [
+                67,
+                70
+              ],
+              "scope_label": "67-70",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "让学生先用自己的感受认识地方"
+                },
+                {
+                  "letter": "B",
+                  "text": "得出和软件完全一致的数字"
+                },
+                {
+                  "letter": "C",
+                  "text": "证明脚步比仪器更精确"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消以后的地理课"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "写作",
+      "item_count": 2,
+      "item_range": [
+        71,
+        72
+      ],
+      "time": "40分钟",
+      "section_max_items": 2,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "writing-1",
+          "name": "第一部分",
+          "item_range": [
+            71,
+            71
+          ],
+          "item_count": 1,
+          "instructions": "看图写作。",
+          "example": {
+            "label": "例",
+            "prompt": "请根据下面四张图，写一篇不少于100字的作文，写出发生在叶舟身上的故事。",
+            "model_answer": "周末上午，叶舟在公交站等车时，看见一位提着行李箱的旅客正对着地图发愁。旅客说自己要去博物馆，可是下车以后找不到方向。叶舟没有只指一条路，而是陪他走到馆前，一路把该怎么走讲清楚。旅客连声道谢。到了门口，两人道别。叶舟这才感到，帮人把路说明白，其实用不了多少时间。",
+            "pictures": [
+              "images/writing_example.jpg"
+            ]
+          },
+          "items": [
+            {
+              "number": 71,
+              "type": "看图写作",
+              "stem": "请根据下面四张图，写一篇不少于100字的作文，写出发生在陈亮和奶奶身上的故事。",
+              "prompt": "请根据下面四张图，写一篇不少于100字的作文，写出发生在陈亮和奶奶身上的故事。",
+              "min_chars": 100,
+              "pictures": [
+                "images/w71.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5ZGo5pyr77yM6ZmI5Lqu5p2l5Yiw5aW25aW25a6277yM55yL6KeB5aW25aW25q2j5Zyo5Y6o5oi/54KS6I+c77yM5L6/56uZ5Zyo5peB6L655LuU57uG55yL77yM6K6w5L2P5pS+5rK55ZKM57+754KS55qE6aG65bqP44CC5o6l552A5LuW6Ieq5bex6K+V552A54KS77yM5Y205pyJ5Lqb5b+Z5Lmx77yM5rK55pif5rqF5LqG5Ye65p2l44CC5aW25aW25rKh5pyJ6LSj5aSH5LuW77yM6ICM5piv5ZKM5LuW5LiA6LW35Z2Q5Zyo5qGI5p2/5YmN5pW055CG6aOf5p2Q77yM5oqK5q2l6aqk5oWi5oWi6K6y5riF5qWa44CC6L+H5LqG5LiA5Lya5YS/77yM54Ot6IW+6IW+55qE6aWt6I+c56uv5LiK5qGM77yM56WW5a2Z5Lik5Lq65Z2Q5Zyo5LiA6LW35ZCD6aWt77yM6ZmI5Lqu6KeJ5b6X54m55Yir6LiP5a6e44CC5LuW5piO55m95LqG77yM5a2m5YGa5LiA5Lu25LqL5LiN5b+F5LiA5byA5aeL5bCx5a6M576O77yM5pyJ5Lq66ICQ5b+D5Zyw5bim552A77yM6Ieq5bex5Lmf5pWi5LqO5Yqo5omL77yM5Y6o5oi/5bCx5Lya5Y+Y5b6X5Lqy5YiH6LW35p2l44CC"
+              ],
+              "grading": "Open response. Model essay is printed in the answer booklet."
+            }
+          ]
+        },
+        {
+          "id": "writing-2",
+          "name": "第二部分",
+          "item_range": [
+            72,
+            72
+          ],
+          "item_count": 1,
+          "instructions": "话题作文。",
+          "example": {
+            "label": "例",
+            "prompt": "请以“给计划留出余地”为题，写一篇不少于200字的作文。",
+            "model_answer": "给计划留出余地\n生活里，我们常常把一天安排得很满，以为只有这样才算认真。可是事情很少完全按照计划发展：路上可能堵车，材料可能需要补充，身体也可能突然觉得疲惫。如果每一步都排得过紧，稍有变化，整个人就会慌乱。\n给计划留出余地，不是偷懒，而是为了让自己有调整的空间。我准备一次小组展示时，曾把所有时间都用来做幻灯片，结果前一天发现数据还要核对。因为没有留下空档，只能熬夜修改，效果反而不好。后来再做类似的工作，我会先列出必须完成的部分，再留出检查和休息的时间。这样一来，遇到问题也不至于手忙脚乱。\n当然，余地也不能变成拖延的借口。真正有用的安排，是既有明确的目标，又允许生活中出现一点变化。给计划留出余地，其实是给自己留出把事情做好的可能。"
+          },
+          "items": [
+            {
+              "number": 72,
+              "type": "话题作文",
+              "stem": "请以“旅行教会我的事”为题，写一篇不少于200字的作文。",
+              "prompt": "请以“旅行教会我的事”为题，写一篇不少于200字的作文。",
+              "topic": "旅行教会我的事",
+              "min_chars": 200,
+              "pictures": [],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5peF6KGM5pWZ5Lya5oiR55qE5LqLCuS7peWJjeaIkeinieW+l++8jOaXheihjOWwseaYr+aKiumjjuaZr+aLjeS4i+adpe+8jOivgeaYjuiHquW3seWIsOi/h+afkOS4quWcsOaWueOAguecn+ato+S4iui3r+S7peWQjuaJjeWPkeeOsO+8jOaXhemAlOS4reacgOmavuW/mOeahO+8jOW+gOW+gOS4jeaYr+iRl+WQjeeahOaZr+eCue+8jOiAjOaYr+mCo+S6m+mcgOimgeiHquW3seWBmuWGs+WumueahOaXtuWIu+OAggrmnInkuIDmrKHmiJHlnKjkuIDkuKrkuI3nhp/mgonnmoTlsI/plYfovazplJnkuobot6/vvIzlj6rlpb3lkJHot6/ovrnnmoTkurrpl67ot6/jgILlr7nmlrnkuI3ku4XmjIfmmI7mlrnlkJHvvIzov5jmj5DphpLmiJHlk6rlrrblupfnmoTpnaLmm7TpgILlkIjkuIDkuKrkurrlkIPjgILpgqPlpKnmiJHmsqHmnInlnZDkuIrovablsLHotbDvvIzogIzmmK/mhaLmhaLotbDlrozkuIDmnaHlsI/ooZfvvIzlkKzliLDkuI3lkIznmoTlj6Ppn7PvvIzkuZ/lrabkvJrlnKjpmYznlJ/njq/looPph4zkv53mjIHnpLzosozlkozogJDlv4PjgILml4XooYzov5jorqnmiJHnnIvop4HvvIzorqHliJLlvojph43opoHvvIzkvYborqHliJLkuYvlpJbnmoTlj5jljJblubbkuI3lj6/mgJXvvIzlj6ropoHlhrfpnZnlpITnkIbvvIzluLjluLjkvJrlvpfliLDmhI/mg7PkuI3liLDnmoTmlLbojrfjgIIK5b2T54S277yM5peF6KGM5LiN5piv6YCD6YG/5pel5bi455qE55CG55Sx44CC5a6D5pWZ5Lya5oiR55qE77yM5piv5oqK55y85YWJ5pS+5a6977yM5oqK6ISa5q2l5pS+5oWi77yM5bm25Zyo5Zue5Yiw54af5oKJ55qE55Sf5rS75ZCO77yM5LuN54S25L+d55WZ6YKj5Lu95oS/5oSP6K+i6Zeu44CB5oS/5oSP6KeC5a+f55qE5Lmg5oOv44CC6L+Z5qC377yM5LiA5qyh5Ye66KGM5omN55yf5q2j55WZ5LiL5LqG5q+U54Wn54mH5pu06ZW/5LmF55qE5Lic6KW/44CC"
+              ],
+              "grading": "Open response. Model essay is printed in the answer booklet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers_obfuscation": "b64"
+}

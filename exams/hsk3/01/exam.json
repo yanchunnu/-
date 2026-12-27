@@ -1,0 +1,3333 @@
+{
+  "level": 3,
+  "set": 1,
+  "title": "HSK 3.0 三级 全真模拟试卷（一）",
+  "language": "zh",
+  "exam_kind": "written",
+  "item_count": 70,
+  "structure_page": {
+    "source": "问题 booklet page titled 考试结构",
+    "columns": [
+      "题型",
+      "部分",
+      "题量",
+      "合计",
+      "时长"
+    ],
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null. The printed total includes the separate speaking exam, which is not in this written bundle.",
+    "total_items": 70,
+    "total_time": "全部考试时间约为83分钟。",
+    "printed_total_including_speaking": 85
+  },
+  "scoring": {
+    "points_printed_on_structure_page": false,
+    "points_per_item": null,
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-60 by exact letter match. Items 61-70 are text input with model answers.",
+    "objective_item_range": [
+      1,
+      60
+    ]
+  },
+  "audio": {
+    "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=3&set=1",
+    "player_wiring": "hsk-listening.html plays hsk3-set01-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "tracks": [
+      {
+        "file": "hsk3-set01-full.mp3",
+        "role": "full listening + speaking",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "duration_sec": 2084.976,
+        "bytes": 16680140,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk3-set01-full.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk3-set01-full.mp3",
+        "src": "hsk3-set01-full.mp3"
+      },
+      {
+        "file": "hsk3-set01-part1.mp3",
+        "role": "听力 第一部分",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "duration_sec": 294.552,
+        "bytes": 2356748,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk3-set01-part1.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk3-set01-part1.mp3",
+        "src": "hsk3-set01-part1.mp3"
+      },
+      {
+        "file": "hsk3-set01-part2.mp3",
+        "role": "听力 第二部分",
+        "covers_questions": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "duration_sec": 471.996,
+        "bytes": 3776300,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk3-set01-part2.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk3-set01-part2.mp3",
+        "src": "hsk3-set01-part2.mp3"
+      },
+      {
+        "file": "hsk3-set01-part3.mp3",
+        "role": "听力 第三部分",
+        "covers_questions": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "duration_sec": 490.572,
+        "bytes": 3924908,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk3-set01-part3.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk3-set01-part3.mp3",
+        "src": "hsk3-set01-part3.mp3"
+      }
+    ],
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track includes the speaking section after listening."
+  },
+  "images": [
+    {
+      "file": "images/l1_example_A.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 336,
+      "height": 232,
+      "bytes": 4275,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_example_B.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 336,
+      "height": 232,
+      "bytes": 2769,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_example_C.jpg",
+      "used_by": "听力 第一部分 例",
+      "width": 336,
+      "height": 232,
+      "bytes": 5860,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank0_A.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 19317,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank0_B.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 14345,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank0_C.jpg",
+      "used_by": "听力 第一部分",
+      "width": 300,
+      "height": 224,
+      "bytes": 10394,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank0_D.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 19195,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank0_E.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 14860,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank1_A.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 16091,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank1_B.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 14617,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank1_C.jpg",
+      "used_by": "听力 第一部分",
+      "width": 300,
+      "height": 224,
+      "bytes": 16008,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank1_D.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 21240,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/l1_bank1_E.jpg",
+      "used_by": "听力 第一部分",
+      "width": 299,
+      "height": 224,
+      "bytes": 15228,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/writing_example.jpg",
+      "used_by": "书写 第二部分 例",
+      "width": 336,
+      "height": 232,
+      "bytes": 6556,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w66.jpg",
+      "used_by": 66,
+      "width": 288,
+      "height": 216,
+      "bytes": 14344,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w67.jpg",
+      "used_by": 67,
+      "width": 288,
+      "height": 216,
+      "bytes": 13990,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w68.jpg",
+      "used_by": 68,
+      "width": 288,
+      "height": 216,
+      "bytes": 14709,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w69.jpg",
+      "used_by": 69,
+      "width": 288,
+      "height": 216,
+      "bytes": 14438,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w70.jpg",
+      "used_by": 70,
+      "width": 288,
+      "height": 216,
+      "bytes": 16307,
+      "source": "embedded image in the shipped question booklet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "item_count": 30,
+      "item_range": [
+        1,
+        30
+      ],
+      "time": "约23分钟",
+      "section_max_items": 30,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "listening-1",
+          "name": "第一部分",
+          "item_range": [
+            1,
+            10
+          ],
+          "item_count": 10,
+          "instructions": "听对话，选择最匹配的图片。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "女：外面下雪了吗？",
+              "男：当然，你看屋顶都白了。"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "",
+                "image": "images/l1_example_A.jpg"
+              },
+              {
+                "letter": "B",
+                "text": "",
+                "image": "images/l1_example_B.jpg"
+              },
+              {
+                "letter": "C",
+                "text": "",
+                "image": "images/l1_example_C.jpg"
+              }
+            ]
+          },
+          "audio_track": "part1",
+          "banks": [
+            {
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "item_range": [
+                1,
+                5
+              ]
+            },
+            {
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "item_range": [
+                6,
+                10
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": 1,
+              "type": "picture_bank_choice",
+              "stem": "女：她去图书馆做什么？男：她在图书馆借书。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank0_A.jpg",
+                "images/l1_bank0_B.jpg",
+                "images/l1_bank0_C.jpg",
+                "images/l1_bank0_D.jpg",
+                "images/l1_bank0_E.jpg"
+              ],
+              "transcript": [
+                "女：她去图书馆做什么？",
+                "男：她在图书馆借书。"
+              ],
+              "transcript_on_item": 1,
+              "scope": [
+                1,
+                1
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 64.52,
+                "part_track": "part1",
+                "part_track_start_sec": 29.59
+              }
+            },
+            {
+              "number": 2,
+              "type": "picture_bank_choice",
+              "stem": "女：放学了，他怎么还在教室？男：他正在打扫教室。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank0_A.jpg",
+                "images/l1_bank0_B.jpg",
+                "images/l1_bank0_C.jpg",
+                "images/l1_bank0_D.jpg",
+                "images/l1_bank0_E.jpg"
+              ],
+              "transcript": [
+                "女：放学了，他怎么还在教室？",
+                "男：他正在打扫教室。"
+              ],
+              "transcript_on_item": 2,
+              "scope": [
+                2,
+                2
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 90.75,
+                "part_track": "part1",
+                "part_track_start_sec": 55.82
+              }
+            },
+            {
+              "number": 3,
+              "type": "picture_bank_choice",
+              "stem": "女：她今天怎么去学校？男：她骑自行车去学校。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank0_A.jpg",
+                "images/l1_bank0_B.jpg",
+                "images/l1_bank0_C.jpg",
+                "images/l1_bank0_D.jpg",
+                "images/l1_bank0_E.jpg"
+              ],
+              "transcript": [
+                "女：她今天怎么去学校？",
+                "男：她骑自行车去学校。"
+              ],
+              "transcript_on_item": 3,
+              "scope": [
+                3,
+                3
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 118.61,
+                "part_track": "part1",
+                "part_track_start_sec": 83.68
+              }
+            },
+            {
+              "number": 4,
+              "type": "picture_bank_choice",
+              "stem": "女：老师现在在做什么？男：老师在黑板上写字。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank0_A.jpg",
+                "images/l1_bank0_B.jpg",
+                "images/l1_bank0_C.jpg",
+                "images/l1_bank0_D.jpg",
+                "images/l1_bank0_E.jpg"
+              ],
+              "transcript": [
+                "女：老师现在在做什么？",
+                "男：老师在黑板上写字。"
+              ],
+              "transcript_on_item": 4,
+              "scope": [
+                4,
+                4
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 145.07,
+                "part_track": "part1",
+                "part_track_start_sec": 110.14
+              }
+            },
+            {
+              "number": 5,
+              "type": "picture_bank_choice",
+              "stem": "女：他不认识这个词，怎么办？男：他正在查词典。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank0_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank0_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank0_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank0_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank0_E.jpg"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank0_A.jpg",
+                "images/l1_bank0_B.jpg",
+                "images/l1_bank0_C.jpg",
+                "images/l1_bank0_D.jpg",
+                "images/l1_bank0_E.jpg"
+              ],
+              "transcript": [
+                "女：他不认识这个词，怎么办？",
+                "男：他正在查词典。"
+              ],
+              "transcript_on_item": 5,
+              "scope": [
+                5,
+                5
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 171.68,
+                "part_track": "part1",
+                "part_track_start_sec": 136.75
+              }
+            },
+            {
+              "number": 6,
+              "type": "picture_bank_choice",
+              "stem": "女：那两个人在玩儿什么？男：两个人正在打羽毛球。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank1_A.jpg",
+                "images/l1_bank1_B.jpg",
+                "images/l1_bank1_C.jpg",
+                "images/l1_bank1_D.jpg",
+                "images/l1_bank1_E.jpg"
+              ],
+              "transcript": [
+                "女：那两个人在玩儿什么？",
+                "男：两个人正在打羽毛球。"
+              ],
+              "transcript_on_item": 6,
+              "scope": [
+                6,
+                6
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 198.46,
+                "part_track": "part1",
+                "part_track_start_sec": 163.53
+              }
+            },
+            {
+              "number": 7,
+              "type": "picture_bank_choice",
+              "stem": "女：她在听什么？男：她戴着耳机听音乐。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank1_A.jpg",
+                "images/l1_bank1_B.jpg",
+                "images/l1_bank1_C.jpg",
+                "images/l1_bank1_D.jpg",
+                "images/l1_bank1_E.jpg"
+              ],
+              "transcript": [
+                "女：她在听什么？",
+                "男：她戴着耳机听音乐。"
+              ],
+              "transcript_on_item": 7,
+              "scope": [
+                7,
+                7
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 224.76,
+                "part_track": "part1",
+                "part_track_start_sec": 189.83
+              }
+            },
+            {
+              "number": 8,
+              "type": "picture_bank_choice",
+              "stem": "女：他拿着书往哪儿走？男：他拿着书走上楼梯。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank1_A.jpg",
+                "images/l1_bank1_B.jpg",
+                "images/l1_bank1_C.jpg",
+                "images/l1_bank1_D.jpg",
+                "images/l1_bank1_E.jpg"
+              ],
+              "transcript": [
+                "女：他拿着书往哪儿走？",
+                "男：他拿着书走上楼梯。"
+              ],
+              "transcript_on_item": 8,
+              "scope": [
+                8,
+                8
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 250.22,
+                "part_track": "part1",
+                "part_track_start_sec": 215.29
+              }
+            },
+            {
+              "number": 9,
+              "type": "picture_bank_choice",
+              "stem": "女：她会用筷子吗？男：她用筷子吃面条。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank1_A.jpg",
+                "images/l1_bank1_B.jpg",
+                "images/l1_bank1_C.jpg",
+                "images/l1_bank1_D.jpg",
+                "images/l1_bank1_E.jpg"
+              ],
+              "transcript": [
+                "女：她会用筷子吗？",
+                "男：她用筷子吃面条。"
+              ],
+              "transcript_on_item": 9,
+              "scope": [
+                9,
+                9
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 276.68,
+                "part_track": "part1",
+                "part_track_start_sec": 241.75
+              }
+            },
+            {
+              "number": 10,
+              "type": "picture_bank_choice",
+              "stem": "女：他拿着相机拍什么呢？男：他用相机拍一只猫。",
+              "stem_printed": false,
+              "bank_id": "picture_bank_l1_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "",
+                  "image": "images/l1_bank1_A.jpg"
+                },
+                {
+                  "letter": "B",
+                  "text": "",
+                  "image": "images/l1_bank1_B.jpg"
+                },
+                {
+                  "letter": "C",
+                  "text": "",
+                  "image": "images/l1_bank1_C.jpg"
+                },
+                {
+                  "letter": "D",
+                  "text": "",
+                  "image": "images/l1_bank1_D.jpg"
+                },
+                {
+                  "letter": "E",
+                  "text": "",
+                  "image": "images/l1_bank1_E.jpg"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/l1_bank1_A.jpg",
+                "images/l1_bank1_B.jpg",
+                "images/l1_bank1_C.jpg",
+                "images/l1_bank1_D.jpg",
+                "images/l1_bank1_E.jpg"
+              ],
+              "transcript": [
+                "女：他拿着相机拍什么呢？",
+                "男：他用相机拍一只猫。"
+              ],
+              "transcript_on_item": 10,
+              "scope": [
+                10,
+                10
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 302.35,
+                "part_track": "part1",
+                "part_track_start_sec": 267.42
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-2",
+          "name": "第二部分",
+          "item_range": [
+            11,
+            20
+          ],
+          "item_count": 10,
+          "instructions": "听对话和问题，选择正确答案。",
+          "blocks": [
+            {
+              "range_label": "第11-15题",
+              "item_range": [
+                11,
+                15
+              ],
+              "instructions": "听对话和问题，选择正确答案。",
+              "example": {
+                "label": "例",
+                "transcript": [
+                  "男：这家店什么时候开门？",
+                  "女：上午十点才开门。",
+                  "问：这家店几点开门？"
+                ],
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "九点"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "十点"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "十一点"
+                  }
+                ],
+                "answer": "B"
+              }
+            },
+            {
+              "range_label": "第16-20题",
+              "item_range": [
+                16,
+                20
+              ],
+              "instructions": "听对话和问题，选择正确答案。",
+              "example": {
+                "label": "例",
+                "transcript": [
+                  "女：你找到了我的钥匙吗？",
+                  "男：找到了，在门口的小桌子上。",
+                  "问：钥匙在哪儿？"
+                ],
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "书包里"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "门口的桌子上"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "窗户旁边"
+                  }
+                ],
+                "answer": "B"
+              }
+            }
+          ],
+          "audio_track": "part2",
+          "items": [
+            {
+              "number": 11,
+              "type": "dialogue_mcq",
+              "stem": "女：你怎么还没出发？男：我在等小林，我们说好一起去。女：他刚打电话，说十分钟后到。问：男的为什么还没走？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "找不到地方"
+                },
+                {
+                  "letter": "B",
+                  "text": "在等朋友"
+                },
+                {
+                  "letter": "C",
+                  "text": "忘了时间"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：你怎么还没出发？",
+                "男：我在等小林，我们说好一起去。",
+                "女：他刚打电话，说十分钟后到。",
+                "问：男的为什么还没走？"
+              ],
+              "transcript_on_item": 11,
+              "scope": [
+                11,
+                11
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 364.96,
+                "part_track": "part2",
+                "part_track_start_sec": 35.92
+              }
+            },
+            {
+              "number": 12,
+              "type": "dialogue_mcq",
+              "stem": "男：你找到课本了吗？女：找到了，不在桌上，在我的包里。男：那就好。问：东西在哪儿找到的？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "桌上"
+                },
+                {
+                  "letter": "B",
+                  "text": "包里"
+                },
+                {
+                  "letter": "C",
+                  "text": "椅子下面"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你找到课本了吗？",
+                "女：找到了，不在桌上，在我的包里。",
+                "男：那就好。",
+                "问：东西在哪儿找到的？"
+              ],
+              "transcript_on_item": 12,
+              "scope": [
+                12,
+                12
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 406.6,
+                "part_track": "part2",
+                "part_track_start_sec": 77.55
+              }
+            },
+            {
+              "number": 13,
+              "type": "dialogue_mcq",
+              "stem": "女：从这里去图书馆远吗？男：走路要四十分钟，骑车只要十五分钟。女：那我骑车去吧。问：女的选择怎么去？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "走路"
+                },
+                {
+                  "letter": "B",
+                  "text": "骑自行车"
+                },
+                {
+                  "letter": "C",
+                  "text": "坐地铁"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：从这里去图书馆远吗？",
+                "男：走路要四十分钟，骑车只要十五分钟。",
+                "女：那我骑车去吧。",
+                "问：女的选择怎么去？"
+              ],
+              "transcript_on_item": 13,
+              "scope": [
+                13,
+                13
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 444.9,
+                "part_track": "part2",
+                "part_track_start_sec": 115.86
+              }
+            },
+            {
+              "number": 14,
+              "type": "dialogue_mcq",
+              "stem": "男：书店今天几点关门？女：平时六点，今天提前一个小时。男：那我们快一点儿吧。问：今天几点关门？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "五点"
+                },
+                {
+                  "letter": "B",
+                  "text": "七点"
+                },
+                {
+                  "letter": "C",
+                  "text": "六点"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：书店今天几点关门？",
+                "女：平时六点，今天提前一个小时。",
+                "男：那我们快一点儿吧。",
+                "问：今天几点关门？"
+              ],
+              "transcript_on_item": 14,
+              "scope": [
+                14,
+                14
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 486.53,
+                "part_track": "part2",
+                "part_track_start_sec": 157.48
+              }
+            },
+            {
+              "number": 15,
+              "type": "dialogue_mcq",
+              "stem": "女：你几点去图书馆？男：本来想8点走，现在有点儿事，要晚半个小时。问：男的现在打算几点走？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "9点"
+                },
+                {
+                  "letter": "B",
+                  "text": "8点"
+                },
+                {
+                  "letter": "C",
+                  "text": "8点半"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：你几点去图书馆？",
+                "男：本来想8点走，现在有点儿事，要晚半个小时。",
+                "问：男的现在打算几点走？"
+              ],
+              "transcript_on_item": 15,
+              "scope": [
+                15,
+                15
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 526.12,
+                "part_track": "part2",
+                "part_track_start_sec": 197.07
+              }
+            },
+            {
+              "number": 16,
+              "type": "dialogue_mcq",
+              "stem": "女：这是给谁买的词典？男：给我姐姐的，我自己已经有了。问：东西是给谁的？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "妈妈"
+                },
+                {
+                  "letter": "B",
+                  "text": "姐姐"
+                },
+                {
+                  "letter": "C",
+                  "text": "自己"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：这是给谁买的词典？",
+                "男：给我姐姐的，我自己已经有了。",
+                "问：东西是给谁的？"
+              ],
+              "transcript_on_item": 16,
+              "scope": [
+                16,
+                16
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 598.91,
+                "part_track": "part2",
+                "part_track_start_sec": 269.86
+              }
+            },
+            {
+              "number": 17,
+              "type": "dialogue_mcq",
+              "stem": "男：你昨天去图书馆了吗？女：没有，我不太舒服，在家休息了一天。男：现在好些了吗？女：已经好多了。问：女的昨天在哪里？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "公司"
+                },
+                {
+                  "letter": "B",
+                  "text": "家里"
+                },
+                {
+                  "letter": "C",
+                  "text": "图书馆"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你昨天去图书馆了吗？",
+                "女：没有，我不太舒服，在家休息了一天。",
+                "男：现在好些了吗？",
+                "女：已经好多了。",
+                "问：女的昨天在哪里？"
+              ],
+              "transcript_on_item": 17,
+              "scope": [
+                17,
+                17
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 633.72,
+                "part_track": "part2",
+                "part_track_start_sec": 304.67
+              }
+            },
+            {
+              "number": 18,
+              "type": "dialogue_mcq",
+              "stem": "女：这个多少钱？男：一个40元，买两个一共便宜十元。女：那我要两个。问：女的一共要付多少钱？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "80元"
+                },
+                {
+                  "letter": "B",
+                  "text": "30元"
+                },
+                {
+                  "letter": "C",
+                  "text": "70元"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "女：这个多少钱？",
+                "男：一个40元，买两个一共便宜十元。",
+                "女：那我要两个。",
+                "问：女的一共要付多少钱？"
+              ],
+              "transcript_on_item": 18,
+              "scope": [
+                18,
+                18
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 679.02,
+                "part_track": "part2",
+                "part_track_start_sec": 349.98
+              }
+            },
+            {
+              "number": 19,
+              "type": "dialogue_mcq",
+              "stem": "男：你觉得写汉字难吗？女：开始觉得难，朋友教了我几次，现在觉得挺简单。问：女的现在觉得怎么样？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "没有意思"
+                },
+                {
+                  "letter": "B",
+                  "text": "挺简单"
+                },
+                {
+                  "letter": "C",
+                  "text": "越来越难"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你觉得写汉字难吗？",
+                "女：开始觉得难，朋友教了我几次，现在觉得挺简单。",
+                "问：女的现在觉得怎么样？"
+              ],
+              "transcript_on_item": 19,
+              "scope": [
+                19,
+                19
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 719.88,
+                "part_track": "part2",
+                "part_track_start_sec": 390.83
+              }
+            },
+            {
+              "number": 20,
+              "type": "dialogue_mcq",
+              "stem": "男：你周末还去复习汉语吗？女：这周不去了，我要陪妈妈去医院检查。男：好的，我知道了。问：女的周末要做什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "复习汉语"
+                },
+                {
+                  "letter": "B",
+                  "text": "和同学看电影"
+                },
+                {
+                  "letter": "C",
+                  "text": "陪妈妈去医院检查"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "男：你周末还去复习汉语吗？",
+                "女：这周不去了，我要陪妈妈去医院检查。",
+                "男：好的，我知道了。",
+                "问：女的周末要做什么？"
+              ],
+              "transcript_on_item": 20,
+              "scope": [
+                20,
+                20
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 758.72,
+                "part_track": "part2",
+                "part_track_start_sec": 429.67
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-3",
+          "name": "第三部分",
+          "item_range": [
+            21,
+            30
+          ],
+          "item_count": 10,
+          "instructions": "听短文和问题，选择正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "雨停以后，爷爷把椅子搬到院子里。他坐在那里看报纸，直到吃晚饭才回来。",
+              "问：爷爷在院子里做什么？"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "看报纸"
+              },
+              {
+                "letter": "B",
+                "text": "吃晚饭"
+              },
+              {
+                "letter": "C",
+                "text": "搬桌子"
+              }
+            ],
+            "answer": "A"
+          },
+          "audio_track": "part3",
+          "items": [
+            {
+              "number": 21,
+              "type": "passage_mcq",
+              "stem": "小张已经学了2个月汉语。他每天记五个新词，还用这些词写句子。虽然每天学得不多，但是他一直没有停下来。问：小张的学习方法是什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只记词不写句子"
+                },
+                {
+                  "letter": "B",
+                  "text": "只在考试前学习"
+                },
+                {
+                  "letter": "C",
+                  "text": "每天坚持学一点儿"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "小张已经学了2个月汉语。他每天记五个新词，还用这些词写句子。虽然每天学得不多，但是他一直没有停下来。",
+                "问：小张的学习方法是什么？"
+              ],
+              "transcript_on_item": 21,
+              "scope": [
+                21,
+                21
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 841.61,
+                "part_track": "part3",
+                "part_track_start_sec": 41.01
+              }
+            },
+            {
+              "number": 22,
+              "type": "passage_mcq",
+              "stem": "朋友送给我一本旧词典。虽然不是新的，但是还能用。我觉得礼物重要的不是价钱，而是朋友的心意。问：说话人看重什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一定要新的"
+                },
+                {
+                  "letter": "B",
+                  "text": "礼物的价钱"
+                },
+                {
+                  "letter": "C",
+                  "text": "朋友的心意"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "朋友送给我一本旧词典。虽然不是新的，但是还能用。我觉得礼物重要的不是价钱，而是朋友的心意。",
+                "问：说话人看重什么？"
+              ],
+              "transcript_on_item": 22,
+              "scope": [
+                22,
+                22
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 885.19,
+                "part_track": "part3",
+                "part_track_start_sec": 84.59
+              }
+            },
+            {
+              "number": 23,
+              "type": "passage_mcq",
+              "stem": "教室里有一个小书架，同学们可以把自己看过的书放上去，也可以拿别人的书看。这样不用花钱，也能读到不同的书。问：这个书架有什么作用？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "让同学交换书看"
+                },
+                {
+                  "letter": "B",
+                  "text": "放老师的作业"
+                },
+                {
+                  "letter": "C",
+                  "text": "卖新书"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "教室里有一个小书架，同学们可以把自己看过的书放上去，也可以拿别人的书看。这样不用花钱，也能读到不同的书。",
+                "问：这个书架有什么作用？"
+              ],
+              "transcript_on_item": 23,
+              "scope": [
+                23,
+                23
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 929.16,
+                "part_track": "part3",
+                "part_track_start_sec": 128.57
+              }
+            },
+            {
+              "number": 24,
+              "type": "passage_mcq",
+              "stem": "学校的汉语角以前只有周三有活动。最近报名的人多了，老师又加了周五下午。大家每周有两次练习机会。问：现在每周有几次活动？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一次"
+                },
+                {
+                  "letter": "B",
+                  "text": "两次"
+                },
+                {
+                  "letter": "C",
+                  "text": "五次"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "学校的汉语角以前只有周三有活动。最近报名的人多了，老师又加了周五下午。大家每周有两次练习机会。",
+                "问：现在每周有几次活动？"
+              ],
+              "transcript_on_item": 24,
+              "scope": [
+                24,
+                24
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 973.0,
+                "part_track": "part3",
+                "part_track_start_sec": 172.4
+              }
+            },
+            {
+              "number": 25,
+              "type": "passage_mcq",
+              "stem": "这个星期日，我们班要一起去图书馆。请大家八点在学校门口见面，带一瓶水。八点十分出发，迟到的同学要自己过去。问：大家在哪里见面？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "自己家里"
+                },
+                {
+                  "letter": "B",
+                  "text": "图书馆"
+                },
+                {
+                  "letter": "C",
+                  "text": "学校门口"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "这个星期日，我们班要一起去图书馆。请大家八点在学校门口见面，带一瓶水。八点十分出发，迟到的同学要自己过去。",
+                "问：大家在哪里见面？"
+              ],
+              "transcript_on_item": 25,
+              "scope": [
+                25,
+                25
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1019.0,
+                "part_track": "part3",
+                "part_track_start_sec": 218.41
+              }
+            },
+            {
+              "number": 26,
+              "type": "passage_mcq",
+              "stem": "小王报名参加了一个活动，本来要交50元。因为他是学生，只需要交一半。他带好学生卡，准备明天去交钱。问：为什么可以少交钱？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "因为他来得早"
+                },
+                {
+                  "letter": "B",
+                  "text": "因为活动取消了"
+                },
+                {
+                  "letter": "C",
+                  "text": "因为他是学生"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "小王报名参加了一个活动，本来要交50元。因为他是学生，只需要交一半。他带好学生卡，准备明天去交钱。",
+                "问：为什么可以少交钱？"
+              ],
+              "transcript_on_item": 26,
+              "scope": [
+                26,
+                26
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1064.46,
+                "part_track": "part3",
+                "part_track_start_sec": 263.86
+              }
+            },
+            {
+              "number": 27,
+              "type": "passage_mcq",
+              "stem": "学校要选两位同学参加唱歌比赛。小兰唱得很好，但是她想把机会给第一次参加的同学，自己负责帮助他们练习。问：小兰决定做什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助别人练习"
+                },
+                {
+                  "letter": "B",
+                  "text": "自己参加比赛"
+                },
+                {
+                  "letter": "C",
+                  "text": "不再唱歌"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "学校要选两位同学参加唱歌比赛。小兰唱得很好，但是她想把机会给第一次参加的同学，自己负责帮助他们练习。",
+                "问：小兰决定做什么？"
+              ],
+              "transcript_on_item": 27,
+              "scope": [
+                27,
+                27
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1109.92,
+                "part_track": "part3",
+                "part_track_start_sec": 309.32
+              }
+            },
+            {
+              "number": 28,
+              "type": "passage_mcq",
+              "stem": "今天老师让每个同学介绍自己的家乡。小周准备了很多照片，讲得很清楚。同学们听了以后，都想去他的家乡看看。问：小周介绍了什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一家饭馆"
+                },
+                {
+                  "letter": "B",
+                  "text": "学习方法"
+                },
+                {
+                  "letter": "C",
+                  "text": "自己的家乡"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "今天老师让每个同学介绍自己的家乡。小周准备了很多照片，讲得很清楚。同学们听了以后，都想去他的家乡看看。",
+                "问：小周介绍了什么？"
+              ],
+              "transcript_on_item": 28,
+              "scope": [
+                28,
+                28
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1153.5,
+                "part_track": "part3",
+                "part_track_start_sec": 352.9
+              }
+            },
+            {
+              "number": 29,
+              "type": "passage_mcq",
+              "stem": "我们2个人约好周末一起做饭。有人买菜，有人洗菜，我负责做汤。大家一起动手，不久饭就做好了，我们都吃得很开心。问：这段话主要说什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "大家一起合作做饭"
+                },
+                {
+                  "letter": "B",
+                  "text": "饭馆的菜很贵"
+                },
+                {
+                  "letter": "C",
+                  "text": "一个人准备所有东西"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "我们2个人约好周末一起做饭。有人买菜，有人洗菜，我负责做汤。大家一起动手，不久饭就做好了，我们都吃得很开心。",
+                "问：这段话主要说什么？"
+              ],
+              "transcript_on_item": 29,
+              "scope": [
+                29,
+                29
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1200.02,
+                "part_track": "part3",
+                "part_track_start_sec": 399.42
+              }
+            },
+            {
+              "number": 30,
+              "type": "passage_mcq",
+              "stem": "上周老师让我们写十个句子。我写完没有检查，错了三个。这次我写好以后又认真看了一遍，一个错误也没有。问：这次为什么没有写错？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老师替他写了"
+                },
+                {
+                  "letter": "B",
+                  "text": "写完认真检查了"
+                },
+                {
+                  "letter": "C",
+                  "text": "只写了三个句子"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "transcript": [
+                "上周老师让我们写十个句子。我写完没有检查，错了三个。这次我写好以后又认真看了一遍，一个错误也没有。",
+                "问：这次为什么没有写错？"
+              ],
+              "transcript_on_item": 30,
+              "scope": [
+                30,
+                30
+              ],
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1245.51,
+                "part_track": "part3",
+                "part_track_start_sec": 444.91
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "item_count": 30,
+      "item_range": [
+        31,
+        60
+      ],
+      "time": "30分钟",
+      "section_max_items": 30,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "reading-1",
+          "name": "第一部分",
+          "item_range": [
+            31,
+            40
+          ],
+          "item_count": 10,
+          "instructions": "请选择与题目相对应的句子。每个选项只能用一次。",
+          "example": {
+            "label": "例",
+            "printed": "例：你的眼镜在哪儿？（F）",
+            "answer": "F"
+          },
+          "banks": [
+            {
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                31,
+                35
+              ],
+              "range_label": "第31-35题"
+            },
+            {
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                36,
+                40
+              ],
+              "range_label": "第36-40题"
+            }
+          ],
+          "type": "句子匹配",
+          "items": [
+            {
+              "number": 31,
+              "type": "句子匹配",
+              "stem": "你借的书什么时候还？（）",
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5LiL5ZGo5LiA77yM5oiR6L+Y5rKh5pyJ55yL5a6M44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 32,
+              "type": "句子匹配",
+              "stem": "这道数学题你会做吗？（）",
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5Lya77yM5oiR5p2l57uZ5L2g6K6y5LiA5LiL44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 33,
+              "type": "句子匹配",
+              "stem": "你为什么没去上课？（）",
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5oiR5Y+R54On5LqG77yM5Zyo5a625LyR5oGv44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 34,
+              "type": "句子匹配",
+              "stem": "我们在哪儿见面？（）",
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5bCx5Zyo5a2m5qCh6Zeo5Y+j5ZCn44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 35,
+              "type": "句子匹配",
+              "stem": "你的汉语怎么学得这么好？（）",
+              "bank_id": "sentence_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "我发烧了，在家休息。"
+                },
+                {
+                  "letter": "B",
+                  "text": "就在学校门口吧。"
+                },
+                {
+                  "letter": "C",
+                  "text": "会，我来给你讲一下。"
+                },
+                {
+                  "letter": "D",
+                  "text": "下周一，我还没有看完。"
+                },
+                {
+                  "letter": "E",
+                  "text": "我每天都跟同学练习。"
+                },
+                {
+                  "letter": "F",
+                  "text": "在窗户旁边。"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5oiR5q+P5aSp6YO96Lef5ZCM5a2m57uD5Lmg44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 36,
+              "type": "句子匹配",
+              "stem": "这本书是你的吗？（）",
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5LiN5piv77yM5piv6ICB5biI55qE44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 37,
+              "type": "句子匹配",
+              "stem": "下课后一起去打球吧。（）",
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5aW977yM5oiR5YWI5Zue5Y675ou/6L+Q5Yqo6Z6L44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 38,
+              "type": "句子匹配",
+              "stem": "你考试准备得怎么样了？（）",
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5beu5LiN5aSa5LqG77yM6L+Y5pyJ5LiA6K++5rKh5aSN5Lmg44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 39,
+              "type": "句子匹配",
+              "stem": "这个字怎么读？（）",
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5oiR5Lmf5LiN6K6k6K+G77yM5p+l5LiA5LiL6K+N5YW45ZCn44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 40,
+              "type": "句子匹配",
+              "stem": "教室里可以吃东西吗？（）",
+              "bank_id": "sentence_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "差不多了，还有一课没复习。"
+                },
+                {
+                  "letter": "B",
+                  "text": "好，我先回去拿运动鞋。"
+                },
+                {
+                  "letter": "C",
+                  "text": "我也不认识，查一下词典吧。"
+                },
+                {
+                  "letter": "D",
+                  "text": "不是，是老师的。"
+                },
+                {
+                  "letter": "E",
+                  "text": "不可以，请到外面吃。"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5LiN5Y+v5Lul77yM6K+35Yiw5aSW6Z2i5ZCD44CC",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-2",
+          "name": "第二部分",
+          "item_range": [
+            41,
+            50
+          ],
+          "item_count": 10,
+          "instructions": "请选择合适的词语填空。每个选项只能用一次。",
+          "example": {
+            "label": "例",
+            "printed": "例：我们坐（F）上楼吧。",
+            "answer": "F"
+          },
+          "banks": [
+            {
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                41,
+                45
+              ],
+              "range_label": "第41-45题"
+            },
+            {
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                46,
+                50
+              ],
+              "range_label": "第46-50题"
+            }
+          ],
+          "type": "选词填空",
+          "items": [
+            {
+              "number": 41,
+              "type": "选词填空",
+              "stem": "他的（）是老师。",
+              "stem_lines": [
+                "他的（）是老师。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:54ix5Lq6",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 42,
+              "type": "选词填空",
+              "stem": "教室里很（）。",
+              "stem_lines": [
+                "教室里很（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5a6J6Z2Z",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 43,
+              "type": "选词填空",
+              "stem": "走路要注意（）。",
+              "stem_lines": [
+                "走路要注意（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5a6J5YWo",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 44,
+              "type": "选词填空",
+              "stem": "那位（）是我妈妈的朋友。",
+              "stem_lines": [
+                "那位（）是我妈妈的朋友。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:6Zi/5aeo",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 45,
+              "type": "选词填空",
+              "stem": "这个问题有（）解决。",
+              "stem_lines": [
+                "这个问题有（）解决。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "办法"
+                },
+                {
+                  "letter": "B",
+                  "text": "安全"
+                },
+                {
+                  "letter": "C",
+                  "text": "阿姨"
+                },
+                {
+                  "letter": "D",
+                  "text": "爱人"
+                },
+                {
+                  "letter": "E",
+                  "text": "安静"
+                },
+                {
+                  "letter": "F",
+                  "text": "电梯"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5Yqe5rOV",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 46,
+              "type": "选词填空",
+              "stem": "老师在（）。",
+              "stem_lines": [
+                "老师在（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5Yqe5YWs5a6k",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 47,
+              "type": "选词填空",
+              "stem": "谢谢你的（）。",
+              "stem_lines": [
+                "谢谢你的（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5biu5Yqp",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 48,
+              "type": "选词填空",
+              "stem": "我们（）有四十人。",
+              "stem_lines": [
+                "我们（）有四十人。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:54+t57qn",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 49,
+              "type": "选词填空",
+              "stem": "我们下个月（）。",
+              "stem_lines": [
+                "我们下个月（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5pCs5a62",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 50,
+              "type": "选词填空",
+              "stem": "我等了他（）。",
+              "stem_lines": [
+                "我等了他（）。"
+              ],
+              "blank": "（　　）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助"
+                },
+                {
+                  "letter": "B",
+                  "text": "办公室"
+                },
+                {
+                  "letter": "C",
+                  "text": "半天"
+                },
+                {
+                  "letter": "D",
+                  "text": "搬家"
+                },
+                {
+                  "letter": "E",
+                  "text": "班级"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5Y2K5aSp",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-3",
+          "name": "第三部分",
+          "item_range": [
+            51,
+            60
+          ],
+          "item_count": 10,
+          "instructions": "阅读短文，选出正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "昨晚刮了很大的风。今天早上，院子里有很多落叶。小林拿着扫帚出去帮爷爷。",
+            "stem": "昨晚的天气怎么样？",
+            "options": [
+              {
+                "letter": "A",
+                "text": "下了雪"
+              },
+              {
+                "letter": "B",
+                "text": "刮了大风"
+              },
+              {
+                "letter": "C",
+                "text": "非常热"
+              }
+            ],
+            "answer": "B"
+          },
+          "items": [
+            {
+              "number": 51,
+              "type": "reading_mcq",
+              "passage": "小李本来想坐公共汽车去学校，可是今天起晚了，最后叫了出租车。",
+              "stem": "小李今天怎么去学校？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "坐出租车"
+                },
+                {
+                  "letter": "B",
+                  "text": "骑自行车"
+                },
+                {
+                  "letter": "C",
+                  "text": "坐公共汽车"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 51,
+              "scope": [
+                51,
+                51
+              ]
+            },
+            {
+              "number": 52,
+              "type": "reading_mcq",
+              "passage": "汉语课九点开始。老师请大家提前十分钟到教室，先准备好课本。",
+              "stem": "学生应该几点到教室？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "八点五十分"
+                },
+                {
+                  "letter": "B",
+                  "text": "九点半"
+                },
+                {
+                  "letter": "C",
+                  "text": "九点十分"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 52,
+              "scope": [
+                52,
+                52
+              ]
+            },
+            {
+              "number": 53,
+              "type": "reading_mcq",
+              "passage": "小王的数学成绩很好，但是他觉得汉语听力比较难，所以每天听半小时录音。",
+              "stem": "小王想提高什么？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "汉语听力"
+                },
+                {
+                  "letter": "B",
+                  "text": "跑步水平"
+                },
+                {
+                  "letter": "C",
+                  "text": "数学成绩"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 53,
+              "scope": [
+                53,
+                53
+              ]
+            },
+            {
+              "number": 54,
+              "type": "reading_mcq",
+              "passage": "这本词典是老师的，不是我的。我借了一个星期，明天就要还给老师。",
+              "stem": "词典是谁的？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老师的"
+                },
+                {
+                  "letter": "B",
+                  "text": "说话人的"
+                },
+                {
+                  "letter": "C",
+                  "text": "同学的"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 54,
+              "scope": [
+                54,
+                54
+              ]
+            },
+            {
+              "number": 55,
+              "type": "reading_mcq",
+              "passage": "我们班原来有二十个学生。这个学期又来了两位留学生，现在教室里更热闹了。",
+              "stem": "现在班里有多少学生？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "二十二个"
+                },
+                {
+                  "letter": "B",
+                  "text": "二十个"
+                },
+                {
+                  "letter": "C",
+                  "text": "十八个"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 55,
+              "scope": [
+                55,
+                55
+              ]
+            },
+            {
+              "number": 56,
+              "type": "reading_mcq",
+              "passage": "小陈把作业做完了，却忘了带来。老师让他明天交，不用今天回家拿。",
+              "stem": "小陈明天要做什么？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "参加比赛"
+                },
+                {
+                  "letter": "B",
+                  "text": "回家拿书"
+                },
+                {
+                  "letter": "C",
+                  "text": "交作业"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                56
+              ]
+            },
+            {
+              "number": 57,
+              "type": "reading_mcq",
+              "passage": "图书馆二楼可以看书，三楼可以用电脑。小周要查一些资料，所以直接去了三楼。",
+              "stem": "小周去了哪里？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "三楼"
+                },
+                {
+                  "letter": "B",
+                  "text": "二楼"
+                },
+                {
+                  "letter": "C",
+                  "text": "一楼"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 57,
+              "scope": [
+                57,
+                57
+              ]
+            },
+            {
+              "number": 58,
+              "type": "reading_mcq",
+              "passage": "明天下午没有体育课，改上历史课。请大家带历史书，不用带运动鞋。",
+              "stem": "明天下午上什么课？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "音乐课"
+                },
+                {
+                  "letter": "B",
+                  "text": "历史课"
+                },
+                {
+                  "letter": "C",
+                  "text": "体育课"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 58,
+              "scope": [
+                58,
+                58
+              ]
+            },
+            {
+              "number": 59,
+              "type": "reading_mcq",
+              "passage": "小林以前不敢用汉语回答问题，现在每天和同学练习，已经能说得很清楚了。",
+              "stem": "小林现在怎么样？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "说得更好了"
+                },
+                {
+                  "letter": "B",
+                  "text": "不愿意练习"
+                },
+                {
+                  "letter": "C",
+                  "text": "听不懂汉语"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 59,
+              "scope": [
+                59,
+                59
+              ]
+            },
+            {
+              "number": 60,
+              "type": "reading_mcq",
+              "passage": "老师说这次考试不难，只要认真看题，就能回答。最重要的是不要太着急。",
+              "stem": "老师提醒大家什么？",
+              "stem_printed_marker": "★",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "不用准备"
+                },
+                {
+                  "letter": "B",
+                  "text": "快一点交卷"
+                },
+                {
+                  "letter": "C",
+                  "text": "认真看题"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "passage_on_item": 60,
+              "scope": [
+                60,
+                60
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "书写",
+      "item_count": 10,
+      "item_range": [
+        61,
+        70
+      ],
+      "time": "20分钟",
+      "section_max_items": 10,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "writing-1",
+          "name": "第一部分",
+          "item_range": [
+            61,
+            65
+          ],
+          "item_count": 5,
+          "instructions": "根据拼音，在空格中写出正确的汉字。",
+          "example": {
+            "label": "例",
+            "printed": "她的姐姐是一名医生。",
+            "pinyin": "jiě jie",
+            "answer": "姐"
+          },
+          "items": [
+            {
+              "number": 61,
+              "type": "拼音写汉字",
+              "stem": "爸爸在看＿＿。",
+              "pinyin": "bào zhǐ",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5oql57q4",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5oql57q4"
+              ]
+            },
+            {
+              "number": 62,
+              "type": "拼音写汉字",
+              "stem": "冬天＿＿很冷。",
+              "pinyin": "běi fāng",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5YyX5pa5",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5YyX5pa5"
+              ]
+            },
+            {
+              "number": 63,
+              "type": "拼音写汉字",
+              "stem": "冰＿＿了水。",
+              "pinyin": "biàn chéng",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5Y+Y5oiQ",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5Y+Y5oiQ"
+              ]
+            },
+            {
+              "number": 64,
+              "type": "拼音写汉字",
+              "stem": "这个城市＿＿很大。",
+              "pinyin": "biàn huà",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:5Y+Y5YyW",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5Y+Y5YyW"
+              ]
+            },
+            {
+              "number": 65,
+              "type": "拼音写汉字",
+              "stem": "学生们在＿＿节目。",
+              "pinyin": "biǎo yǎn",
+              "blank": "＿＿",
+              "options": [],
+              "answer": "b64:6KGo5ryU",
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:6KGo5ryU"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "writing-2",
+          "name": "第二部分",
+          "item_range": [
+            66,
+            70
+          ],
+          "item_count": 5,
+          "instructions": "请用所给词语，根据图片写一个完整的句子。",
+          "example": {
+            "label": "例",
+            "hint": "洗",
+            "model_answer": "他正在洗杯子。",
+            "pictures": [
+              "images/writing_example.jpg"
+            ]
+          },
+          "items": [
+            {
+              "number": 66,
+              "type": "看图写句",
+              "printed_task": "请用所给词语，根据图片写一个完整的句子。",
+              "hint": "笔记",
+              "stem": "笔记",
+              "pictures": [
+                "images/w66.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5aW55LiK6K++5pe26K6k55yf5YGa56yU6K6w44CC"
+              ],
+              "grading": "Open response. Compare with the model sentence."
+            },
+            {
+              "number": 67,
+              "type": "看图写句",
+              "printed_task": "请用所给词语，根据图片写一个完整的句子。",
+              "hint": "练习",
+              "stem": "练习",
+              "pictures": [
+                "images/w67.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5LuW5q2j5Zyo57uD5Lmg5YaZ5rGJ5a2X44CC"
+              ],
+              "grading": "Open response. Compare with the model sentence."
+            },
+            {
+              "number": 68,
+              "type": "看图写句",
+              "printed_task": "请用所给词语，根据图片写一个完整的句子。",
+              "hint": "帮助",
+              "stem": "帮助",
+              "pictures": [
+                "images/w68.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:6ICB5biI5biu5Yqp5a2m55Sf5YGa5pWw5a2m6aKY44CC"
+              ],
+              "grading": "Open response. Compare with the model sentence."
+            },
+            {
+              "number": 69,
+              "type": "看图写句",
+              "printed_task": "请用所给词语，根据图片写一个完整的句子。",
+              "hint": "还",
+              "stem": "还",
+              "pictures": [
+                "images/w69.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5LuW5oqK5Lmm6L+Y57uZ5ZCM5a2m44CC"
+              ],
+              "grading": "Open response. Compare with the model sentence."
+            },
+            {
+              "number": 70,
+              "type": "看图写句",
+              "printed_task": "请用所给词语，根据图片写一个完整的句子。",
+              "hint": "参加",
+              "stem": "参加",
+              "pictures": [
+                "images/w70.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5aW55Y+C5Yqg5a2m5qCh55qE6LeR5q2l5q+U6LWb44CC"
+              ],
+              "grading": "Open response. Compare with the model sentence."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers_obfuscation": "b64"
+}

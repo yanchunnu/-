@@ -19,6 +19,7 @@
         (part.items || []).forEach(function (item) {
           item.answer = revealValue(item.answer);
           item.answer_text = revealValue(item.answer_text);
+          item.completed_character = revealValue(item.completed_character);
           item.model_answers = revealValue(item.model_answers);
           item.model_answer = revealValue(item.model_answer);
         });
