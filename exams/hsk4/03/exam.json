@@ -1,0 +1,3423 @@
+{
+  "level": 4,
+  "set": 3,
+  "title": "HSK 3.0 四级 全真模拟试卷（三）",
+  "language": "zh",
+  "exam_kind": "written",
+  "item_count": 70,
+  "structure_page": {
+    "source": "问题 booklet page titled 考试结构",
+    "columns": [
+      "题型",
+      "部分",
+      "题量",
+      "合计",
+      "时长"
+    ],
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null. The printed total includes the separate speaking exam, which is not in this written bundle.",
+    "total_items": 70,
+    "total_time": "全部考试时间约为80分钟。",
+    "printed_total_including_speaking": 75
+  },
+  "scoring": {
+    "points_printed_on_structure_page": false,
+    "points_per_item": null,
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-64 by exact letter match. Items 65-70 are open responses with model answers and are not letter-scored.",
+    "objective_item_range": [
+      1,
+      64
+    ]
+  },
+  "audio": {
+    "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=4&set=3",
+    "player_wiring": "hsk-listening.html plays hsk4-set03-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "tracks": [
+      {
+        "file": "hsk4-set03-full.mp3",
+        "role": "full listening + speaking",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "duration_sec": 1813.68,
+        "bytes": 14509772,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk4-set03-full.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set03-full.mp3",
+        "src": "hsk4-set03-full.mp3"
+      },
+      {
+        "file": "hsk4-set03-part1.mp3",
+        "role": "听力 第一部分",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "duration_sec": 514.728,
+        "bytes": 4118156,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk4-set03-part1.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set03-part1.mp3",
+        "src": "hsk4-set03-part1.mp3"
+      },
+      {
+        "file": "hsk4-set03-part2.mp3",
+        "role": "听力 第二部分",
+        "covers_questions": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "duration_sec": 724.032,
+        "bytes": 5792588,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk4-set03-part2.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set03-part2.mp3",
+        "src": "hsk4-set03-part2.mp3"
+      }
+    ],
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track includes the speaking section after listening."
+  },
+  "images": [
+    {
+      "file": "images/writing_example.jpg",
+      "used_by": "书写 第一部分 例",
+      "width": 380,
+      "height": 175,
+      "bytes": 7972,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w65.jpg",
+      "used_by": 65,
+      "width": 430,
+      "height": 287,
+      "bytes": 25651,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w66.jpg",
+      "used_by": 66,
+      "width": 431,
+      "height": 287,
+      "bytes": 24099,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w67.jpg",
+      "used_by": 67,
+      "width": 430,
+      "height": 288,
+      "bytes": 29502,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w68.jpg",
+      "used_by": 68,
+      "width": 431,
+      "height": 288,
+      "bytes": 35063,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w69.jpg",
+      "used_by": 69,
+      "width": 430,
+      "height": 287,
+      "bytes": 23860,
+      "source": "embedded image in the shipped question booklet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "item_count": 32,
+      "item_range": [
+        1,
+        32
+      ],
+      "time": "约20分钟",
+      "section_max_items": 32,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "listening-1",
+          "name": "第一部分",
+          "item_range": [
+            1,
+            14
+          ],
+          "item_count": 14,
+          "instructions": "听对话，选择正确答案。每题听一次。",
+          "blocks": [
+            {
+              "range_label": "第1-7题",
+              "item_range": [
+                1,
+                7
+              ],
+              "instructions": "听对话，选择正确答案。每题听一次。",
+              "example": {
+                "label": "例",
+                "printed_for": "第1-7题",
+                "transcript": [
+                  "女：礼堂的讲座满了，我们还能进去吗？",
+                  "男：一楼大厅会同时播放，那里还有空位。",
+                  "问：男的建议去哪儿听讲座？"
+                ],
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "一楼大厅"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "教学楼"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "图书馆"
+                  },
+                  {
+                    "letter": "D",
+                    "text": "操场"
+                  }
+                ],
+                "answer": "A",
+                "answer_text": "一楼大厅"
+              }
+            },
+            {
+              "range_label": "第8-14题",
+              "item_range": [
+                8,
+                14
+              ],
+              "instructions": "听对话，选择正确答案。每题听一次。",
+              "example": {
+                "label": "例",
+                "printed_for": "第8-14题",
+                "transcript": [
+                  "男：你好，我想借这本杂志，可以带回家吗？",
+                  "女：对不起，杂志只能在阅览室看，不能借出去。",
+                  "男：那我可以复印其中几页吗？",
+                  "女：可以，复印机在二楼电梯旁边。",
+                  "问：复印机在哪儿？"
+                ],
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "二楼电梯旁边"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "一楼服务台"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "阅览室里面"
+                  },
+                  {
+                    "letter": "D",
+                    "text": "三楼楼梯口"
+                  }
+                ],
+                "answer": "A",
+                "answer_text": "二楼电梯旁边"
+              }
+            }
+          ],
+          "audio_track": "part1",
+          "items": [
+            {
+              "number": 1,
+              "type": "dialogue_mcq",
+              "stem": "问：书应送到哪里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "学校门口"
+                },
+                {
+                  "letter": "B",
+                  "text": "女的住的小区"
+                },
+                {
+                  "letter": "C",
+                  "text": "男的家里"
+                },
+                {
+                  "letter": "D",
+                  "text": "公司的前台"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                1,
+                1
+              ],
+              "transcript": [
+                "男：你订的书下午就到，我让他们放前台吗？",
+                "女：我下午不在公司，能请他们送到我住的小区吗？那边的门卫可以帮我收。"
+              ],
+              "transcript_on_item": 1,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 62.34,
+                "part_track": "part1",
+                "part_track_start_sec": 27.39
+              }
+            },
+            {
+              "number": 2,
+              "type": "dialogue_mcq",
+              "stem": "问：会议为什么推迟？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "女的记错日期"
+                },
+                {
+                  "letter": "B",
+                  "text": "会议室没打扫"
+                },
+                {
+                  "letter": "C",
+                  "text": "大家还没到齐"
+                },
+                {
+                  "letter": "D",
+                  "text": "网络出了问题"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                2,
+                2
+              ],
+              "transcript": [
+                "女：我来晚了，会议已经开始了吗？",
+                "男：今天早上网络坏了，十点才开始。你先上二楼喝杯咖啡吧。"
+              ],
+              "transcript_on_item": 2,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 92.4,
+                "part_track": "part1",
+                "part_track_start_sec": 57.46
+              }
+            },
+            {
+              "number": 3,
+              "type": "dialogue_mcq",
+              "stem": "问：蓝伞是给谁的？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "男的"
+                },
+                {
+                  "letter": "B",
+                  "text": "邻居"
+                },
+                {
+                  "letter": "C",
+                  "text": "晓红"
+                },
+                {
+                  "letter": "D",
+                  "text": "女的自己"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                3,
+                3
+              ],
+              "transcript": [
+                "男：这次你怎么带了两把雨伞？",
+                "女：上星期晓红把伞借给我，这把蓝的是还给她的。另一把我留着，晚上可能还有雨。"
+              ],
+              "transcript_on_item": 3,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 120.55,
+                "part_track": "part1",
+                "part_track_start_sec": 85.6
+              }
+            },
+            {
+              "number": 4,
+              "type": "dialogue_mcq",
+              "stem": "问：男的改了什么安排？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "上午的发言"
+                },
+                {
+                  "letter": "B",
+                  "text": "唱歌的练习"
+                },
+                {
+                  "letter": "C",
+                  "text": "周五的约会"
+                },
+                {
+                  "letter": "D",
+                  "text": "去看病的时间"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                4,
+                4
+              ],
+              "transcript": [
+                "女：昨天你说嗓子不舒服，今天好点儿了吗？",
+                "男：好多了，上午还能讲话。不过医生说这两天别唱歌，我把周五的练习改到下周了。"
+              ],
+              "transcript_on_item": 4,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 151.55,
+                "part_track": "part1",
+                "part_track_start_sec": 116.6
+              }
+            },
+            {
+              "number": 5,
+              "type": "dialogue_mcq",
+              "stem": "问：女的想用什么颜色的盘子？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "浅蓝色"
+                },
+                {
+                  "letter": "B",
+                  "text": "深绿色"
+                },
+                {
+                  "letter": "C",
+                  "text": "白色"
+                },
+                {
+                  "letter": "D",
+                  "text": "浅黄色"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                5,
+                5
+              ],
+              "transcript": [
+                "男：这里没有白盘子，绿色的可以吗？",
+                "女：是给蛋糕拍照片用的。绿色已经太深了，旁边那个浅黄色的更合适。"
+              ],
+              "transcript_on_item": 5,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 183.03,
+                "part_track": "part1",
+                "part_track_start_sec": 148.09
+              }
+            },
+            {
+              "number": 6,
+              "type": "dialogue_mcq",
+              "stem": "问：男的怎么去县里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "坐哥哥的车"
+                },
+                {
+                  "letter": "B",
+                  "text": "坐早班车"
+                },
+                {
+                  "letter": "C",
+                  "text": "自己骑车"
+                },
+                {
+                  "letter": "D",
+                  "text": "跟老师走"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                6,
+                6
+              ],
+              "transcript": [
+                "女：你不是计划坐早班车去县里吗？",
+                "男：那班车停开了。我只好请哥哥顺路带我，他七点四十从学校门口出发。"
+              ],
+              "transcript_on_item": 6,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 213.35,
+                "part_track": "part1",
+                "part_track_start_sec": 178.41
+              }
+            },
+            {
+              "number": 7,
+              "type": "dialogue_mcq",
+              "stem": "问：女的让男的把衣服放在哪儿？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "楼下"
+                },
+                {
+                  "letter": "B",
+                  "text": "卧室"
+                },
+                {
+                  "letter": "C",
+                  "text": "客厅"
+                },
+                {
+                  "letter": "D",
+                  "text": "阳台"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                7,
+                7
+              ],
+              "transcript": [
+                "男：这次还把衣服放在阳台上吗？",
+                "女：今天风大，昨天有两只袜子被吹到楼下了。就放在客厅里吧，把窗户打开一点儿就行。"
+              ],
+              "transcript_on_item": 7,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 242.85,
+                "part_track": "part1",
+                "part_track_start_sec": 207.91
+              }
+            },
+            {
+              "number": 8,
+              "type": "dialogue_mcq",
+              "stem": "问：红锁有什么用？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "挂起来出售"
+                },
+                {
+                  "letter": "B",
+                  "text": "今天暂时锁门"
+                },
+                {
+                  "letter": "C",
+                  "text": "给师傅带回去"
+                },
+                {
+                  "letter": "D",
+                  "text": "用来锁新门"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                8,
+                8
+              ],
+              "transcript": [
+                "男：门上那把旧锁拧不动了，我明天才换门。",
+                "女：那你今晚关店以后怎么锁门？",
+                "男：我带来了一把红锁，今天关店时先用它。",
+                "女：好，那我现在把旧锁收起来。"
+              ],
+              "transcript_on_item": 8,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 305.78,
+                "part_track": "part1",
+                "part_track_start_sec": 270.84
+              }
+            },
+            {
+              "number": 9,
+              "type": "dialogue_mcq",
+              "stem": "问：女的现在准备做什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "回家拿相机"
+                },
+                {
+                  "letter": "B",
+                  "text": "修改报名表"
+                },
+                {
+                  "letter": "C",
+                  "text": "下楼印照片"
+                },
+                {
+                  "letter": "D",
+                  "text": "联系学校老师"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                9,
+                9
+              ],
+              "transcript": [
+                "男：这张报名表还差一张照片，今天就要交。",
+                "女：照片在我手机里，楼下那家店就能印。",
+                "男：你要不要把表也带下去？",
+                "女：不用，我下楼印好照片就回来贴。"
+              ],
+              "transcript_on_item": 9,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 338.98,
+                "part_track": "part1",
+                "part_track_start_sec": 304.04
+              }
+            },
+            {
+              "number": 10,
+              "type": "dialogue_mcq",
+              "stem": "问：为什么暂时不能搬纸箱？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "左边没有位置"
+                },
+                {
+                  "letter": "B",
+                  "text": "男的要拿出杂志"
+                },
+                {
+                  "letter": "C",
+                  "text": "女的要找纸箱"
+                },
+                {
+                  "letter": "D",
+                  "text": "师傅已经走了"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                10,
+                10
+              ],
+              "transcript": [
+                "男：这个纸箱先别搬，里头还有我从邻居家借来的几本杂志。",
+                "女：收纸箱的人已经到楼下了，你还需要多久？",
+                "男：我把杂志抽出来就行，很快。",
+                "女：那我先请他去收走廊上的空箱子。"
+              ],
+              "transcript_on_item": 10,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 373.44,
+                "part_track": "part1",
+                "part_track_start_sec": 338.5
+              }
+            },
+            {
+              "number": 11,
+              "type": "dialogue_mcq",
+              "stem": "问：女的说上午的座位在哪里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "靠门"
+                },
+                {
+                  "letter": "B",
+                  "text": "最前面"
+                },
+                {
+                  "letter": "C",
+                  "text": "最后一排"
+                },
+                {
+                  "letter": "D",
+                  "text": "中间"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                11,
+                11
+              ],
+              "transcript": [
+                "男：周末那部电影还有两场，你查到座位了吗？",
+                "女：下午场剩最前面几个座位，上午场还有中间的位置。",
+                "男：那我可以早点出门，坐中间看得舒服点儿。",
+                "女：就买上午的吧，我们进场前还能喝杯咖啡。"
+              ],
+              "transcript_on_item": 11,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 409.3,
+                "part_track": "part1",
+                "part_track_start_sec": 374.36
+              }
+            },
+            {
+              "number": 12,
+              "type": "dialogue_mcq",
+              "stem": "问：男的想让雨做什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮地上的草长高"
+                },
+                {
+                  "letter": "B",
+                  "text": "把花盆里的水装满"
+                },
+                {
+                  "letter": "C",
+                  "text": "把门口的纸冲走"
+                },
+                {
+                  "letter": "D",
+                  "text": "冲掉叶子上的灰"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                12,
+                12
+              ],
+              "transcript": [
+                "男：我把这盆花放到门外了，一会儿有小雨。",
+                "女：花盆里的土还是湿的，你还想给它浇水？",
+                "男：不是，我想让雨把叶子上的灰冲掉。",
+                "女：那下完雨记得搬回来，免得晚上太冷。"
+              ],
+              "transcript_on_item": 12,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 447.13,
+                "part_track": "part1",
+                "part_track_start_sec": 412.19
+              }
+            },
+            {
+              "number": 13,
+              "type": "dialogue_mcq",
+              "stem": "问：男的该拿哪杯咖啡？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "桌上那杯"
+                },
+                {
+                  "letter": "B",
+                  "text": "贴黄条的"
+                },
+                {
+                  "letter": "C",
+                  "text": "加牛奶的"
+                },
+                {
+                  "letter": "D",
+                  "text": "窗边那杯"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                13,
+                13
+              ],
+              "transcript": [
+                "男：桌上那杯咖啡是我的吗？",
+                "女：桌上贴黄条的那杯加了牛奶，是我自己的。",
+                "男：那你把没加牛奶的放哪儿了？",
+                "女：在窗边，你拿那杯就行。"
+              ],
+              "transcript_on_item": 13,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 482.13,
+                "part_track": "part1",
+                "part_track_start_sec": 447.19
+              }
+            },
+            {
+              "number": 14,
+              "type": "dialogue_mcq",
+              "stem": "问：男的星期四能提供什么帮助？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "给她请假"
+                },
+                {
+                  "letter": "B",
+                  "text": "开车带她去"
+                },
+                {
+                  "letter": "C",
+                  "text": "帮她改时间"
+                },
+                {
+                  "letter": "D",
+                  "text": "替她去体检"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                14,
+                14
+              ],
+              "transcript": [
+                "男：你不是今天上午去体检吗？",
+                "女：体检中心刚通知我要改时间，我约了星期四下午。",
+                "男：我那天要去附近办事，可以开车带你过去。",
+                "女：太好了，我可以在楼下等你。"
+              ],
+              "transcript_on_item": 14,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 514.4,
+                "part_track": "part1",
+                "part_track_start_sec": 479.46
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-2",
+          "name": "第二部分",
+          "item_range": [
+            15,
+            32
+          ],
+          "item_count": 18,
+          "instructions": "听短文，选择正确答案。每题听一次。",
+          "blocks": [
+            {
+              "range_label": "第15-20题",
+              "item_range": [
+                15,
+                20
+              ],
+              "instructions": "听短文，选择正确答案。每题听一次。",
+              "example": {
+                "label": "例",
+                "printed_for": "第15-20题",
+                "transcript": [
+                  "为了让更多居民了解本地植物，公园每月最后一个星期日安排一次免费参观。参加的人要提前在网上报名。"
+                ],
+                "stem": "问：参加参观前需要做什么？",
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "买门票"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "借地图"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "在网上报名"
+                  },
+                  {
+                    "letter": "D",
+                    "text": "带植物"
+                  }
+                ],
+                "answer": "C",
+                "answer_text": "在网上报名"
+              }
+            },
+            {
+              "range_label": "第21-32题",
+              "item_range": [
+                21,
+                32
+              ],
+              "instructions": "听短文，选择正确答案。每题听一次。",
+              "example": {
+                "label": "例",
+                "printed_for": "第21-32题",
+                "transcript": [
+                  "社区新开了一间修理室。居民可以带来坏了的小电器，志愿者会教大家怎样修理。中心希望通过这个活动减少浪费。"
+                ],
+                "questions": [
+                  {
+                    "stem": "问：修理室提供什么帮助？",
+                    "options": [
+                      {
+                        "letter": "A",
+                        "text": "出租电器"
+                      },
+                      {
+                        "letter": "B",
+                        "text": "教人修电器"
+                      },
+                      {
+                        "letter": "C",
+                        "text": "送新电器"
+                      },
+                      {
+                        "letter": "D",
+                        "text": "回收报纸"
+                      }
+                    ],
+                    "answer": "B",
+                    "answer_text": "教人修电器"
+                  },
+                  {
+                    "stem": "问：中心为什么组织这项活动？",
+                    "options": [
+                      {
+                        "letter": "A",
+                        "text": "减少浪费"
+                      },
+                      {
+                        "letter": "B",
+                        "text": "出售工具"
+                      },
+                      {
+                        "letter": "C",
+                        "text": "招聘员工"
+                      },
+                      {
+                        "letter": "D",
+                        "text": "宣传新产品"
+                      }
+                    ],
+                    "answer": "A",
+                    "answer_text": "减少浪费"
+                  }
+                ]
+              }
+            }
+          ],
+          "audio_track": "part2",
+          "items": [
+            {
+              "number": 15,
+              "type": "passage_mcq",
+              "stem": "问：理发店为什么周末不开？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "没有找到老板"
+                },
+                {
+                  "letter": "B",
+                  "text": "要换水管"
+                },
+                {
+                  "letter": "C",
+                  "text": "师傅要回学校"
+                },
+                {
+                  "letter": "D",
+                  "text": "周末来的人太少"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                15,
+                15
+              ],
+              "transcript": [
+                "林先生常去同一家理发店。星期五下班路上，他看到门上贴着一张纸，以为换了老板。走近一看，原来是店里要换水管，周末不营业，从下周一开始才能来剪头发。他本想走远一点去别家，想想头发还不太长，就决定星期一再来。"
+              ],
+              "transcript_on_item": 15,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 579.67,
+                "part_track": "part2",
+                "part_track_start_sec": 30.45
+              }
+            },
+            {
+              "number": 16,
+              "type": "passage_mcq",
+              "stem": "问：小张得到了什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一本词典"
+                },
+                {
+                  "letter": "B",
+                  "text": "一笔现金"
+                },
+                {
+                  "letter": "C",
+                  "text": "老师的旧书"
+                },
+                {
+                  "letter": "D",
+                  "text": "两支新钢笔"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                16,
+                16
+              ],
+              "transcript": [
+                "学校每学期办一次跳蚤市场。过去，每个同学都可以带旧物来卖。这学期，老师想让更多同学有机会交换，就规定一件东西卖不出去时，也可以换等价的东西。小张的两支旧钢笔都没有人买，却有人拿了一本新词典和他交换，他正需要那本书。"
+              ],
+              "transcript_on_item": 16,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 620.22,
+                "part_track": "part2",
+                "part_track_start_sec": 71.0
+              }
+            },
+            {
+              "number": 17,
+              "type": "passage_mcq",
+              "stem": "问：工作人员把一半椅子放到了哪里？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "墙边"
+                },
+                {
+                  "letter": "B",
+                  "text": "楼梯下面"
+                },
+                {
+                  "letter": "C",
+                  "text": "检票口外"
+                },
+                {
+                  "letter": "D",
+                  "text": "候车室门口"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                17,
+                17
+              ],
+              "transcript": [
+                "一家车站在候车室门口放了一排椅子。早上人多时，排队的人总是被椅子挡住。工作人员没有把座位全收走，而是把其中一半移到靠墙的地方。乘客现在可以沿着空出来的路走到检票口，要坐的人也还有地方休息。"
+              ],
+              "transcript_on_item": 17,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 663.33,
+                "part_track": "part2",
+                "part_track_start_sec": 114.1
+              }
+            },
+            {
+              "number": 18,
+              "type": "passage_mcq",
+              "stem": "问：眼镜最后在哪里找到？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "沙发上的报纸下面"
+                },
+                {
+                  "letter": "B",
+                  "text": "儿子的车里"
+                },
+                {
+                  "letter": "C",
+                  "text": "讲座的座位上"
+                },
+                {
+                  "letter": "D",
+                  "text": "志愿者的桌子旁"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                18,
+                18
+              ],
+              "transcript": [
+                "张叔叔报名去听一场关于茶的讲座。出门时他找不到眼镜，只好请儿子开车送他。到了门口，一位志愿者告诉他讲座不需要看材料，只要听就行，结果他听得很清楚。晚上回家，儿子在沙发上的报纸下面找到了眼镜。"
+              ],
+              "transcript_on_item": 18,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 703.59,
+                "part_track": "part2",
+                "part_track_start_sec": 154.37
+              }
+            },
+            {
+              "number": 19,
+              "type": "passage_mcq",
+              "stem": "问：出差的家长怎样参加活动？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "提前录下要讲的内容"
+                },
+                {
+                  "letter": "B",
+                  "text": "安排同事到学校来"
+                },
+                {
+                  "letter": "C",
+                  "text": "改在周末给学生上课"
+                },
+                {
+                  "letter": "D",
+                  "text": "星期三赶回来"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                19,
+                19
+              ],
+              "transcript": [
+                "我们班邀请家长来做职业介绍。本来安排在星期三上午，可一位要讲的家长星期三要出差。老师没有改活动的日期，只给那位家长另外留了时间，让他出差前把想讲的内容录下来。星期三，学生先看他的录像，再听其他家长现场介绍。"
+              ],
+              "transcript_on_item": 19,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 744.56,
+                "part_track": "part2",
+                "part_track_start_sec": 195.33
+              }
+            },
+            {
+              "number": 20,
+              "type": "passage_mcq",
+              "stem": "问：大家午饭后为何改去六楼接水？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "六楼离餐厅更近"
+                },
+                {
+                  "letter": "B",
+                  "text": "二楼不能坐电梯"
+                },
+                {
+                  "letter": "C",
+                  "text": "三楼只在早晨开放"
+                },
+                {
+                  "letter": "D",
+                  "text": "六楼的机器出水更快"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                20,
+                20
+              ],
+              "transcript": [
+                "大楼里的饮水机原来每层都有，最近只有三楼和六楼的两台正在使用。二楼的同事觉得上三楼要排很久，后来才知道，三楼那台一次出水很少，六楼那台出水快。在午饭后最忙的时候，他们现在坐电梯去六楼，反而更快回来。"
+              ],
+              "transcript_on_item": 20,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 786.11,
+                "part_track": "part2",
+                "part_track_start_sec": 236.89
+              }
+            },
+            {
+              "number": 21,
+              "type": "passage_mcq",
+              "stem": "问：她们制作时遇到了什么问题？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "木条太细"
+                },
+                {
+                  "letter": "B",
+                  "text": "纸不够大"
+                },
+                {
+                  "letter": "C",
+                  "text": "没有带灯"
+                },
+                {
+                  "letter": "D",
+                  "text": "黄纸用完了"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                21,
+                22
+              ],
+              "transcript": [
+                "星期六，周女士带女儿去做灯笼。门口的老师给她们发了红纸和细木条。女儿很快把木条围好了，可剩下的红纸太小，盖不住灯笼。老师教她们把两张纸接起来，在接的地方贴上黄色的花。回家的路上，女儿一直用手提着灯笼，怕放进包里会压坏。她还想带到学校，让同学看看那朵大黄花是怎么贴上去的。"
+              ],
+              "transcript_on_item": 21,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 894.38,
+                "part_track": "part2",
+                "part_track_start_sec": 345.15,
+                "group_announcement_full_start_sec": 862.31,
+                "group_announcement_part_start_sec": 313.09,
+                "group": [
+                  21,
+                  22
+                ]
+              },
+              "group_label": "第21-22题",
+              "shared_passage": true
+            },
+            {
+              "number": 22,
+              "type": "passage_mcq",
+              "stem": "问：黄花贴在什么地方？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "包的外面"
+                },
+                {
+                  "letter": "B",
+                  "text": "两张纸接起来的地方"
+                },
+                {
+                  "letter": "C",
+                  "text": "木条的两头"
+                },
+                {
+                  "letter": "D",
+                  "text": "提灯笼的上面"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                21,
+                22
+              ],
+              "transcript": [
+                "星期六，周女士带女儿去做灯笼。门口的老师给她们发了红纸和细木条。女儿很快把木条围好了，可剩下的红纸太小，盖不住灯笼。老师教她们把两张纸接起来，在接的地方贴上黄色的花。回家的路上，女儿一直用手提着灯笼，怕放进包里会压坏。她还想带到学校，让同学看看那朵大黄花是怎么贴上去的。"
+              ],
+              "transcript_on_item": 21,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 913.44,
+                "part_track": "part2",
+                "part_track_start_sec": 364.21,
+                "group_announcement_full_start_sec": 862.31,
+                "group_announcement_part_start_sec": 313.09,
+                "group": [
+                  21,
+                  22
+                ]
+              },
+              "group_label": "第21-22题",
+              "shared_passage": true
+            },
+            {
+              "number": 23,
+              "type": "passage_mcq",
+              "stem": "问：电影院设置伞架主要为了什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "让观众到别处买票"
+                },
+                {
+                  "letter": "B",
+                  "text": "避免把湿伞带到座位旁"
+                },
+                {
+                  "letter": "C",
+                  "text": "向观众出售新雨伞"
+                },
+                {
+                  "letter": "D",
+                  "text": "提醒观众不要带伞"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                23,
+                24
+              ],
+              "transcript": [
+                "一家电影院以前没有地方存放观众带来的雨伞。下雨天，观众把湿伞带进电影院，座位旁常有水。后来门口加了两个伞架，还给每把伞发一张号码牌。散场时凭牌取伞，就不用担心拿错。有个观众忘拿号码牌，工作人员请他说出伞柄的样子，才帮他找到了自己的伞。"
+              ],
+              "transcript_on_item": 23,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 959.19,
+                "part_track": "part2",
+                "part_track_start_sec": 409.97,
+                "group_announcement_full_start_sec": 931.7,
+                "group_announcement_part_start_sec": 382.48,
+                "group": [
+                  23,
+                  24
+                ]
+              },
+              "group_label": "第23-24题",
+              "shared_passage": true
+            },
+            {
+              "number": 24,
+              "type": "passage_mcq",
+              "stem": "问：忘带号码牌的观众如何领回伞？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "出示电影票"
+                },
+                {
+                  "letter": "B",
+                  "text": "打电话请朋友证明"
+                },
+                {
+                  "letter": "C",
+                  "text": "在伞架前重新领号"
+                },
+                {
+                  "letter": "D",
+                  "text": "说明伞柄的样子"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                23,
+                24
+              ],
+              "transcript": [
+                "一家电影院以前没有地方存放观众带来的雨伞。下雨天，观众把湿伞带进电影院，座位旁常有水。后来门口加了两个伞架，还给每把伞发一张号码牌。散场时凭牌取伞，就不用担心拿错。有个观众忘拿号码牌，工作人员请他说出伞柄的样子，才帮他找到了自己的伞。"
+              ],
+              "transcript_on_item": 23,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 978.47,
+                "part_track": "part2",
+                "part_track_start_sec": 429.25,
+                "group_announcement_full_start_sec": 931.7,
+                "group_announcement_part_start_sec": 382.48,
+                "group": [
+                  23,
+                  24
+                ]
+              },
+              "group_label": "第23-24题",
+              "shared_passage": true
+            },
+            {
+              "number": 25,
+              "type": "passage_mcq",
+              "stem": "问：小丁为什么提前做蛋糕？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "邻居只在前一天有空"
+                },
+                {
+                  "letter": "B",
+                  "text": "家人把聚餐提前了"
+                },
+                {
+                  "letter": "C",
+                  "text": "生日当天得参加比赛"
+                },
+                {
+                  "letter": "D",
+                  "text": "奶奶第二天要离开"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                25,
+                26
+              ],
+              "transcript": [
+                "小丁要在奶奶生日当天去参加比赛，不能和全家一起吃饭。他想在前一天做一个小蛋糕，没想到家里的烤箱坏了。邻居知道以后，把自己家用的小烤箱借给他，还告诉他这种烤箱一次只能放一个小盘。小丁把准备好的东西分成两份，先烤一份，再烤另一份。奶奶第二天收到两块蛋糕，给小丁留了一块等他回来吃。"
+              ],
+              "transcript_on_item": 25,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1028.75,
+                "part_track": "part2",
+                "part_track_start_sec": 479.52,
+                "group_announcement_full_start_sec": 997.94,
+                "group_announcement_part_start_sec": 448.72,
+                "group": [
+                  25,
+                  26
+                ]
+              },
+              "group_label": "第25-26题",
+              "shared_passage": true
+            },
+            {
+              "number": 26,
+              "type": "passage_mcq",
+              "stem": "问：他如何使用借来的烤箱？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "分开烤两次"
+                },
+                {
+                  "letter": "B",
+                  "text": "用它给食物加热"
+                },
+                {
+                  "letter": "C",
+                  "text": "直接烤一个大盘"
+                },
+                {
+                  "letter": "D",
+                  "text": "请奶奶操作"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                25,
+                26
+              ],
+              "transcript": [
+                "小丁要在奶奶生日当天去参加比赛，不能和全家一起吃饭。他想在前一天做一个小蛋糕，没想到家里的烤箱坏了。邻居知道以后，把自己家用的小烤箱借给他，还告诉他这种烤箱一次只能放一个小盘。小丁把准备好的东西分成两份，先烤一份，再烤另一份。奶奶第二天收到两块蛋糕，给小丁留了一块等他回来吃。"
+              ],
+              "transcript_on_item": 25,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1047.47,
+                "part_track": "part2",
+                "part_track_start_sec": 498.25,
+                "group_announcement_full_start_sec": 997.94,
+                "group_announcement_part_start_sec": 448.72,
+                "group": [
+                  25,
+                  26
+                ]
+              },
+              "group_label": "第25-26题",
+              "shared_passage": true
+            },
+            {
+              "number": 27,
+              "type": "passage_mcq",
+              "stem": "问：过去入口为何经常堵车？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "医院大厅的地图太小"
+                },
+                {
+                  "letter": "B",
+                  "text": "没空位时司机也要进场查看"
+                },
+                {
+                  "letter": "C",
+                  "text": "停车场只接受上午停车"
+                },
+                {
+                  "letter": "D",
+                  "text": "工作人员把右边的路封了"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                27,
+                28
+              ],
+              "transcript": [
+                "医院附近有个小停车场，上午常常停满。司机进场以前看不见里面，只好开进去绕一圈再出来，这样就把入口堵住了。管理员在入口外加了一个能显示空位数量的牌子，牌子上的数字是零时，车还可以沿着右边的路去另一个停车场。医院也在大厅的地图上加了步行路线。虽然另一个停车场远一点，司机却不必再到入口里试运气。"
+              ],
+              "transcript_on_item": 27,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1098.33,
+                "part_track": "part2",
+                "part_track_start_sec": 549.11,
+                "group_announcement_full_start_sec": 1066.21,
+                "group_announcement_part_start_sec": 516.98,
+                "group": [
+                  27,
+                  28
+                ]
+              },
+              "group_label": "第27-28题",
+              "shared_passage": true
+            },
+            {
+              "number": 28,
+              "type": "passage_mcq",
+              "stem": "问：新牌子上显示的是什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "停车的总费用"
+                },
+                {
+                  "letter": "B",
+                  "text": "医院的营业时间"
+                },
+                {
+                  "letter": "C",
+                  "text": "去医院的时间"
+                },
+                {
+                  "letter": "D",
+                  "text": "剩余车位数"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                27,
+                28
+              ],
+              "transcript": [
+                "医院附近有个小停车场，上午常常停满。司机进场以前看不见里面，只好开进去绕一圈再出来，这样就把入口堵住了。管理员在入口外加了一个能显示空位数量的牌子，牌子上的数字是零时，车还可以沿着右边的路去另一个停车场。医院也在大厅的地图上加了步行路线。虽然另一个停车场远一点，司机却不必再到入口里试运气。"
+              ],
+              "transcript_on_item": 27,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1117.39,
+                "part_track": "part2",
+                "part_track_start_sec": 568.16,
+                "group_announcement_full_start_sec": 1066.21,
+                "group_announcement_part_start_sec": 516.98,
+                "group": [
+                  27,
+                  28
+                ]
+              },
+              "group_label": "第27-28题",
+              "shared_passage": true
+            },
+            {
+              "number": 29,
+              "type": "passage_mcq",
+              "stem": "问：花盆是怎么倒的？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "窗外下了很大的雨"
+                },
+                {
+                  "letter": "B",
+                  "text": "桌上的纸把它拉倒了"
+                },
+                {
+                  "letter": "C",
+                  "text": "有人开窗时碰倒了它"
+                },
+                {
+                  "letter": "D",
+                  "text": "学生把豆子挖出来了"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                29,
+                30
+              ],
+              "transcript": [
+                "春天到了，王老师在教室窗边放了一盆豆子，让学生轮流观察。每天下午有两个人在纸上写下叶子的数量。有天早上，值日生开窗太急，把花盆碰倒了。幸好根没有断，旁边同学帮忙把豆子种回去。那一天，负责观察的同学在记录上写明花盆曾倒过，好让大家以后比较时知道发生过什么。"
+              ],
+              "transcript_on_item": 29,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1165.96,
+                "part_track": "part2",
+                "part_track_start_sec": 616.74,
+                "group_announcement_full_start_sec": 1136.13,
+                "group_announcement_part_start_sec": 586.91,
+                "group": [
+                  29,
+                  30
+                ]
+              },
+              "group_label": "第29-30题",
+              "shared_passage": true
+            },
+            {
+              "number": 30,
+              "type": "passage_mcq",
+              "stem": "问：学生当天在记录里补充了什么？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老师的家庭地址"
+                },
+                {
+                  "letter": "B",
+                  "text": "豆子需要的价格"
+                },
+                {
+                  "letter": "C",
+                  "text": "每个人浇水的次数"
+                },
+                {
+                  "letter": "D",
+                  "text": "花盆倒过的事"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                29,
+                30
+              ],
+              "transcript": [
+                "春天到了，王老师在教室窗边放了一盆豆子，让学生轮流观察。每天下午有两个人在纸上写下叶子的数量。有天早上，值日生开窗太急，把花盆碰倒了。幸好根没有断，旁边同学帮忙把豆子种回去。那一天，负责观察的同学在记录上写明花盆曾倒过，好让大家以后比较时知道发生过什么。"
+              ],
+              "transcript_on_item": 29,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1184.08,
+                "part_track": "part2",
+                "part_track_start_sec": 634.86,
+                "group_announcement_full_start_sec": 1136.13,
+                "group_announcement_part_start_sec": 586.91,
+                "group": [
+                  29,
+                  30
+                ]
+              },
+              "group_label": "第29-30题",
+              "shared_passage": true
+            },
+            {
+              "number": 31,
+              "type": "passage_mcq",
+              "stem": "问：她们怎么处理一部分完好的梨？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "加进破箱里"
+                },
+                {
+                  "letter": "B",
+                  "text": "送给楼下的朋友"
+                },
+                {
+                  "letter": "C",
+                  "text": "放回老家门口"
+                },
+                {
+                  "letter": "D",
+                  "text": "退给快递公司"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                31,
+                32
+              ],
+              "transcript": [
+                "张女士和妹妹收到一箱家里寄来的梨，打开后发现箱子的一角已经破了，有几个梨也坏了。她们先挑出完好的，给楼下的朋友送了一些。妹妹想把坏的直接丢掉，张女士请她先拍下箱子和坏梨的照片，再联系快递公司。第二天，工作人员看过照片，把破损的情况登记下来，还告诉她们下次寄水果可以在箱子里面加一层硬纸。"
+              ],
+              "transcript_on_item": 31,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1235.3,
+                "part_track": "part2",
+                "part_track_start_sec": 686.08,
+                "group_announcement_full_start_sec": 1203.39,
+                "group_announcement_part_start_sec": 654.16,
+                "group": [
+                  31,
+                  32
+                ]
+              },
+              "group_label": "第31-32题",
+              "shared_passage": true
+            },
+            {
+              "number": 32,
+              "type": "passage_mcq",
+              "stem": "问：快递员给了什么包装建议？",
+              "stem_printed": false,
+              "stem_note": "The question sentence is spoken. The booklet prints only the item number and the four options.",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只用纸袋寄水果"
+                },
+                {
+                  "letter": "B",
+                  "text": "每个梨都装进塑料瓶"
+                },
+                {
+                  "letter": "C",
+                  "text": "把箱子放在楼下"
+                },
+                {
+                  "letter": "D",
+                  "text": "在箱内加层硬纸"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                31,
+                32
+              ],
+              "transcript": [
+                "张女士和妹妹收到一箱家里寄来的梨，打开后发现箱子的一角已经破了，有几个梨也坏了。她们先挑出完好的，给楼下的朋友送了一些。妹妹想把坏的直接丢掉，张女士请她先拍下箱子和坏梨的照片，再联系快递公司。第二天，工作人员看过照片，把破损的情况登记下来，还告诉她们下次寄水果可以在箱子里面加一层硬纸。"
+              ],
+              "transcript_on_item": 31,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1254.28,
+                "part_track": "part2",
+                "part_track_start_sec": 705.05,
+                "group_announcement_full_start_sec": 1203.39,
+                "group_announcement_part_start_sec": 654.16,
+                "group": [
+                  31,
+                  32
+                ]
+              },
+              "group_label": "第31-32题",
+              "shared_passage": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "item_count": 32,
+      "item_range": [
+        33,
+        64
+      ],
+      "time": "30分钟",
+      "section_max_items": 32,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "reading-1",
+          "name": "第一部分",
+          "item_range": [
+            33,
+            42
+          ],
+          "item_count": 10,
+          "instructions": "请选择合适的词语填空。每个选项只能用一次。",
+          "banks": [
+            {
+              "bank_id": "word_bank_0",
+              "letters": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                33,
+                37
+              ],
+              "example": {
+                "label": "例",
+                "lines": [
+                  "会议室临时不能使用，大家改在二楼见面。"
+                ],
+                "answer_text": "临时",
+                "answer": "C",
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "果然"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "互相"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "临时"
+                  }
+                ]
+              }
+            },
+            {
+              "bank_id": "word_bank_1",
+              "letters": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                38,
+                42
+              ],
+              "example": {
+                "label": "例",
+                "lines": [
+                  "A：表格上还有几项没填呢。",
+                  "B：别急，你再仔细检查一遍。"
+                ],
+                "answer_text": "仔细",
+                "answer": "C",
+                "options": [
+                  {
+                    "letter": "A",
+                    "text": "果然"
+                  },
+                  {
+                    "letter": "B",
+                    "text": "互相"
+                  },
+                  {
+                    "letter": "C",
+                    "text": "仔细"
+                  }
+                ]
+              }
+            }
+          ],
+          "type": "选词填空",
+          "items": [
+            {
+              "number": 33,
+              "type": "选词填空",
+              "stem_lines": [
+                "明天的客人由小王（ ）接待。"
+              ],
+              "stem": "明天的客人由小王（ ）接待。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:6LSf6LSj",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 34,
+              "type": "选词填空",
+              "stem_lines": [
+                "虽然价格不高，这个包的（ ）却很好。"
+              ],
+              "stem": "虽然价格不高，这个包的（ ）却很好。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:6LSo6YeP",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 35,
+              "type": "选词填空",
+              "stem_lines": [
+                "发现问题后，要（ ）告诉老师。"
+              ],
+              "stem": "发现问题后，要（ ）告诉老师。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5Y+K5pe2",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 36,
+              "type": "选词填空",
+              "stem_lines": [
+                "妈妈经常（ ）我勇敢地说出自己的想法。"
+              ],
+              "stem": "妈妈经常（ ）我勇敢地说出自己的想法。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:6byT5Yqx",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 37,
+              "type": "选词填空",
+              "stem_lines": [
+                "我们应该先找出失败的（ ）。"
+              ],
+              "stem": "我们应该先找出失败的（ ）。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_0",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "鼓励"
+                },
+                {
+                  "letter": "B",
+                  "text": "及时"
+                },
+                {
+                  "letter": "C",
+                  "text": "质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "温度"
+                },
+                {
+                  "letter": "E",
+                  "text": "负责"
+                },
+                {
+                  "letter": "F",
+                  "text": "原因"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:5Y6f5Zug",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 38,
+              "type": "选词填空",
+              "stem_lines": [
+                "因为场地维修，周六的演出被（ ）了。"
+              ],
+              "stem": "因为场地维修，周六的演出被（ ）了。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5Y+W5raI",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 39,
+              "type": "选词填空",
+              "stem_lines": [
+                "图书馆的儿童活动十分（ ）。"
+              ],
+              "stem": "图书馆的儿童活动十分（ ）。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5Liw5a+M",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 40,
+              "type": "选词填空",
+              "stem_lines": [
+                "参观时，请（ ）这里的规定。"
+              ],
+              "stem": "参观时，请（ ）这里的规定。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:6YG15a6I",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 41,
+              "type": "选词填空",
+              "stem_lines": [
+                "请你明天（ ）我带上雨伞。"
+              ],
+              "stem": "请你明天（ ）我带上雨伞。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:5o+Q6YaS",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 42,
+              "type": "选词填空",
+              "stem_lines": [
+                "这位工人有二十年的工作（ ）。"
+              ],
+              "stem": "这位工人有二十年的工作（ ）。",
+              "blank": "（ ）",
+              "bank_id": "word_bank_1",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "温度"
+                },
+                {
+                  "letter": "B",
+                  "text": "丰富"
+                },
+                {
+                  "letter": "C",
+                  "text": "遵守"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消"
+                },
+                {
+                  "letter": "E",
+                  "text": "经验"
+                },
+                {
+                  "letter": "F",
+                  "text": "提醒"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:57uP6aqM",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-2",
+          "name": "第二部分",
+          "item_range": [
+            43,
+            57
+          ],
+          "item_count": 15,
+          "instructions": "阅读短文，选出正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "小叶在阳台种了几株薄荷。天气热的时候，她把叶子放进冰水里，水就有一股清香。",
+            "stem": "小叶用薄荷做什么？",
+            "options": [
+              {
+                "letter": "A",
+                "text": "给水增加香味"
+              },
+              {
+                "letter": "B",
+                "text": "装饰书桌"
+              },
+              {
+                "letter": "C",
+                "text": "送给顾客"
+              },
+              {
+                "letter": "D",
+                "text": "清洗杯子"
+              }
+            ],
+            "answer": "A",
+            "answer_text": "给水增加香味"
+          },
+          "items": [
+            {
+              "number": 43,
+              "type": "reading_mcq",
+              "stem": "师傅为什么把旧零件还给主人？",
+              "stem_printed_marker": "★",
+              "passage": "钟表店的师傅修好一块旧表后，没有把表里的旧零件扔掉。他把它们装进一个透明的小袋，跟表一起交还给主人。原来，这块表是主人父亲留下的。虽然坏零件不能再用了，主人还是愿意把它们留作纪念。",
+              "passage_on_item": 43,
+              "scope": [
+                43,
+                43
+              ],
+              "scope_label": "43",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "旧零件没有换掉"
+                },
+                {
+                  "letter": "B",
+                  "text": "主人可能想保存它们"
+                },
+                {
+                  "letter": "C",
+                  "text": "店里不能保存手表"
+                },
+                {
+                  "letter": "D",
+                  "text": "主人要自己装回去"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 44,
+              "type": "reading_mcq",
+              "stem": "低价篮子里放的是什么？",
+              "stem_printed_marker": "★",
+              "passage": "一家菜店晚上常剩下不少不好看的蔬菜。老板把这些菜切开，让客人看看里面，发现大部分仍然很新鲜。他于是把它们放进标着低价的篮子里。附近的餐馆来买回去做汤，菜店每天扔掉的东西也少了。",
+              "passage_on_item": 44,
+              "scope": [
+                44,
+                44
+              ],
+              "scope_label": "44",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "刚送到店里的水果"
+                },
+                {
+                  "letter": "B",
+                  "text": "当天做好的汤"
+                },
+                {
+                  "letter": "C",
+                  "text": "餐馆退回的菜"
+                },
+                {
+                  "letter": "D",
+                  "text": "外表不好看的菜"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 45,
+              "type": "reading_mcq",
+              "stem": "画鱼这件事对孩子有什么帮助？",
+              "stem_printed_marker": "★",
+              "passage": "儿童医院的候诊室刚换了一面浅蓝色的墙。工作人员请来看病的小朋友画一条鱼，把大家的画贴在墙上。孩子们等大人叫名字的时候，就到墙边找自己的画。有个原来哭个不停的孩子，还跟后来的人介绍起自己画的大鱼。",
+              "passage_on_item": 45,
+              "scope": [
+                45,
+                45
+              ],
+              "scope_label": "45",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "可以提前看病"
+                },
+                {
+                  "letter": "B",
+                  "text": "能够认出医生"
+                },
+                {
+                  "letter": "C",
+                  "text": "等候时没那么害怕"
+                },
+                {
+                  "letter": "D",
+                  "text": "学会了自己游泳"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 46,
+              "type": "reading_mcq",
+              "stem": "两人当晚最终怎么安排？",
+              "stem_printed_marker": "★",
+              "passage": "周末，小朱原本约朋友在下午看电影。朋友临时要加班，晚上七点才有空。她去售票处换票时才知道，晚上只剩九点半那一场。两人第二天都得早起，于是决定先在公司附近的一家店吃饭，把电影留到下周。",
+              "passage_on_item": 46,
+              "scope": [
+                46,
+                46
+              ],
+              "scope_label": "46",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "碰面吃晚饭"
+                },
+                {
+                  "letter": "B",
+                  "text": "一起在公司工作"
+                },
+                {
+                  "letter": "C",
+                  "text": "赶去看下午场"
+                },
+                {
+                  "letter": "D",
+                  "text": "买九点半的票"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 47,
+              "type": "reading_mcq",
+              "stem": "孙女怎样让奶奶查起来更容易？",
+              "stem_printed_marker": "★",
+              "passage": "我奶奶用手机看天气时，总是找不到我们住的地方。她以前靠窗外的云判断要不要带伞，可是现在搬到了高楼里，能看到的天空很小。孙女把家里的地址设为常用地点，又把天气放到屏幕第一行。奶奶从此出门前都会先看一眼。",
+              "passage_on_item": 47,
+              "scope": [
+                47,
+                47
+              ],
+              "scope_label": "47",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "把本地天气放到显眼处"
+                },
+                {
+                  "letter": "B",
+                  "text": "在窗边写下家里地址"
+                },
+                {
+                  "letter": "C",
+                  "text": "给她买了一个新手机"
+                },
+                {
+                  "letter": "D",
+                  "text": "陪她每天去楼下看云"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 48,
+              "type": "reading_mcq",
+              "stem": "出发前检查车轮是为了什么？",
+              "stem_printed_marker": "★",
+              "passage": "骑行队到镇上休息时，大家都想马上找地方吃饭。领队却先请他们检查车轮。原来下一段路有很多小石头，如果轮胎的气太少，车很容易坏。果然，有个人的后轮已经有点软，他借到工具处理好以后才跟大家出发。",
+              "passage_on_item": 48,
+              "scope": [
+                48,
+                48
+              ],
+              "scope_label": "48",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "帮助队员找到餐馆"
+                },
+                {
+                  "letter": "B",
+                  "text": "让后到的队员追上来"
+                },
+                {
+                  "letter": "C",
+                  "text": "判断前面有多远"
+                },
+                {
+                  "letter": "D",
+                  "text": "减少下一段路上坏车的可能"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 49,
+              "type": "reading_mcq",
+              "stem": "后来发现多用电的原因是什么？",
+              "stem_printed_marker": "★",
+              "passage": "我家的电费去年冬天突然比平常高。爸爸先以为是开空调太久，可是把空调关了两天，电表还是走得很快。后来他发现冰箱门关不紧，机器一直在工作。换了一条新的门边以后，每天用的电果然少了许多。",
+              "passage_on_item": 49,
+              "scope": [
+                49,
+                49
+              ],
+              "scope_label": "49",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "电表计数有问题"
+                },
+                {
+                  "letter": "B",
+                  "text": "换冰箱门用了很多电"
+                },
+                {
+                  "letter": "C",
+                  "text": "空调开得时间太长"
+                },
+                {
+                  "letter": "D",
+                  "text": "冰箱门没有关严"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 50,
+              "type": "reading_mcq",
+              "stem": "第一批包子为什么开了口？",
+              "stem_printed_marker": "★",
+              "passage": "小许第一次跟奶奶学做包子时，总想把馅放得满满的。蒸完一看，好几个包子都开了口。奶奶没有再做给她看，而是把两个大小相同的面皮放在一起，一个放一小勺馅，另一个放两勺。小许自己把它们包起来，才发现馅多的那个连边都捏不紧。第二天，她请朋友吃的是自己重新做的一盘小包子。",
+              "passage_on_item": 50,
+              "scope": [
+                50,
+                51
+              ],
+              "scope_label": "50–51",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "面皮大小不同"
+                },
+                {
+                  "letter": "B",
+                  "text": "馅放得过多"
+                },
+                {
+                  "letter": "C",
+                  "text": "锅里的水太少"
+                },
+                {
+                  "letter": "D",
+                  "text": "蒸的时间太短"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 51,
+              "type": "reading_mcq",
+              "stem": "奶奶怎样帮助小许找原因？",
+              "stem_printed_marker": "★",
+              "passage": "小许第一次跟奶奶学做包子时，总想把馅放得满满的。蒸完一看，好几个包子都开了口。奶奶没有再做给她看，而是把两个大小相同的面皮放在一起，一个放一小勺馅，另一个放两勺。小许自己把它们包起来，才发现馅多的那个连边都捏不紧。第二天，她请朋友吃的是自己重新做的一盘小包子。",
+              "passage_on_item": 50,
+              "scope": [
+                50,
+                51
+              ],
+              "scope_label": "51",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "把所有包子重新做一遍"
+                },
+                {
+                  "letter": "B",
+                  "text": "让她亲手比较两种做法"
+                },
+                {
+                  "letter": "C",
+                  "text": "给她买了另一种馅"
+                },
+                {
+                  "letter": "D",
+                  "text": "教她改用大锅"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 52,
+              "type": "reading_mcq",
+              "stem": "过去顾客看到门牌容易怎么想？",
+              "stem_printed_marker": "★",
+              "passage": "街上的一家修鞋店中午会关一个小时。过去老板在门口只写“休息”，有些顾客就以为下午也不开。女儿帮他做了一块能转动的小牌，休息前拨到下次开门的时间。有一天老板临时去医院，就把牌子拨到了下午三点。有位顾客一点多经过，看到时间后先去办别的事，三点过来就把修好的鞋取走了。",
+              "passage_on_item": 52,
+              "scope": [
+                52,
+                53
+              ],
+              "scope_label": "52–53",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老板刚刚离开店里"
+                },
+                {
+                  "letter": "B",
+                  "text": "这家店当天下午也不开"
+                },
+                {
+                  "letter": "C",
+                  "text": "休息时间刚刚结束"
+                },
+                {
+                  "letter": "D",
+                  "text": "鞋子肯定没有修好"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 53,
+              "type": "reading_mcq",
+              "stem": "新牌子能告诉顾客什么？",
+              "stem_printed_marker": "★",
+              "passage": "街上的一家修鞋店中午会关一个小时。过去老板在门口只写“休息”，有些顾客就以为下午也不开。女儿帮他做了一块能转动的小牌，休息前拨到下次开门的时间。有一天老板临时去医院，就把牌子拨到了下午三点。有位顾客一点多经过，看到时间后先去办别的事，三点过来就把修好的鞋取走了。",
+              "passage_on_item": 52,
+              "scope": [
+                52,
+                53
+              ],
+              "scope_label": "53",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "修鞋需要付多少钱"
+                },
+                {
+                  "letter": "B",
+                  "text": "今天修了多少双鞋"
+                },
+                {
+                  "letter": "C",
+                  "text": "老板临时出门的原因"
+                },
+                {
+                  "letter": "D",
+                  "text": "下次开门的时间"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 54,
+              "type": "reading_mcq",
+              "stem": "编辑请小罗补做什么？",
+              "stem_printed_marker": "★",
+              "passage": "校报编辑约小罗写一篇关于运动会的文章。小罗把比赛结果从头到尾写了一遍，编辑看完后，叫他去问问最后一名选手为什么坚持跑完。小罗采访后才知道，那名选手一周前才从腿伤中恢复，跑完全程已经实现了自己的目标。小罗把这个故事写在前面，成绩只写了两行。文章发出来以后，不少同学第一次注意到这名选手。",
+              "passage_on_item": 54,
+              "scope": [
+                54,
+                55
+              ],
+              "scope_label": "54–55",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "再去确认冠军的成绩"
+                },
+                {
+                  "letter": "B",
+                  "text": "问最后一名为什么跑到底"
+                },
+                {
+                  "letter": "C",
+                  "text": "把比赛结果写得更详细"
+                },
+                {
+                  "letter": "D",
+                  "text": "采访负责安排比赛的老师"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 55,
+              "type": "reading_mcq",
+              "stem": "修改后的文章重点写了什么？",
+              "stem_printed_marker": "★",
+              "passage": "校报编辑约小罗写一篇关于运动会的文章。小罗把比赛结果从头到尾写了一遍，编辑看完后，叫他去问问最后一名选手为什么坚持跑完。小罗采访后才知道，那名选手一周前才从腿伤中恢复，跑完全程已经实现了自己的目标。小罗把这个故事写在前面，成绩只写了两行。文章发出来以后，不少同学第一次注意到这名选手。",
+              "passage_on_item": 54,
+              "scope": [
+                54,
+                55
+              ],
+              "scope_label": "55",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "一位选手完成个人目标"
+                },
+                {
+                  "letter": "B",
+                  "text": "编辑过去受伤的经历"
+                },
+                {
+                  "letter": "C",
+                  "text": "获得冠军的训练方法"
+                },
+                {
+                  "letter": "D",
+                  "text": "各个班级的比赛名次"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 56,
+              "type": "reading_mcq",
+              "stem": "小店为下棋的客人做了什么？",
+              "stem_printed_marker": "★",
+              "passage": "陈伯伯喜欢在街口下棋，但年纪大了，天黑以后不容易看清棋子。小店老板听说后，在靠窗的桌旁多放了一盏灯。白天店里还是卖茶，傍晚就把这张桌留给来下棋的人。后来，有几个刚搬来的年轻人也坐下来看棋，还向老人请教怎么走。陈伯伯原来只想找个光线好的地方，却因此认识了新邻居。",
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                57
+              ],
+              "scope_label": "56–57",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "在桌边加了一盏灯"
+                },
+                {
+                  "letter": "B",
+                  "text": "让老人把桌子搬到街口"
+                },
+                {
+                  "letter": "C",
+                  "text": "免费送给大家棋子"
+                },
+                {
+                  "letter": "D",
+                  "text": "把下棋时间改到早晨"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 57,
+              "type": "reading_mcq",
+              "stem": "后来那张桌子带来了什么？",
+              "stem_printed_marker": "★",
+              "passage": "陈伯伯喜欢在街口下棋，但年纪大了，天黑以后不容易看清棋子。小店老板听说后，在靠窗的桌旁多放了一盏灯。白天店里还是卖茶，傍晚就把这张桌留给来下棋的人。后来，有几个刚搬来的年轻人也坐下来看棋，还向老人请教怎么走。陈伯伯原来只想找个光线好的地方，却因此认识了新邻居。",
+              "passage_on_item": 56,
+              "scope": [
+                56,
+                57
+              ],
+              "scope_label": "57",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "喝茶的客人都不来了"
+                },
+                {
+                  "letter": "B",
+                  "text": "附近另外开了几家店"
+                },
+                {
+                  "letter": "C",
+                  "text": "新老邻居有机会交流"
+                },
+                {
+                  "letter": "D",
+                  "text": "年轻人不再看人下棋"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-3",
+          "name": "第三部分",
+          "item_range": [
+            58,
+            64
+          ],
+          "item_count": 7,
+          "instructions": "请选择合适的句子填空。每个选项只能用一次。",
+          "example": {
+            "label": "例",
+            "passage": "展览结束后，工作人员把用过的木板留下来，（　A　）。下次布置展厅时，这些材料仍然可以使用。",
+            "options": [
+              {
+                "letter": "A",
+                "text": "没有把它们扔掉"
+              },
+              {
+                "letter": "B",
+                "text": "展览提前结束了"
+              },
+              {
+                "letter": "C",
+                "text": "观众改变了主意"
+              }
+            ],
+            "answer": "A",
+            "answer_text": "没有把它们扔掉"
+          },
+          "banks": [
+            {
+              "bank_id": "sentence_bank_0",
+              "passage": "我们学校的旧书市场原定在操场举行。没想到一早就下起了大雨，学校临时决定（58）____________。我到那儿以后，发现自己忘了带写价格的纸。旁边卖词典的女孩递给我几张，笑着说（59）____________。午饭前，我把最后一本故事书卖给了一个低年级的学生。他认出了书里的画，还告诉我（60）____________。下午收桌子时，我特地去谢谢那位女孩。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "她自己带了整整一包"
+                },
+                {
+                  "letter": "B",
+                  "text": "他姐姐以前也有这本书"
+                },
+                {
+                  "letter": "C",
+                  "text": "把摊位搬进体育馆"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                58,
+                60
+              ],
+              "range_label": "第58-60题"
+            },
+            {
+              "bank_id": "sentence_bank_1",
+              "passage": "刘老师带学生去看老照片。进门后，大家先在左边的墙上找（61）____________。有几个学生举手说认出了学校旁边的河，尽管那时候（62）____________。走到最后一个房间，老师请大家选一处地方，下周去那里（63）____________。同学们回来后把新旧照片摆在一起，发现有些房子早已拆掉了，（64）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边那棵树却长得更高了"
+                },
+                {
+                  "letter": "B",
+                  "text": "照一张同样方向的照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "一张五十年前的城市地图"
+                },
+                {
+                  "letter": "D",
+                  "text": "河上还没有今天这座桥"
+                }
+              ],
+              "each_option_used_once": true,
+              "item_range": [
+                61,
+                64
+              ],
+              "range_label": "第61-64题"
+            }
+          ],
+          "type": "选句填空",
+          "items": [
+            {
+              "number": 58,
+              "type": "选句填空",
+              "stem": "（58）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_0",
+              "passage": "我们学校的旧书市场原定在操场举行。没想到一早就下起了大雨，学校临时决定（58）____________。我到那儿以后，发现自己忘了带写价格的纸。旁边卖词典的女孩递给我几张，笑着说（59）____________。午饭前，我把最后一本故事书卖给了一个低年级的学生。他认出了书里的画，还告诉我（60）____________。下午收桌子时，我特地去谢谢那位女孩。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "她自己带了整整一包"
+                },
+                {
+                  "letter": "B",
+                  "text": "他姐姐以前也有这本书"
+                },
+                {
+                  "letter": "C",
+                  "text": "把摊位搬进体育馆"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5oqK5pGK5L2N5pCs6L+b5L2T6IKy6aaG",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 59,
+              "type": "选句填空",
+              "stem": "（59）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_0",
+              "passage": "我们学校的旧书市场原定在操场举行。没想到一早就下起了大雨，学校临时决定（58）____________。我到那儿以后，发现自己忘了带写价格的纸。旁边卖词典的女孩递给我几张，笑着说（59）____________。午饭前，我把最后一本故事书卖给了一个低年级的学生。他认出了书里的画，还告诉我（60）____________。下午收桌子时，我特地去谢谢那位女孩。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "她自己带了整整一包"
+                },
+                {
+                  "letter": "B",
+                  "text": "他姐姐以前也有这本书"
+                },
+                {
+                  "letter": "C",
+                  "text": "把摊位搬进体育馆"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5aW56Ieq5bex5bim5LqG5pW05pW05LiA5YyF",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 60,
+              "type": "选句填空",
+              "stem": "（60）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_0",
+              "passage": "我们学校的旧书市场原定在操场举行。没想到一早就下起了大雨，学校临时决定（58）____________。我到那儿以后，发现自己忘了带写价格的纸。旁边卖词典的女孩递给我几张，笑着说（59）____________。午饭前，我把最后一本故事书卖给了一个低年级的学生。他认出了书里的画，还告诉我（60）____________。下午收桌子时，我特地去谢谢那位女孩。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "她自己带了整整一包"
+                },
+                {
+                  "letter": "B",
+                  "text": "他姐姐以前也有这本书"
+                },
+                {
+                  "letter": "C",
+                  "text": "把摊位搬进体育馆"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5LuW5aeQ5aeQ5Lul5YmN5Lmf5pyJ6L+Z5pys5Lmm",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 61,
+              "type": "选句填空",
+              "stem": "（61）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_1",
+              "passage": "刘老师带学生去看老照片。进门后，大家先在左边的墙上找（61）____________。有几个学生举手说认出了学校旁边的河，尽管那时候（62）____________。走到最后一个房间，老师请大家选一处地方，下周去那里（63）____________。同学们回来后把新旧照片摆在一起，发现有些房子早已拆掉了，（64）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边那棵树却长得更高了"
+                },
+                {
+                  "letter": "B",
+                  "text": "照一张同样方向的照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "一张五十年前的城市地图"
+                },
+                {
+                  "letter": "D",
+                  "text": "河上还没有今天这座桥"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5LiA5byg5LqU5Y2B5bm05YmN55qE5Z+O5biC5Zyw5Zu+",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 62,
+              "type": "选句填空",
+              "stem": "（62）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_1",
+              "passage": "刘老师带学生去看老照片。进门后，大家先在左边的墙上找（61）____________。有几个学生举手说认出了学校旁边的河，尽管那时候（62）____________。走到最后一个房间，老师请大家选一处地方，下周去那里（63）____________。同学们回来后把新旧照片摆在一起，发现有些房子早已拆掉了，（64）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边那棵树却长得更高了"
+                },
+                {
+                  "letter": "B",
+                  "text": "照一张同样方向的照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "一张五十年前的城市地图"
+                },
+                {
+                  "letter": "D",
+                  "text": "河上还没有今天这座桥"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5rKz5LiK6L+Y5rKh5pyJ5LuK5aSp6L+Z5bqn5qGl",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 63,
+              "type": "选句填空",
+              "stem": "（63）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_1",
+              "passage": "刘老师带学生去看老照片。进门后，大家先在左边的墙上找（61）____________。有几个学生举手说认出了学校旁边的河，尽管那时候（62）____________。走到最后一个房间，老师请大家选一处地方，下周去那里（63）____________。同学们回来后把新旧照片摆在一起，发现有些房子早已拆掉了，（64）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边那棵树却长得更高了"
+                },
+                {
+                  "letter": "B",
+                  "text": "照一张同样方向的照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "一张五十年前的城市地图"
+                },
+                {
+                  "letter": "D",
+                  "text": "河上还没有今天这座桥"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:54Wn5LiA5byg5ZCM5qC35pa55ZCR55qE54Wn54mH",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 64,
+              "type": "选句填空",
+              "stem": "（64）",
+              "stem_note": "The blank is inside the shared passage of this bank. Show the passage once and let the student choose a sentence for each numbered blank.",
+              "bank_id": "sentence_bank_1",
+              "passage": "刘老师带学生去看老照片。进门后，大家先在左边的墙上找（61）____________。有几个学生举手说认出了学校旁边的河，尽管那时候（62）____________。走到最后一个房间，老师请大家选一处地方，下周去那里（63）____________。同学们回来后把新旧照片摆在一起，发现有些房子早已拆掉了，（64）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "河边那棵树却长得更高了"
+                },
+                {
+                  "letter": "B",
+                  "text": "照一张同样方向的照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "一张五十年前的城市地图"
+                },
+                {
+                  "letter": "D",
+                  "text": "河上还没有今天这座桥"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5rKz6L656YKj5qO15qCR5Y206ZW/5b6X5pu06auY5LqG",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "书写",
+      "item_count": 6,
+      "item_range": [
+        65,
+        70
+      ],
+      "time": "25分钟",
+      "section_max_items": 6,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "writing-1",
+          "name": "第一部分",
+          "item_range": [
+            65,
+            69
+          ],
+          "item_count": 5,
+          "instructions": "看图，用词造句。",
+          "example": {
+            "label": "例",
+            "hint": "量",
+            "model_answer": "她正在用尺子量丝带的长度。",
+            "pictures": [
+              "images/writing_example.jpg"
+            ]
+          },
+          "items": [
+            {
+              "number": 65,
+              "type": "看图写句",
+              "printed_task": "看图，用词造句。",
+              "hint": "打开",
+              "stem": "打开",
+              "pictures": [
+                "images/w65.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5LuW5oqK56qX5oi35omT5byA5LqG44CC"
+              ],
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
+            },
+            {
+              "number": 66,
+              "type": "看图写句",
+              "printed_task": "看图，用词造句。",
+              "hint": "联系",
+              "stem": "联系",
+              "pictures": [
+                "images/w66.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5aW55q2j5Zyo5omT55S16K+d6IGU57O75pyL5Y+L44CC"
+              ],
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
+            },
+            {
+              "number": 67,
+              "type": "看图写句",
+              "printed_task": "看图，用词造句。",
+              "hint": "查看",
+              "stem": "查看",
+              "pictures": [
+                "images/w67.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5LuW5q2j5Zyo5p+l55yL5Zyw5Zu+44CC"
+              ],
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
+            },
+            {
+              "number": 68,
+              "type": "看图写句",
+              "printed_task": "看图，用词造句。",
+              "hint": "扔",
+              "stem": "扔",
+              "pictures": [
+                "images/w68.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5aW55oqK5Z6D5Zy+5omU6L+b5Z6D5Zy+5qG244CC"
+              ],
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
+            },
+            {
+              "number": 69,
+              "type": "看图写句",
+              "printed_task": "看图，用词造句。",
+              "hint": "友好",
+              "stem": "友好",
+              "pictures": [
+                "images/w69.jpg"
+              ],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5LuW5Lus5Y+L5aW95Zyw5o+h5omL44CC"
+              ],
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
+            }
+          ]
+        },
+        {
+          "id": "writing-2",
+          "name": "第二部分",
+          "item_range": [
+            70,
+            70
+          ],
+          "item_count": 1,
+          "instructions": "请写一篇不少于80字的短文，谈谈你理想的周末是什么样的。",
+          "example": {
+            "label": "例",
+            "prompt": "请写一篇不少于80字的短文，介绍一次你学会新技能的经历。",
+            "model_answer": "上个学期，我报名参加了学校的纸艺课。第一次做纸灯时，我剪错了好几处，灯也站不稳。老师让我先用废纸试做，再慢慢修改尺寸。回家后，我照着这个办法练习，还请妹妹帮我检查。一个月后，我终于做出了一盏能挂起来的纸灯。这次经历让我懂得，遇到困难时，把任务分成几个小步骤，往往更容易坚持。"
+          },
+          "items": [
+            {
+              "number": 70,
+              "type": "写短文",
+              "stem": "请写一篇不少于80字的短文，谈谈你理想的周末是什么样的。",
+              "prompt": "请写一篇不少于80字的短文，谈谈你理想的周末是什么样的。",
+              "min_chars": 80,
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "pictures": [],
+              "model_answers": [
+                "b64:5oiR55CG5oOz55qE5ZGo5pyr5LuO5LiA6aG/5oWi5oWi5ZCD55qE5pep6aWt5byA5aeL44CC5bmz5pe25oiR5oC75piv6LW2552A5Ye66Zeo77yM5pif5pyf5YWt5bCx5oOz5Zyo5a6254Wu5LiA56KX54Ot6Z2i44CC5LiL5Y2I5Y+v5Lul57qm5pyL5Y+L5omT55CD77yM5Ye65LiA6Lqr5rGX5Lul5ZCO5YaN5Y675Zad5p2v6Iy244CC5pif5pyf5aSp5oiR5oS/5oSP55WZ5Y2K5aSp57uZ6Ieq5bex77yM6K+75Lmm5oiW6ICF55S755S744CC5pma5LiK5oqK5LiL5ZGo6KaB55So55qE5Lic6KW/5pS25aW977yM5oiR5bCx6IO95a6J5b+D5Zyw5pep54K55YS/552h6KeJ44CC"
+              ],
+              "grading": "Open response. Model essay is the reference text from the answer booklet. Minimum length printed: 不少于80字."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers_obfuscation": "b64"
+}

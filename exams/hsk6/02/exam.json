@@ -1,0 +1,3739 @@
+{
+  "level": 6,
+  "set": 2,
+  "title": "HSK 3.0 六级 全真模拟试卷（二）",
+  "language": "zh",
+  "exam_kind": "written",
+  "item_count": 82,
+  "structure_page": {
+    "source": "问题 booklet page titled 考试结构",
+    "columns": [
+      "题型",
+      "部分",
+      "题量",
+      "合计",
+      "时长"
+    ],
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null. The printed total includes the separate speaking exam, which is not in this written bundle.",
+    "total_items": 82,
+    "total_time": "全部考试时间约为125分钟。",
+    "printed_total_including_speaking": 87
+  },
+  "scoring": {
+    "points_printed_on_structure_page": false,
+    "points_per_item": null,
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-80 by exact letter match. Items 81-82 are open essays with model answers.",
+    "objective_item_range": [
+      1,
+      80
+    ]
+  },
+  "audio": {
+    "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=6&set=2",
+    "player_wiring": "hsk-listening.html plays hsk6-set02-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "tracks": [
+      {
+        "file": "hsk6-set02-full.mp3",
+        "role": "full listening + speaking",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "duration_sec": 3372.3,
+        "bytes": 26978732,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk6-set02-full.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk6-set02-full.mp3",
+        "src": "hsk6-set02-full.mp3"
+      },
+      {
+        "file": "hsk6-set02-part1.mp3",
+        "role": "听力 第一部分",
+        "covers_questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "duration_sec": 358.704,
+        "bytes": 2869964,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk6-set02-part1.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk6-set02-part1.mp3",
+        "src": "hsk6-set02-part1.mp3"
+      },
+      {
+        "file": "hsk6-set02-part2.mp3",
+        "role": "听力 第二部分",
+        "covers_questions": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "duration_sec": 898.02,
+        "bytes": 7184492,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk6-set02-part2.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk6-set02-part2.mp3",
+        "src": "hsk6-set02-part2.mp3"
+      },
+      {
+        "file": "hsk6-set02-part3.mp3",
+        "role": "听力 第三部分",
+        "covers_questions": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "duration_sec": 680.58,
+        "bytes": 5444972,
+        "player_wired": true,
+        "url_player": "https://yanchunnu.github.io/-/hsk6-set02-part3.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk6-set02-part3.mp3",
+        "src": "hsk6-set02-part3.mp3"
+      }
+    ],
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track includes the speaking section after listening.",
+    "extra_hosted_not_in_player_list": [
+      {
+        "file": "hsk6-set02-listen.mp3",
+        "role": "hosted listening-only file, shorter than the sum of listening parts; not used as the primary track",
+        "covers_questions": null,
+        "duration_sec": 1800.048,
+        "bytes": 7784324,
+        "player_wired": false,
+        "url_player": "https://yanchunnu.github.io/-/hsk6-set02-listen.mp3",
+        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk6-set02-listen.mp3"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "images/r51.jpg",
+      "used_by": "阅读 51",
+      "width": 303,
+      "height": 227,
+      "bytes": 19122,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r56.jpg",
+      "used_by": "阅读 56",
+      "width": 303,
+      "height": 227,
+      "bytes": 16835,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r61.jpg",
+      "used_by": "阅读 61",
+      "width": 303,
+      "height": 227,
+      "bytes": 10923,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r65.jpg",
+      "used_by": "阅读 65",
+      "width": 303,
+      "height": 227,
+      "bytes": 15239,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r69.jpg",
+      "used_by": "阅读 69",
+      "width": 303,
+      "height": 227,
+      "bytes": 18069,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r73.jpg",
+      "used_by": "阅读 73",
+      "width": 303,
+      "height": 227,
+      "bytes": 19725,
+      "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/r77.jpg",
+      "used_by": "阅读 77",
+      "width": 303,
+      "height": 227,
+      "bytes": 14869,
+      "source": "embedded image in the shipped question booklet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "item_count": 40,
+      "item_range": [
+        1,
+        40
+      ],
+      "time": "约33分钟",
+      "section_max_items": 40,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "listening-1",
+          "name": "第一部分",
+          "item_range": [
+            1,
+            8
+          ],
+          "item_count": 8,
+          "instructions": "请选出与所听内容一致的一项。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "市天文馆的穹顶电影需要单独购票，持普通参观券不能入场，场次在网上公布，建议提前一天预约。"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "参观券可直接入场"
+              },
+              {
+                "letter": "B",
+                "text": "穹顶电影须另购票"
+              },
+              {
+                "letter": "C",
+                "text": "现场不必预约"
+              },
+              {
+                "letter": "D",
+                "text": "电影全天循环免费"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "穹顶电影须另购票"
+          },
+          "audio_track": "part1",
+          "items": [
+            {
+              "number": 1,
+              "type": "passage_mcq",
+              "stem": "社区在楼道口设立了工具出借柜。居民用门禁卡登记后，可以借电钻、梯子和园艺剪，用完当天归还。管理员每周检查刀具和电池，损坏的及时更换。居民说，以前为偶尔用一次就买新工具，既占地方又浪费，现在邻里修修补补方便多了。柜门上只写借用规则，没有商业广告。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "柜子只向商家开放"
+                },
+                {
+                  "letter": "B",
+                  "text": "工具须一次性买走"
+                },
+                {
+                  "letter": "C",
+                  "text": "社区出借常用工具"
+                },
+                {
+                  "letter": "D",
+                  "text": "修理点已经关闭"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                1,
+                1
+              ],
+              "transcript": [
+                "社区在楼道口设立了工具出借柜。居民用门禁卡登记后，可以借电钻、梯子和园艺剪，用完当天归还。管理员每周检查刀具和电池，损坏的及时更换。居民说，以前为偶尔用一次就买新工具，既占地方又浪费，现在邻里修修补补方便多了。柜门上只写借用规则，没有商业广告。"
+              ],
+              "transcript_on_item": 1,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 58.67,
+                "part_track": "part1",
+                "part_track_start_sec": 24.35
+              }
+            },
+            {
+              "number": 2,
+              "type": "passage_mcq",
+              "stem": "一家社区药店在正式开门前增设了十五分钟的早窗，专门给需要长期取药的慢病患者。店员会提前核对处方和库存，减少老人在门口排队受冻。测量血压的座位也挪到了避风处。店长说，早窗不是扩大营业，而是把最急的取药需求安排在人少的时候。遇到行动不便的人，店员会把药送到门口。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "药店为慢病患者设早窗"
+                },
+                {
+                  "letter": "B",
+                  "text": "医院取消全部夜班"
+                },
+                {
+                  "letter": "C",
+                  "text": "药品改为网上发放"
+                },
+                {
+                  "letter": "D",
+                  "text": "诊所停止测量血压"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                2,
+                2
+              ],
+              "transcript": [
+                "一家社区药店在正式开门前增设了十五分钟的早窗，专门给需要长期取药的慢病患者。店员会提前核对处方和库存，减少老人在门口排队受冻。测量血压的座位也挪到了避风处。店长说，早窗不是扩大营业，而是把最急的取药需求安排在人少的时候。遇到行动不便的人，店员会把药送到门口。"
+              ],
+              "transcript_on_item": 2,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 99.57,
+                "part_track": "part1",
+                "part_track_start_sec": 65.24
+              }
+            },
+            {
+              "number": 3,
+              "type": "passage_mcq",
+              "stem": "水利部门最近修复了一座清代石闸。工程没有把它改成单纯的观赏景点，而是在保留原有构件的同时，加装了可手动启闭的辅助闸板，使汛期仍能调节水位。讲解牌同时介绍历史和防洪功能。负责人说，把文物用起来，才更能长期得到维护。附近学校还把这里当作水利课的实地点。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "古闸将被全部拆除"
+                },
+                {
+                  "letter": "B",
+                  "text": "河道准备永久封闭"
+                },
+                {
+                  "letter": "C",
+                  "text": "修复只为拍摄广告"
+                },
+                {
+                  "letter": "D",
+                  "text": "古闸修复兼顾防洪"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                3,
+                3
+              ],
+              "transcript": [
+                "水利部门最近修复了一座清代石闸。工程没有把它改成单纯的观赏景点，而是在保留原有构件的同时，加装了可手动启闭的辅助闸板，使汛期仍能调节水位。讲解牌同时介绍历史和防洪功能。负责人说，把文物用起来，才更能长期得到维护。附近学校还把这里当作水利课的实地点。"
+              ],
+              "transcript_on_item": 3,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 142.55,
+                "part_track": "part1",
+                "part_track_start_sec": 108.22
+              }
+            },
+            {
+              "number": 4,
+              "type": "passage_mcq",
+              "stem": "一所中学把一次性餐盒换成可回收的不锈钢餐盘，学生就餐后放到回收集成处，由食堂统一清洗消毒。试行两个月后，厨余和包装垃圾明显减少，学生也逐渐习惯把盘里的饭菜吃完。后勤主任说，循环使用不是为了省钱，而是让节约变成每天能看见的动作。损坏的餐盘会单独登记。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "学校改用一次性餐具"
+                },
+                {
+                  "letter": "B",
+                  "text": "循环餐盘减少垃圾"
+                },
+                {
+                  "letter": "C",
+                  "text": "食堂取消热食供应"
+                },
+                {
+                  "letter": "D",
+                  "text": "学生被禁止自带杯"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                4,
+                4
+              ],
+              "transcript": [
+                "一所中学把一次性餐盒换成可回收的不锈钢餐盘，学生就餐后放到回收集成处，由食堂统一清洗消毒。试行两个月后，厨余和包装垃圾明显减少，学生也逐渐习惯把盘里的饭菜吃完。后勤主任说，循环使用不是为了省钱，而是让节约变成每天能看见的动作。损坏的餐盘会单独登记。"
+              ],
+              "transcript_on_item": 4,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 182.48,
+                "part_track": "part1",
+                "part_track_start_sec": 148.15
+              }
+            },
+            {
+              "number": 5,
+              "type": "passage_mcq",
+              "stem": "一条紧挨医院住院部的夜市被迁到了两个街区以外的空地上。过去摊主叫卖和油烟机的声音常传到病房，夜班护士多次接到投诉。新场地加了隔音围挡，收市时间也提前半小时。街道负责人说，夜市可以保留烟火气，但不能让病人在本该休息的时候被吵醒。摊主的生意并未明显下降。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "夜市被迁到医院大厅"
+                },
+                {
+                  "letter": "B",
+                  "text": "医院要求摊主彻夜营业"
+                },
+                {
+                  "letter": "C",
+                  "text": "居民禁止晚间外出"
+                },
+                {
+                  "letter": "D",
+                  "text": "夜市外迁减轻医院噪音"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                5,
+                5
+              ],
+              "transcript": [
+                "一条紧挨医院住院部的夜市被迁到了两个街区以外的空地上。过去摊主叫卖和油烟机的声音常传到病房，夜班护士多次接到投诉。新场地加了隔音围挡，收市时间也提前半小时。街道负责人说，夜市可以保留烟火气，但不能让病人在本该休息的时候被吵醒。摊主的生意并未明显下降。"
+              ],
+              "transcript_on_item": 5,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 225.13,
+                "part_track": "part1",
+                "part_track_start_sec": 190.81
+              }
+            },
+            {
+              "number": 6,
+              "type": "passage_mcq",
+              "stem": "在一片易干的松林边缘，林业部门恢复了两座人工瞭望哨。护林员轮班用望远镜观察烟点和异常亮光，并用电台向山下汇报。虽然卫星也能监测过火面积，但近距离目视仍能更早发现刚冒头的星火。哨所还储备了饮水、地图和简易扑打工具，以备突发情况。遇有浓雾时，哨所会加密观察次数。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "瞭望哨改成旅游旅馆"
+                },
+                {
+                  "letter": "B",
+                  "text": "护林员停止使用电台"
+                },
+                {
+                  "letter": "C",
+                  "text": "林区哨所监视火情"
+                },
+                {
+                  "letter": "D",
+                  "text": "山路已被全线封闭"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                6,
+                6
+              ],
+              "transcript": [
+                "在一片易干的松林边缘，林业部门恢复了两座人工瞭望哨。护林员轮班用望远镜观察烟点和异常亮光，并用电台向山下汇报。虽然卫星也能监测过火面积，但近距离目视仍能更早发现刚冒头的星火。哨所还储备了饮水、地图和简易扑打工具，以备突发情况。遇有浓雾时，哨所会加密观察次数。"
+              ],
+              "transcript_on_item": 6,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 265.09,
+                "part_track": "part1",
+                "part_track_start_sec": 230.77
+              }
+            },
+            {
+              "number": 7,
+              "type": "passage_mcq",
+              "stem": "出租车公司给司机安排了基础急救培训，内容包括止血、侧卧和如何向急救中心说清位置。培训后，车上配备了一次性手套和三角巾，但明确规定司机不能擅自用药。上周已有司机在等红灯时发现乘客突然不适，按流程停车并呼叫救护车。经理说，这是职业责任，不是额外表演。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "出租车司机学急救"
+                },
+                {
+                  "letter": "B",
+                  "text": "公司取消夜间出车"
+                },
+                {
+                  "letter": "C",
+                  "text": "乘客必须自备药品"
+                },
+                {
+                  "letter": "D",
+                  "text": "车站禁止停车上下"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                7,
+                7
+              ],
+              "transcript": [
+                "出租车公司给司机安排了基础急救培训，内容包括止血、侧卧和如何向急救中心说清位置。培训后，车上配备了一次性手套和三角巾，但明确规定司机不能擅自用药。上周已有司机在等红灯时发现乘客突然不适，按流程停车并呼叫救护车。经理说，这是职业责任，不是额外表演。"
+              ],
+              "transcript_on_item": 7,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 308.61,
+                "part_track": "part1",
+                "part_track_start_sec": 274.29
+              }
+            },
+            {
+              "number": 8,
+              "type": "passage_mcq",
+              "stem": "一座海滨小镇把清理下来的牡蛎壳粉碎后，铺进了海边步道的基层，使路面更透水，下雨时不易积洼。外壳经过清洗和碾压，不会扎脚，也减少了直接丢弃造成的堆放。居民起初担心味道和外观，试用一段后发现路面更干爽。镇里准备在其他小路上推广这一做法。贝壳会先分类再使用。",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "海边禁止行人散步"
+                },
+                {
+                  "letter": "B",
+                  "text": "牡蛎壳铺成透水路"
+                },
+                {
+                  "letter": "C",
+                  "text": "码头改用金属地板"
+                },
+                {
+                  "letter": "D",
+                  "text": "养殖场已经全部关闭"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                8,
+                8
+              ],
+              "transcript": [
+                "一座海滨小镇把清理下来的牡蛎壳粉碎后，铺进了海边步道的基层，使路面更透水，下雨时不易积洼。外壳经过清洗和碾压，不会扎脚，也减少了直接丢弃造成的堆放。居民起初担心味道和外观，试用一段后发现路面更干爽。镇里准备在其他小路上推广这一做法。贝壳会先分类再使用。"
+              ],
+              "transcript_on_item": 8,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 350.51,
+                "part_track": "part1",
+                "part_track_start_sec": 316.19
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-2",
+          "name": "第二部分",
+          "item_range": [
+            9,
+            28
+          ],
+          "item_count": 20,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "男：午饭后我想去新开的那家面馆，你要一起吗？",
+              "女：我想去，可是下午两点有个短会，来不及排队。",
+              "男：那家店可以提前在应用程序上取号，我们现在先排上。",
+              "女：好，那我先取号，开完会再过来。",
+              "问：他们最后打算怎么做？"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "改去食堂吃饭"
+              },
+              {
+                "letter": "B",
+                "text": "先网上取号再去"
+              },
+              {
+                "letter": "C",
+                "text": "取消下午的短会"
+              },
+              {
+                "letter": "D",
+                "text": "改到明天再去吃"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "先网上取号再去"
+          },
+          "audio_track": "part2",
+          "items": [
+            {
+              "number": 9,
+              "type": "dialogue_mcq",
+              "stem": "女的主要想了解什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "如何申请法律援助经费"
+                },
+                {
+                  "letter": "B",
+                  "text": "晚班法律咨询如何报名"
+                },
+                {
+                  "letter": "C",
+                  "text": "社区是否开设律师事务所"
+                },
+                {
+                  "letter": "D",
+                  "text": "刑事案件怎样上诉"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                9,
+                9
+              ],
+              "transcript": [
+                "女：您好，我想报名社区法律咨询的晚班志愿者，还需要什么手续吗？",
+                "男：需要先参加两次培训，并签署保密承诺。我们接待的多是劳动和租房咨询，不处理刑事案件。",
+                "女：培训在工作日晚上吗？我白天要上班。",
+                "男：对，连续两个周三晚上七点到九点，在社区活动室，不能改成网上。",
+                "女：那通过以后就可以单独值班了吗？",
+                "男：还不行，前四周要跟值班律师一起坐席，熟悉登记和转介流程后再安排独立咨询。",
+                "女：明白了。如果遇到超出范围的问题怎么办？",
+                "男：先记录要点，再按手册转给合作律所，不要当场给出不确定的结论。",
+                "女：好，我今晚就把报名表交了。",
+                "男：表上请写清可以值班的星期，我们好排班。",
+                "女：如果培训那天加班来不了，还能补一次吗？",
+                "男：补课只安排在第二个周三之前，错过就要等下一期。",
+                "女：好，我尽量把这两周的晚班都调开。"
+              ],
+              "transcript_on_item": 9,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 503.53,
+                "part_track": "part2",
+                "part_track_start_sec": 110.95
+              }
+            },
+            {
+              "number": 10,
+              "type": "dialogue_mcq",
+              "stem": "男的说培训如何安排？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "改成完全线上上课"
+                },
+                {
+                  "letter": "B",
+                  "text": "只在周末上午进行"
+                },
+                {
+                  "letter": "C",
+                  "text": "由报名者自己选时间"
+                },
+                {
+                  "letter": "D",
+                  "text": "两个周三晚上现场培训"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                10,
+                10
+              ],
+              "transcript": [],
+              "transcript_on_item": 10,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 520.4,
+                "part_track": "part2",
+                "part_track_start_sec": 127.83
+              }
+            },
+            {
+              "number": 11,
+              "type": "dialogue_mcq",
+              "stem": "通过培训后新志愿者要先做什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "马上独立接待来访"
+                },
+                {
+                  "letter": "B",
+                  "text": "先去合作律所实习一年"
+                },
+                {
+                  "letter": "C",
+                  "text": "先与值班律师一起坐席"
+                },
+                {
+                  "letter": "D",
+                  "text": "只负责打扫活动室"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                11,
+                11
+              ],
+              "transcript": [],
+              "transcript_on_item": 11,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 537.77,
+                "part_track": "part2",
+                "part_track_start_sec": 145.19
+              }
+            },
+            {
+              "number": 12,
+              "type": "dialogue_mcq",
+              "stem": "两人在商量什么事？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "如何安排母亲的日间照护"
+                },
+                {
+                  "letter": "B",
+                  "text": "是否出售现在的房子"
+                },
+                {
+                  "letter": "C",
+                  "text": "怎样给母亲办理护照"
+                },
+                {
+                  "letter": "D",
+                  "text": "要不要更换家庭医生"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                12,
+                12
+              ],
+              "transcript": [
+                "男：妈最近下楼越来越慢，你看是把她送到日间照料中心，还是请人上门？",
+                "女：日间照料有伴儿，午饭也规范，可她认床，换环境会睡不好。",
+                "男：上门护理能按她的作息来，但白天家里就她一个人，我还是不放心。",
+                "女：要不先试两周日间照料，周二周四送去，其余日子请护工上门两小时，帮她洗澡、量血压。",
+                "男：费用呢？两边都请，会不会重复花钱？",
+                "女：中心按天结算，不去就不收；护工按小时算，我们可以先买套餐，用不够再调整。",
+                "男：那交通怎么解决？公交她坐不稳。",
+                "女：中心有接送车，七点半到小区门口，回来送到单元门。",
+                "男：好，那我明天先带她去参观一下食堂和休息室，她同意了我们再签。",
+                "女：对，别替她做完决定，先让她看看环境。",
+                "男：参观的时候我也问问中心有没有安静的午休角落。",
+                "女：对，还要看卫生间是不是靠近休息室，免得她来回走太累。",
+                "男：这些我都记在本子上，回来我们再跟她商量。"
+              ],
+              "transcript_on_item": 12,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 639.24,
+                "part_track": "part2",
+                "part_track_start_sec": 246.66
+              }
+            },
+            {
+              "number": 13,
+              "type": "dialogue_mcq",
+              "stem": "女的最担心什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "中心的午餐不合口味"
+                },
+                {
+                  "letter": "B",
+                  "text": "接送车不准时"
+                },
+                {
+                  "letter": "C",
+                  "text": "母亲换环境会睡不好"
+                },
+                {
+                  "letter": "D",
+                  "text": "护工不会测量血压"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                13,
+                13
+              ],
+              "transcript": [],
+              "transcript_on_item": 13,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 656.2,
+                "part_track": "part2",
+                "part_track_start_sec": 263.62
+              }
+            },
+            {
+              "number": 14,
+              "type": "dialogue_mcq",
+              "stem": "他们最后打算怎么做？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻签一年的全托合同"
+                },
+                {
+                  "letter": "B",
+                  "text": "先参观再决定试两周照料"
+                },
+                {
+                  "letter": "C",
+                  "text": "只请护工、不再考虑中心"
+                },
+                {
+                  "letter": "D",
+                  "text": "让母亲自己坐公交去中心"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                14,
+                14
+              ],
+              "transcript": [],
+              "transcript_on_item": 14,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 673.04,
+                "part_track": "part2",
+                "part_track_start_sec": 280.46
+              }
+            },
+            {
+              "number": 15,
+              "type": "dialogue_mcq",
+              "stem": "他们为什么要改行程？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "列车因换轨暂时停运"
+                },
+                {
+                  "letter": "B",
+                  "text": "工厂临时取消接待"
+                },
+                {
+                  "letter": "C",
+                  "text": "公交线路永久关闭"
+                },
+                {
+                  "letter": "D",
+                  "text": "他们把门票弄丢了"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                15,
+                15
+              ],
+              "transcript": [
+                "女：广播说去工厂那趟车因为换轨停运三天，我们下午的参观还去得了吗？",
+                "男：票务处建议改乘区间公交到南站，再走二十分钟。时间会多出来四十分钟。",
+                "女：那原来约好两点的讲解，会不会赶不上？",
+                "男：我已经给接待科打过电话，他们同意改到三点半，并保留参观名额。",
+                "女：设备资料还在行李里，会不会被转到错的车站？",
+                "男：行李可以随我们改签到南站提取，不必再回原来的候车室。",
+                "女：要是公交也排队呢？",
+                "男：售票员说这几天加了临时班次，大约十五分钟一趟，不必太担心。",
+                "女：好，那我们现在就去改签，顺便买两张公交票。",
+                "男：对，先把行程定死，再通知工厂门口的保安我们晚到。",
+                "女：改签手续费高不高？",
+                "男：因为是线路原因，手续费免了，只是到达时刻变了。",
+                "女：那就好，我们把新时间发到工作群里，免得同事还按两点去门口等。"
+              ],
+              "transcript_on_item": 15,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 764.27,
+                "part_track": "part2",
+                "part_track_start_sec": 371.7
+              }
+            },
+            {
+              "number": 16,
+              "type": "dialogue_mcq",
+              "stem": "男的已经和接待科商定了什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "参观取消，改成寄材料"
+                },
+                {
+                  "letter": "B",
+                  "text": "仍按两点整到达讲解"
+                },
+                {
+                  "letter": "C",
+                  "text": "改到第二天早上再去"
+                },
+                {
+                  "letter": "D",
+                  "text": "推迟到三点半并保留名额"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                16,
+                16
+              ],
+              "transcript": [],
+              "transcript_on_item": 16,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 781.4,
+                "part_track": "part2",
+                "part_track_start_sec": 388.82
+              }
+            },
+            {
+              "number": 17,
+              "type": "dialogue_mcq",
+              "stem": "行李将如何处理？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "行李改签到南站提取"
+                },
+                {
+                  "letter": "B",
+                  "text": "行李退回出发地"
+                },
+                {
+                  "letter": "C",
+                  "text": "行李必须带回原候车室"
+                },
+                {
+                  "letter": "D",
+                  "text": "行李改由工厂邮寄"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                17,
+                17
+              ],
+              "transcript": [],
+              "transcript_on_item": 17,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 799.3,
+                "part_track": "part2",
+                "part_track_start_sec": 406.73
+              }
+            },
+            {
+              "number": 18,
+              "type": "dialogue_mcq",
+              "stem": "对话主要讨论什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "是否关闭分类站"
+                },
+                {
+                  "letter": "B",
+                  "text": "怎样提高垃圾收费"
+                },
+                {
+                  "letter": "C",
+                  "text": "要不要增加厨余桶"
+                },
+                {
+                  "letter": "D",
+                  "text": "如何改进玻璃的投放"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                18,
+                18
+              ],
+              "transcript": [
+                "女：周站长，这周好几个居民把玻璃扔进了日常可回收桶，分拣时划手了。",
+                "男：我们改成分时段接收以后，说明还不够清楚。玻璃只在周三、周六上午收，别的时间请先放在家里。",
+                "女：有人说家里地方小，能不能门口加一个小铁箱？",
+                "男：可以在每栋楼设置一个带盖的临时存放处，但只放完整的瓶子，碎玻璃还是要包好，等到开放日再交。",
+                "女：开放日会不会排长队？",
+                "男：我们准备增加一个窗口，专门收玻璃，其他可回收物走原来的通道，避免混在一起。",
+                "女：那社区群里的通知要不要把时间用红色标出来？",
+                "男：要，而且还得写清楚：啤酒瓶、药瓶都可以，灯管和镜子不要放进来，那些走有害垃圾。",
+                "女：好，我今晚就改通知，也请物业在电梯里贴一张。",
+                "男：贴的时候附上示意图，箭头标到临时存放处，别再让人找错地方。",
+                "女：示意图我请设计专业的学生帮忙画，尽量少用字、多用图。",
+                "男：这样好。等这周六走完一遍，我们再看还要不要延长半小时。",
+                "女：要是有人把灯管混进来怎么办？",
+                "男：窗口准备了拒收说明和有害垃圾的指引，当场帮他改投，而不是罚完就了事。",
+                "女：这样更清楚，我也写进通知里。"
+              ],
+              "transcript_on_item": 18,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 914.14,
+                "part_track": "part2",
+                "part_track_start_sec": 521.56
+              }
+            },
+            {
+              "number": 19,
+              "type": "dialogue_mcq",
+              "stem": "家里地方小的居民可以怎样做？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "全天任意时间都接收玻璃"
+                },
+                {
+                  "letter": "B",
+                  "text": "碎玻璃也可直接放入铁箱"
+                },
+                {
+                  "letter": "C",
+                  "text": "楼内暂存，玻璃包好再交"
+                },
+                {
+                  "letter": "D",
+                  "text": "只允许交啤酒瓶"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                19,
+                19
+              ],
+              "transcript": [],
+              "transcript_on_item": 19,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 931.14,
+                "part_track": "part2",
+                "part_track_start_sec": 538.56
+              }
+            },
+            {
+              "number": 20,
+              "type": "dialogue_mcq",
+              "stem": "他们准备怎样避免开放日排长队？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消其他可回收物通道"
+                },
+                {
+                  "letter": "B",
+                  "text": "增加专门收玻璃的窗口"
+                },
+                {
+                  "letter": "C",
+                  "text": "改成只在晚上接收"
+                },
+                {
+                  "letter": "D",
+                  "text": "让居民自己分拣到站外"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                20,
+                20
+              ],
+              "transcript": [],
+              "transcript_on_item": 20,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 949.2,
+                "part_track": "part2",
+                "part_track_start_sec": 556.62
+              }
+            },
+            {
+              "number": 21,
+              "type": "dialogue_mcq",
+              "stem": "女的接下来要做什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "先去采购新的灯管"
+                },
+                {
+                  "letter": "B",
+                  "text": "改通知并请物业贴示意图"
+                },
+                {
+                  "letter": "C",
+                  "text": "把镜子也列入可回收玻璃"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消本周六的开放日"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                21,
+                21
+              ],
+              "transcript": [],
+              "transcript_on_item": 21,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 967.37,
+                "part_track": "part2",
+                "part_track_start_sec": 574.79
+              }
+            },
+            {
+              "number": 22,
+              "type": "dialogue_mcq",
+              "stem": "男的主要在谈什么安排？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "门诊预约与号源分流"
+                },
+                {
+                  "letter": "B",
+                  "text": "医院准备搬迁到新址"
+                },
+                {
+                  "letter": "C",
+                  "text": "取消所有线下窗口"
+                },
+                {
+                  "letter": "D",
+                  "text": "提高专家门诊价格"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                22,
+                22
+              ],
+              "transcript": [
+                "男：医院打算下个月把普通门诊改成上午预约、下午留一部分急诊号，想听听科室的意见。",
+                "女：我们支持分流，但担心不会上网的老人上午挂不上号，下午又挤在急诊。",
+                "男：所以准备在大厅保留人工窗口，专门给六十岁以上的患者预约当天上午的号，不必自己操作手机。",
+                "女：那复诊的慢性病人呢？他们时间比较固定。",
+                "男：复诊可以提前两周在窗口或电话预约，不必再跟当天的初诊抢号。",
+                "女：下午的急诊号会不会被普通感冒占满，真正急的反而等很久？",
+                "男：急诊号要由分诊护士评估后才发，不是谁来都取。评估不通过的，引导到第二天上午预约。",
+                "女：这规定得写进告示，不然患者会以为窗口故意刁难。",
+                "男：对，告示和广播都要说清楚。试行两个月后，我们再统计等待时间和投诉。",
+                "女：建议把统计结果向患者代表公开，别只在内部会上讲。",
+                "男：可以。也请你们把做不到的环节写下来，比如哪些病不适合隔日再约。",
+                "女：我们周五前整理一份清单给你。",
+                "男：告示里还要写明，急诊评估不是拒绝看病，只是把不急的情况排到更合适的时段。",
+                "女：对，这句话很重要，不然容易造成对立。"
+              ],
+              "transcript_on_item": 22,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1081.22,
+                "part_track": "part2",
+                "part_track_start_sec": 688.64
+              }
+            },
+            {
+              "number": 23,
+              "type": "dialogue_mcq",
+              "stem": "不会上网的老人上午怎样挂号？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "老人必须全部改用手机"
+                },
+                {
+                  "letter": "B",
+                  "text": "上午停止接待老年患者"
+                },
+                {
+                  "letter": "C",
+                  "text": "大厅窗口帮老人约上午号"
+                },
+                {
+                  "letter": "D",
+                  "text": "老人只能下午来看急诊"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                23,
+                23
+              ],
+              "transcript": [],
+              "transcript_on_item": 23,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1098.77,
+                "part_track": "part2",
+                "part_track_start_sec": 706.19
+              }
+            },
+            {
+              "number": 24,
+              "type": "dialogue_mcq",
+              "stem": "慢性病复诊准备怎样安排？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "复诊必须当天凌晨排队"
+                },
+                {
+                  "letter": "B",
+                  "text": "复诊全部改到急诊处理"
+                },
+                {
+                  "letter": "C",
+                  "text": "复诊取消，只接受初诊"
+                },
+                {
+                  "letter": "D",
+                  "text": "复诊可提前两周或电话约"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                24,
+                24
+              ],
+              "transcript": [],
+              "transcript_on_item": 24,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1116.89,
+                "part_track": "part2",
+                "part_track_start_sec": 724.31
+              }
+            },
+            {
+              "number": 25,
+              "type": "dialogue_mcq",
+              "stem": "女的希望试行后怎样处理统计结果？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻取消试行"
+                },
+                {
+                  "letter": "B",
+                  "text": "只在内部会议上汇报数据"
+                },
+                {
+                  "letter": "C",
+                  "text": "公开等待时间和投诉统计"
+                },
+                {
+                  "letter": "D",
+                  "text": "把全部号源放到网上拍卖"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                25,
+                25
+              ],
+              "transcript": [],
+              "transcript_on_item": 25,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1134.94,
+                "part_track": "part2",
+                "part_track_start_sec": 742.36
+              }
+            },
+            {
+              "number": 26,
+              "type": "dialogue_mcq",
+              "stem": "女的正在询问什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "电台晚会的门票如何出售"
+                },
+                {
+                  "letter": "B",
+                  "text": "是否更换专业主持人"
+                },
+                {
+                  "letter": "C",
+                  "text": "摄影课期末如何考试"
+                },
+                {
+                  "letter": "D",
+                  "text": "纪录片资助截止与准备"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                26,
+                26
+              ],
+              "transcript": [
+                "女：市里短纪录片资助的截止是下周三吗？我们电台的成片还差采访。",
+                "男：校内预审是下周三，正式报送可以再宽限三天，但必须先把样片和预算交到学院。",
+                "女：设备怎么借？上次摄影课把两台稳定器都占了。",
+                "男：媒体中心答应给我们优先档，周二上午可以取，用完当天晚上归还并填写损耗。",
+                "女：采访对象是菜市场的搬运工，他们早上才有空，我们是不是得凌晨出发？",
+                "男：对，四点半在校门口集合。我已经跟保安打过招呼，可以提前开侧门。",
+                "女：如果预审让我们压缩十分钟，还来得及改吗？",
+                "男：片长本来就按十五分钟做的，留了两个可删的段落，应该不用重拍。",
+                "女：那我今晚先把解说词再收一收，预算表你明天上午发给我。",
+                "男：好，表里我会把交通和磁带备份两项单列，避免评审以为我们漏报。",
+                "女：采访时如果对方不愿意出镜呢？",
+                "男：可以只录音、不露面，素材同样能用，但要在同意书上写清楚。",
+                "女：好，我把同意书也提前打印出来。"
+              ],
+              "transcript_on_item": 26,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1238.04,
+                "part_track": "part2",
+                "part_track_start_sec": 845.46
+              }
+            },
+            {
+              "number": 27,
+              "type": "dialogue_mcq",
+              "stem": "男的说正式报送还可以怎样？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "正式报送还可再宽限三天"
+                },
+                {
+                  "letter": "B",
+                  "text": "报送时间已经提前一周"
+                },
+                {
+                  "letter": "C",
+                  "text": "不必再交样片和预算"
+                },
+                {
+                  "letter": "D",
+                  "text": "只能改成下个学期再报"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                27,
+                27
+              ],
+              "transcript": [],
+              "transcript_on_item": 27,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1255.11,
+                "part_track": "part2",
+                "part_track_start_sec": 862.53
+              }
+            },
+            {
+              "number": 28,
+              "type": "dialogue_mcq",
+              "stem": "设备准备如何借用？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "设备可以借到下周归还"
+                },
+                {
+                  "letter": "B",
+                  "text": "周二上午取，当天晚上还"
+                },
+                {
+                  "letter": "C",
+                  "text": "必须自己购买稳定器"
+                },
+                {
+                  "letter": "D",
+                  "text": "改用手机拍，不再借设备"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                28,
+                28
+              ],
+              "transcript": [],
+              "transcript_on_item": 28,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1273.29,
+                "part_track": "part2",
+                "part_track_start_sec": 880.71
+              }
+            }
+          ]
+        },
+        {
+          "id": "listening-3",
+          "name": "第三部分",
+          "item_range": [
+            29,
+            40
+          ],
+          "item_count": 12,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "transcript": [
+              "一座滨河步道改造完成后，管理处没有立刻允许骑行，而是先开放步行两周，观察人流最密集的时段，再决定是否划出一条单向自行车道。负责人解释，步道最窄的几处如果同时走行人和自行车，容易相撞，必须先把数据看清楚再改规则。",
+              "问：管理处为什么没有马上允许骑行？"
+            ],
+            "options": [
+              {
+                "letter": "A",
+                "text": "步道尚未完全修好"
+              },
+              {
+                "letter": "B",
+                "text": "先观察人流再定规则"
+              },
+              {
+                "letter": "C",
+                "text": "附近居民联名反对"
+              },
+              {
+                "letter": "D",
+                "text": "自行车道材料不够"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "先观察人流再定规则"
+          },
+          "audio_track": "part3",
+          "items": [
+            {
+              "number": 29,
+              "type": "passage_mcq",
+              "stem": "何秋雨目前主要负责什么工作？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "设计新的旅游索道"
+                },
+                {
+                  "letter": "B",
+                  "text": "统计进山游客人数"
+                },
+                {
+                  "letter": "C",
+                  "text": "砍伐步道两侧的树木"
+                },
+                {
+                  "letter": "D",
+                  "text": "巡查并清理山路排水"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                29,
+                29
+              ],
+              "transcript": [
+                "入秋以后，山路养护员何秋雨几乎每天都要沿着一条通向林场的步道检查排水沟。这条路并不宽，却是附近村民下山买药品、送孩子上学的近路。一场暴雨过后，落叶和碎石很容易把边沟堵住，水一漫到路面，土就松，人走上去会打滑。何秋雨背着一把长柄钩和一只小桶，看见沟里堆积，就蹲下来清理。她把容易塌方的路段拍下来，晚上交给镇里的养护台账，而不是只在群里口头说一声。以前只在灾后才集中抢修，往往要等路已经断了才有人上山。现在她改为雨前巡一遍、雨后三小时内再巡一遍，重点看涵洞入口有没有被树枝卡住。有一次夜间降雨量大，她打着手电发现一处涵管偏移，立即设置反光锥，并通知停用该段夜路，避免早班工人踩空。她常对一起巡路的年轻人说，山路的安全不在于修得多漂亮，而在于水能走、人能看见危险。她还把容易出问题的十几个点编成手册，要求接班的人出发前先看一眼天气和昨日照片，再决定先去哪一段。暴雨来临前，她还会对照前一天的照片和降雨预报，判断哪几处沟口最容易先堵。有一次连续降雨，她在同一路段来回走了三遍，才确认涵洞排水已经恢复。镇里后来把她的点位手册印成薄册，发给相邻两条步道的养护员对照使用。何秋雨常说，清理沟不是出风头的活，但只要水能顺畅离开路面，行人的安全就多了一分把握。她还建议在重点弯道加装小型反光标志，让早行的人在雾气里也能看清路沿。这些标志并不起眼，却能在湿滑的早晨减少摔倒。她把更换标志的日期也写进手册，避免坏了很久没人过问。"
+              ],
+              "transcript_on_item": 29,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1457.45,
+                "part_track": "part3",
+                "part_track_start_sec": 167.29
+              }
+            },
+            {
+              "number": 30,
+              "type": "passage_mcq",
+              "stem": "这条山路为什么特别需要关注排水？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这条路只供旅游观光"
+                },
+                {
+                  "letter": "B",
+                  "text": "近路积水会使路面打滑"
+                },
+                {
+                  "letter": "C",
+                  "text": "山上已经通了公共汽车"
+                },
+                {
+                  "letter": "D",
+                  "text": "林场要求彻底封闭步道"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                30,
+                30
+              ],
+              "transcript": [],
+              "transcript_on_item": 30,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1475.59,
+                "part_track": "part3",
+                "part_track_start_sec": 185.43
+              }
+            },
+            {
+              "number": 31,
+              "type": "passage_mcq",
+              "stem": "她改进后的巡查方式有什么特点？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "雨前雨后巡查并做记录"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消台账只口头汇报"
+                },
+                {
+                  "letter": "C",
+                  "text": "只在旅游旺季派人值守"
+                },
+                {
+                  "letter": "D",
+                  "text": "维修都交给游客去做"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                31,
+                31
+              ],
+              "transcript": [],
+              "transcript_on_item": 31,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1494.08,
+                "part_track": "part3",
+                "part_track_start_sec": 203.92
+              }
+            },
+            {
+              "number": 32,
+              "type": "passage_mcq",
+              "stem": "何秋雨如何看待山路的安全？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "安全主要靠把路修得很宽"
+                },
+                {
+                  "letter": "B",
+                  "text": "夜间不应当设置任何警示"
+                },
+                {
+                  "letter": "C",
+                  "text": "水能走且人能看见危险"
+                },
+                {
+                  "letter": "D",
+                  "text": "手册没有必要，全凭经验"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                32,
+                32
+              ],
+              "transcript": [],
+              "transcript_on_item": 32,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1512.43,
+                "part_track": "part3",
+                "part_track_start_sec": 222.27
+              }
+            },
+            {
+              "number": 33,
+              "type": "passage_mcq",
+              "stem": "这项研究主要关注什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "晚间服务是否真正开放"
+                },
+                {
+                  "letter": "B",
+                  "text": "如何扩建大型购物中心"
+                },
+                {
+                  "letter": "C",
+                  "text": "是否取消全部社区诊所"
+                },
+                {
+                  "letter": "D",
+                  "text": "怎样提高周末旅游收入"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                33,
+                33
+              ],
+              "transcript": [
+                "一份关于“十五分钟生活圈”的调查报告指出，许多街区在地图上看起来设施齐全，真正到了晚上，诊所、小型菜店和社区服务站却常常已经关门。研究团队在三个典型社区连续记录了四周的营业时间，发现工作日晚间能够看普通门诊或取常用药的机构不足两成，而宣传材料仍把它们画进生活圈。居民的不满并不主要针对白天的商业，而在于下班后遇到发热、儿童外伤或老人取药时，仍要跨越更远的距离。报告认为，生活圈的质量不能只用设施数量来衡量，更要看它在人们最需要的时段是否仍然开放。一些街区为了完成考核，把临时展销点、周末才开门的体验店也计入覆盖范围，这会让数据看起来好看，却帮不上夜班回家的人。研究还比较了不同年龄段的晚间出行：年轻人更多是为了用餐和社交，带小孩的家庭和老年居民则更关心能否就近得到基本医疗和买到常用药。因此，如果政策只围绕增加店铺数量来设计，就容易忽略开放时间这一关键条件。团队建议，先在两到三个街区按真实营业时段重新绘制生活圈，比较夜间就医次数、投诉和商家存活率，再决定是否扩大宣传口径。他们强调，数据应当向居民公开，让大家看见哪些点位在晚上仍然可用，而不是只在展示板上看到密集的圆点。对夜间值班的医务和零售人员，报告认为也应提供安全的回家路线和基本休息空间，否则延长开放很难持续。报告还提醒，统计开放时间不能只看招牌上的印刷时刻，而要按实际接诊和收银记录来核对，否则延长开放只是一句口号。对夜间仍坚持值班的小诊所，研究建议在水电和安保上给予基本支持，而不是把压力全部留给个体医生。只有让这些点位真正撑过晚上，十五分钟生活圈才不会停在图纸上。否则，再密集的圆点也只是白天的风景。"
+              ],
+              "transcript_on_item": 33,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1675.31,
+                "part_track": "part3",
+                "part_track_start_sec": 385.15
+              }
+            },
+            {
+              "number": 34,
+              "type": "passage_mcq",
+              "stem": "居民不满的主要原因是什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "白天的商店数量不够多"
+                },
+                {
+                  "letter": "B",
+                  "text": "街区完全没有宣传材料"
+                },
+                {
+                  "letter": "C",
+                  "text": "下班后看病仍要走很远"
+                },
+                {
+                  "letter": "D",
+                  "text": "夜班人员拒绝绘制地图"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                34,
+                34
+              ],
+              "transcript": [],
+              "transcript_on_item": 34,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1693.08,
+                "part_track": "part3",
+                "part_track_start_sec": 402.92
+              }
+            },
+            {
+              "number": 35,
+              "type": "passage_mcq",
+              "stem": "报告认为应怎样衡量生活圈质量？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "应当只统计临时展销点"
+                },
+                {
+                  "letter": "B",
+                  "text": "生活圈只需看设施数量"
+                },
+                {
+                  "letter": "C",
+                  "text": "夜间开放会降低服务质量"
+                },
+                {
+                  "letter": "D",
+                  "text": "还要看关键时段是否开放"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                35,
+                35
+              ],
+              "transcript": [],
+              "transcript_on_item": 35,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1710.89,
+                "part_track": "part3",
+                "part_track_start_sec": 420.73
+              }
+            },
+            {
+              "number": 36,
+              "type": "passage_mcq",
+              "stem": "研究团队建议下一步怎样做？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立即在全市更换所有招牌"
+                },
+                {
+                  "letter": "B",
+                  "text": "按实营业时段重绘并公开"
+                },
+                {
+                  "letter": "C",
+                  "text": "停止向居民提供任何信息"
+                },
+                {
+                  "letter": "D",
+                  "text": "把诊所全部改成体验店"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                36,
+                36
+              ],
+              "transcript": [],
+              "transcript_on_item": 36,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1729.44,
+                "part_track": "part3",
+                "part_track_start_sec": 439.28
+              }
+            },
+            {
+              "number": 37,
+              "type": "passage_mcq",
+              "stem": "这段话主要谈什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "周家准备改种水稻"
+                },
+                {
+                  "letter": "B",
+                  "text": "传统酱油坊如何应对认证"
+                },
+                {
+                  "letter": "C",
+                  "text": "河边将建大型化工厂"
+                },
+                {
+                  "letter": "D",
+                  "text": "游客被禁止进入小镇"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                37,
+                37
+              ],
+              "transcript": [
+                "在一座沿河的小镇上，周家酱油坊已经开了三代。院子里一排排晒缸仍然靠日晒和自然发酵，气味很冲，却是老顾客认准的味道。近年来，食品安全认证提出了更严格的卫生和记录要求，有人劝他们改成全封闭的不锈钢罐，彻底告别露天开缸。周师傅没有立刻答应。他请食品学院的老师来测量开缸环境的温度、灰尘和菌群，发现只要把缸台加高、加可冲洗的遮雨棚，并给每口缸建立发酵日志，关键指标就能稳定在合格范围。于是作坊保留了传统晒制，同时把灌装、封口和仓储改到单独的洁净间完成，避免两套流程混在一起。认证通过以后，订单并没有立刻翻倍，但学校食堂和几家老字号餐馆愿意继续采用，因为味道没有被“标准”冲掉。作坊还从每批合格酱油的收入里拨出一笔固定的出师补助，让决心跟缸的年轻人不必再完全依靠家里贴补。每年秋季，他们会办一次短期观摩，示范如何记录发酵，涉及自家菌种配比的步骤则只讲原则，不开放拍照。周师傅说，传统行业要活下去，关键不是把所有工序都换成新设备，而是分清哪些环节必须坚守，哪些环节可以交给更干净、更可追溯的方法。他希望十年以后，河边的晒缸还在冒香，而不是只剩一块供人打卡的旧招牌。为了让记录可追溯，每口缸都有编号和开缸日期，异常气味也会被写进日志，便于以后查找原因。镇里的质量监督人员定期抽检，合格的批次才能进入灌装间。作坊也跟邻近的食品职校商量好，每个学期接纳两名发酵专业的实习生，让他们先理解发酵需要等待，再谈效率和规模。这样，作坊既守住了味道，也为年轻人留下了可以学下去的路径。周师傅常说，证书是进门的钥匙，而缸里的功夫，还是要靠一天一天的观察和记录才能留下来。他把这些想法写进了给学徒看的入门须知，要求新来的人先学会记录，再动手。"
+              ],
+              "transcript_on_item": 37,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1893.69,
+                "part_track": "part3",
+                "part_track_start_sec": 603.53
+              }
+            },
+            {
+              "number": 38,
+              "type": "passage_mcq",
+              "stem": "面对更严的认证，作坊采取了什么做法？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻改成全封闭不锈钢罐"
+                },
+                {
+                  "letter": "B",
+                  "text": "放弃认证不管卫生"
+                },
+                {
+                  "letter": "C",
+                  "text": "保留晒制并设洁净灌装间"
+                },
+                {
+                  "letter": "D",
+                  "text": "把全部生产搬到外地工厂"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                38,
+                38
+              ],
+              "transcript": [],
+              "transcript_on_item": 38,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1910.97,
+                "part_track": "part3",
+                "part_track_start_sec": 620.81
+              }
+            },
+            {
+              "number": 39,
+              "type": "passage_mcq",
+              "stem": "认证通过后出现了什么情况？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "订单立即增加了数倍"
+                },
+                {
+                  "letter": "B",
+                  "text": "食堂全部改用进口酱油"
+                },
+                {
+                  "letter": "C",
+                  "text": "老顾客因味道改变离开"
+                },
+                {
+                  "letter": "D",
+                  "text": "食堂餐馆愿继续采用"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                39,
+                39
+              ],
+              "transcript": [],
+              "transcript_on_item": 39,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1929.84,
+                "part_track": "part3",
+                "part_track_start_sec": 639.68
+              }
+            },
+            {
+              "number": 40,
+              "type": "passage_mcq",
+              "stem": "周师傅认为传统行业要活下去的关键是什么？",
+              "stem_printed": false,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "分清须坚守和可改进处"
+                },
+                {
+                  "letter": "B",
+                  "text": "把所有工序都换成新设备"
+                },
+                {
+                  "letter": "C",
+                  "text": "只靠旅游拍照维持招牌"
+                },
+                {
+                  "letter": "D",
+                  "text": "停止培养任何学徒"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [],
+              "scope": [
+                40,
+                40
+              ],
+              "transcript": [],
+              "transcript_on_item": 40,
+              "audio": {
+                "cue": "question-number announcement",
+                "full_track_start_sec": 1947.92,
+                "part_track": "part3",
+                "part_track_start_sec": 657.76
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "item_count": 40,
+      "item_range": [
+        41,
+        80
+      ],
+      "time": "40分钟",
+      "section_max_items": 40,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "reading-1",
+          "name": "第一部分",
+          "item_range": [
+            41,
+            50
+          ],
+          "item_count": 10,
+          "instructions": "选词填空。",
+          "example": {
+            "label": "例",
+            "passage": "这份报告里的数据还需要再（　B　）核对一遍，否则会上容易出现互相矛盾的结论。",
+            "options": [
+              {
+                "letter": "A",
+                "text": "草率"
+              },
+              {
+                "letter": "B",
+                "text": "仔细"
+              },
+              {
+                "letter": "C",
+                "text": "匆忙"
+              },
+              {
+                "letter": "D",
+                "text": "随意"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "仔细"
+          },
+          "banks": [
+            {
+              "bank_id": "cloze_0",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "item_range": [
+                41,
+                45
+              ],
+              "range_label": "41-45"
+            },
+            {
+              "bank_id": "cloze_1",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "item_range": [
+                46,
+                50
+              ],
+              "range_label": "46-50"
+            }
+          ],
+          "type": "选词填空",
+          "items": [
+            {
+              "number": 41,
+              "type": "选词填空",
+              "stem": "__41__",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "passage_on_item": 41,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "系统"
+                },
+                {
+                  "letter": "B",
+                  "text": "随意"
+                },
+                {
+                  "letter": "C",
+                  "text": "奢侈"
+                },
+                {
+                  "letter": "D",
+                  "text": "短暂"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:57O757uf",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 42,
+              "type": "选词填空",
+              "stem": "__42__",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "passage_on_item": 41,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "借口"
+                },
+                {
+                  "letter": "B",
+                  "text": "谣言"
+                },
+                {
+                  "letter": "C",
+                  "text": "档案"
+                },
+                {
+                  "letter": "D",
+                  "text": "脾气"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5qGj5qGI",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 43,
+              "type": "选词填空",
+              "stem": "__43__",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "passage_on_item": 41,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "销毁"
+                },
+                {
+                  "letter": "B",
+                  "text": "整理"
+                },
+                {
+                  "letter": "C",
+                  "text": "隐瞒"
+                },
+                {
+                  "letter": "D",
+                  "text": "堵塞"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5pW055CG",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 44,
+              "type": "选词填空",
+              "stem": "__44__",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "passage_on_item": 41,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "流行"
+                },
+                {
+                  "letter": "B",
+                  "text": "扩张"
+                },
+                {
+                  "letter": "C",
+                  "text": "发财"
+                },
+                {
+                  "letter": "D",
+                  "text": "消失"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5raI5aSx",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 45,
+              "type": "选词填空",
+              "stem": "__45__",
+              "passage": "在一座方言正在迅速减少的小城，几位教师利用周末走访老人，把口头故事、民谣和日常对话录下来，当作一项__41__工作。他们先征得讲述者同意，再用统一设备录音，并注明讲述者的年龄、村组和话题，使这些材料日后能够成为可查阅的__42__。录音之后，志愿者还要把含混的音节反复核对，尽量准确地把内容__43__成文字，同时保留那些一时难以用汉字写出的地方土语。整理的目的不是把方言“纠正”成普通话，而是留下它原来的节奏和用词，避免这些说法随着讲述者老去而彻底__44__。部分整理好的片段被用在本地中学的乡土课堂上，也放到社区活动室供居民借听。组织者强调，这些录音应当向公众__45__开放，但不能被随意剪辑去取笑发音。",
+              "passage_on_item": 41,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "秘密"
+                },
+                {
+                  "letter": "B",
+                  "text": "公开"
+                },
+                {
+                  "letter": "C",
+                  "text": "垄断"
+                },
+                {
+                  "letter": "D",
+                  "text": "推迟"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5YWs5byA",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 46,
+              "type": "选词填空",
+              "stem": "__46__",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "passage_on_item": 46,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "拍卖"
+                },
+                {
+                  "letter": "B",
+                  "text": "废弃"
+                },
+                {
+                  "letter": "C",
+                  "text": "利用"
+                },
+                {
+                  "letter": "D",
+                  "text": "封闭"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5Yip55So",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 47,
+              "type": "选词填空",
+              "stem": "__47__",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "passage_on_item": 46,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "停留"
+                },
+                {
+                  "letter": "B",
+                  "text": "奔跑"
+                },
+                {
+                  "letter": "C",
+                  "text": "争吵"
+                },
+                {
+                  "letter": "D",
+                  "text": "退避"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5YGc55WZ",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 48,
+              "type": "选词填空",
+              "stem": "__48__",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "passage_on_item": 46,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "广告"
+                },
+                {
+                  "letter": "B",
+                  "text": "风口"
+                },
+                {
+                  "letter": "C",
+                  "text": "积水"
+                },
+                {
+                  "letter": "D",
+                  "text": "遮阴"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:6YGu6Zi0",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 49,
+              "type": "选词填空",
+              "stem": "__49__",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "passage_on_item": 46,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "协商"
+                },
+                {
+                  "letter": "B",
+                  "text": "强迫"
+                },
+                {
+                  "letter": "C",
+                  "text": "隐瞒"
+                },
+                {
+                  "letter": "D",
+                  "text": "推销"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:5Y2P5ZWG",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            },
+            {
+              "number": 50,
+              "type": "选词填空",
+              "stem": "__50__",
+              "passage": "一些城市开始把道路拓宽后剩下的边角地，改成面积不大的口袋公园，使被车辆包围的空间重新得到__46__。设计者通常会保留原有大树，再补种耐旱灌木，让路过的人有地方__47__，而不是只能站在隔离栏边等灯。座椅的朝向也经过考虑，尽量面向__48__较好的一侧，并与机动车道保持足够距离，减少尾气和噪音的影响。哪些位置适合放儿童嬉戏区、哪些只放长椅，社区会先和附近居民__49__，避免把公园做成无法使用的装饰。试点一年后，不少人愿意绕一点路来这里坐一坐。规划者提醒，口袋公园不能替代大型绿地，它的价值在于让日常休息不被交通彻底__50__。",
+              "passage_on_item": 46,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消"
+                },
+                {
+                  "letter": "B",
+                  "text": "扩大"
+                },
+                {
+                  "letter": "C",
+                  "text": "打断"
+                },
+                {
+                  "letter": "D",
+                  "text": "奖励"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5omT5pat",
+              "answer_mode": "fixed_letter",
+              "pictures": []
+            }
+          ]
+        },
+        {
+          "id": "reading-2",
+          "name": "第二部分",
+          "item_range": [
+            51,
+            60
+          ],
+          "item_count": 10,
+          "instructions": "选句填空。注意：其中一句为干扰项，需排除。",
+          "example": {
+            "label": "例",
+            "passage": "新馆开放的第一周，讲解员明显不够用，（　B　）。馆方随后把部分导览改成定时集合，并在入口发放简明图册。",
+            "options": [
+              {
+                "letter": "A",
+                "text": "于是取消了全部展览"
+              },
+              {
+                "letter": "B",
+                "text": "不少参观者只能自己看说明"
+              },
+              {
+                "letter": "C",
+                "text": "门票因此全部售罄"
+              }
+            ],
+            "answer": "B",
+            "answer_text": "不少参观者只能自己看说明"
+          },
+          "banks": [
+            {
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "each_option_used_once": true,
+              "distractor": "D",
+              "item_range": [
+                51,
+                55
+              ],
+              "range_label": "51-55",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "each_option_used_once": true,
+              "distractor": "E",
+              "item_range": [
+                56,
+                60
+              ],
+              "range_label": "56-60",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            }
+          ],
+          "type": "选句填空",
+          "items": [
+            {
+              "number": 51,
+              "type": "选句填空",
+              "stem": "（51）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5rS75Yqo55qE5qC45b+D5piv5oqK6Zey572u5oqA6IO96YeN5paw55So6LW35p2l",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "number": 52,
+              "type": "选句填空",
+              "stem": "（52）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:546w5Zy65Lya5YeG5aSH5bi46KeB6Zu25Lu25ZKM5a6J5YWo5oqk55uu6ZWc",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "number": 53,
+              "type": "选句填空",
+              "stem": "（53）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:5Yeg5qyh5rS75Yqo5LmL5ZCO77yM6YeN5aSN5p2l55qE5Lq65piO5pi+5aSa5LqG",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "number": 54,
+              "type": "选句填空",
+              "stem": "（54）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:6ZmE6L+R5a2m5qCh5Lmf5byA5aeL57uE57uH5a2m55Sf6L2u5rWB6KeC5pGp",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "number": 55,
+              "type": "选句填空",
+              "stem": "（55）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_0",
+              "passage": "社区图书馆每月都会举办一次修理交流活动，居民可以把家里坏掉的台灯、自行车或收音机带来。（51）____________。志愿者并不承诺“一定修好”，但会先检查零件，说明可能的原因，再和主人一起动手。（52）____________。有人起初只是来看热闹，后来也学会了给车胎打气、更换老化的电线。（53）____________。图书馆还专门辟出一张工作台和基本工具，用完后必须清点归位，以免影响阅读区的安静。（54）____________。馆长认为，修理活动不是为了节省几块钱，而是让人重新理解物品还可以被照顾，而不是坏了就丢掉。（55）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "附近学校也开始组织学生轮流观摩"
+                },
+                {
+                  "letter": "B",
+                  "text": "活动的核心是把闲置技能重新用起来"
+                },
+                {
+                  "letter": "C",
+                  "text": "否则再热闹的活动也会变成一次性表演"
+                },
+                {
+                  "letter": "D",
+                  "text": "有人主张把图书全部改成修理教程"
+                },
+                {
+                  "letter": "E",
+                  "text": "几次活动之后，重复来的人明显多了"
+                },
+                {
+                  "letter": "F",
+                  "text": "现场会准备常见零件和安全护目镜"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5ZCm5YiZ5YaN54Ot6Ze555qE5rS75Yqo5Lmf5Lya5Y+Y5oiQ5LiA5qyh5oCn6KGo5ryU",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r51.jpg"
+              ]
+            },
+            {
+              "number": 56,
+              "type": "选句填空",
+              "stem": "（56）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:5Zy65Zyw5YWI5ZCR5bGF5rCR5byA5pS+77yM6ICM5LiN5piv5Yqe5oiQ5Lya5ZGY5L+x5LmQ6YOo",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            },
+            {
+              "number": 57,
+              "type": "选句填空",
+              "stem": "（57）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_text": "b64:5bGL6aG255qE6YCa6aOO5Lmf5oyJ6L+Q5Yqo6ZyA5rGC5YGa5LqG5Yqg5by6",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            },
+            {
+              "number": 58,
+              "type": "选句填空",
+              "stem": "（58）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_text": "b64:6L+Z5LiA5a6J5o6S5ZCO5p2l6KKr5YaZ6L+b5LqG5L2/55So5YWs57qm",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            },
+            {
+              "number": 59,
+              "type": "选句填空",
+              "stem": "（59）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:5a6J5YWo5ZGY5Lya5Zyo6L+Z5Lqb5pe25q615beh55yL5Zyw6Z2i5ZKM54Gv5YWJ",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            },
+            {
+              "number": 60,
+              "type": "选句填空",
+              "stem": "（60）",
+              "stem_note": "The blank is inside the shared passage. One sentence in the bank is a distractor.",
+              "bank_id": "sentence_bank_1",
+              "passage": "城东一座停工多年的砖厂，最近被改造成对公众开放的室内运动场。（56）____________。改造保留了原有的高窗和砖墙，只在地面铺设了适合跑步和打球的弹性层，并增加了独立的更衣和饮水区。（57）____________。为了照顾附近倒班的工人，场馆每天清晨和晚上各留出一段时间，只接受本区职工预约，避免黄金时段被培训班全部占满。（58）____________。开放三个月后，工伤康复的居民也开始在这里做慢走训练，场馆为此单独划出一条不抢道的路线。（59）____________。管理者说，旧厂房最难得的是空间足够高、跨度足够大，不必推倒重建就能服务社区。（60）____________。",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "这一安排后来被写进了使用公约"
+                },
+                {
+                  "letter": "B",
+                  "text": "他们希望它成为可以复制的社区样本"
+                },
+                {
+                  "letter": "C",
+                  "text": "场地先向居民开放，而不是办成会员俱乐部"
+                },
+                {
+                  "letter": "D",
+                  "text": "屋顶的通风也按运动需求做了加强"
+                },
+                {
+                  "letter": "E",
+                  "text": "有人建议把厂房改成豪华酒店"
+                },
+                {
+                  "letter": "F",
+                  "text": "安全员会在这些时段巡看地面和灯光"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_text": "b64:5LuW5Lus5biM5pyb5a6D5oiQ5Li65Y+v5Lul5aSN5Yi255qE56S+5Yy65qC35pys",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r56.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reading-3",
+          "name": "第三部分",
+          "item_range": [
+            61,
+            80
+          ],
+          "item_count": 20,
+          "instructions": "请选出正确答案。",
+          "example": {
+            "label": "例",
+            "passage": "研究所把一台闲置多年的显微镜借给了邻近的中学，条件是学期末由学生写下使用记录，并运回实验室检修。老师没有把它当展示品锁起来，而是让学生在实验课上真正操作。学期结束时，不仅记录写得很认真，还有两名学生提出了改进照明的小建议，研究所也愿意继续出借。",
+            "stem": "研究所出借显微镜的结果如何？",
+            "options": [
+              {
+                "letter": "A",
+                "text": "学生只是远远看了看"
+              },
+              {
+                "letter": "B",
+                "text": "中学把设备私自留下"
+              },
+              {
+                "letter": "C",
+                "text": "既有使用记录也有改进建议"
+              },
+              {
+                "letter": "D",
+                "text": "因损坏而停止了合作"
+              }
+            ],
+            "answer": "C"
+          },
+          "items": [
+            {
+              "number": 61,
+              "type": "reading_mcq",
+              "stem": "苏勉目前主要在做什么？",
+              "passage": "医院里最容易迷路的，往往不是第一次来的年轻人，而是腿脚不便、又急着找科室的老人。导视设计师苏勉把这个问题当成自己的主业。她没有先画漂亮的彩色地图，而是连续一周跟在就诊者后面走，记下他们在哪个转角停住、在哪块牌子前反复抬头。她发现，许多指示牌写得太满，又挂得太高，老人既看不清，也来不及在人流里停下来读完。于是新方案把关键信息减到“科室、楼层、箭头”三项，颜色对比加大，并把重复的指示下放到扶手和地面，让人不必仰头。有科室希望把自己的名字写得更大，以显示重要性。苏勉没有同意，而是用统一的字号和编号，避免一条走廊出现好几种风格。改完以后，问路的人次明显下降，导医台的重复答问也少了。苏勉说，医院的路标不是装饰，而是一种无声的接待，要让最着急、最不容易看清的人也能走对。",
+              "passage_on_item": 61,
+              "scope": [
+                61,
+                64
+              ],
+              "scope_label": "61-64",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "绘制旅游纪念品地图"
+                },
+                {
+                  "letter": "B",
+                  "text": "改善导视方便老人找科室"
+                },
+                {
+                  "letter": "C",
+                  "text": "负责医院的药品采购"
+                },
+                {
+                  "letter": "D",
+                  "text": "管理住院部的餐饮"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r61.jpg"
+              ]
+            },
+            {
+              "number": 62,
+              "type": "reading_mcq",
+              "stem": "她在动手设计前做了什么？",
+              "passage": "医院里最容易迷路的，往往不是第一次来的年轻人，而是腿脚不便、又急着找科室的老人。导视设计师苏勉把这个问题当成自己的主业。她没有先画漂亮的彩色地图，而是连续一周跟在就诊者后面走，记下他们在哪个转角停住、在哪块牌子前反复抬头。她发现，许多指示牌写得太满，又挂得太高，老人既看不清，也来不及在人流里停下来读完。于是新方案把关键信息减到“科室、楼层、箭头”三项，颜色对比加大，并把重复的指示下放到扶手和地面，让人不必仰头。有科室希望把自己的名字写得更大，以显示重要性。苏勉没有同意，而是用统一的字号和编号，避免一条走廊出现好几种风格。改完以后，问路的人次明显下降，导医台的重复答问也少了。苏勉说，医院的路标不是装饰，而是一种无声的接待，要让最着急、最不容易看清的人也能走对。",
+              "passage_on_item": 61,
+              "scope": [
+                61,
+                64
+              ],
+              "scope_label": "61-64",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "只在办公室看建筑图纸"
+                },
+                {
+                  "letter": "B",
+                  "text": "要求科室自己设计招牌"
+                },
+                {
+                  "letter": "C",
+                  "text": "先更换医院里的全部家具"
+                },
+                {
+                  "letter": "D",
+                  "text": "跟随就诊者看他们何处停住"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r61.jpg"
+              ]
+            },
+            {
+              "number": 63,
+              "type": "reading_mcq",
+              "stem": "旧指示牌的主要问题是什么？",
+              "passage": "医院里最容易迷路的，往往不是第一次来的年轻人，而是腿脚不便、又急着找科室的老人。导视设计师苏勉把这个问题当成自己的主业。她没有先画漂亮的彩色地图，而是连续一周跟在就诊者后面走，记下他们在哪个转角停住、在哪块牌子前反复抬头。她发现，许多指示牌写得太满，又挂得太高，老人既看不清，也来不及在人流里停下来读完。于是新方案把关键信息减到“科室、楼层、箭头”三项，颜色对比加大，并把重复的指示下放到扶手和地面，让人不必仰头。有科室希望把自己的名字写得更大，以显示重要性。苏勉没有同意，而是用统一的字号和编号，避免一条走廊出现好几种风格。改完以后，问路的人次明显下降，导医台的重复答问也少了。苏勉说，医院的路标不是装饰，而是一种无声的接待，要让最着急、最不容易看清的人也能走对。",
+              "passage_on_item": 61,
+              "scope": [
+                61,
+                64
+              ],
+              "scope_label": "61-64",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "信息多、位置高，来不及看清"
+                },
+                {
+                  "letter": "B",
+                  "text": "箭头全部指向相反方向"
+                },
+                {
+                  "letter": "C",
+                  "text": "地面完全没有灯光"
+                },
+                {
+                  "letter": "D",
+                  "text": "指示牌被改成了广告"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r61.jpg"
+              ]
+            },
+            {
+              "number": 64,
+              "type": "reading_mcq",
+              "stem": "新方案采取了什么做法？",
+              "passage": "医院里最容易迷路的，往往不是第一次来的年轻人，而是腿脚不便、又急着找科室的老人。导视设计师苏勉把这个问题当成自己的主业。她没有先画漂亮的彩色地图，而是连续一周跟在就诊者后面走，记下他们在哪个转角停住、在哪块牌子前反复抬头。她发现，许多指示牌写得太满，又挂得太高，老人既看不清，也来不及在人流里停下来读完。于是新方案把关键信息减到“科室、楼层、箭头”三项，颜色对比加大，并把重复的指示下放到扶手和地面，让人不必仰头。有科室希望把自己的名字写得更大，以显示重要性。苏勉没有同意，而是用统一的字号和编号，避免一条走廊出现好几种风格。改完以后，问路的人次明显下降，导医台的重复答问也少了。苏勉说，医院的路标不是装饰，而是一种无声的接待，要让最着急、最不容易看清的人也能走对。",
+              "passage_on_item": 61,
+              "scope": [
+                61,
+                64
+              ],
+              "scope_label": "61-64",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "允许各科任意放大自己的名字"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消所有楼层编号"
+                },
+                {
+                  "letter": "C",
+                  "text": "统一字号并把指示放低放清"
+                },
+                {
+                  "letter": "D",
+                  "text": "把导视全部改成外语"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r61.jpg"
+              ]
+            },
+            {
+              "number": 65,
+              "type": "reading_mcq",
+              "stem": "韩渡的主要工作是什么？",
+              "passage": "渡船船长韩渡在同一条城市河道上跑了十五年，专门运送对岸工厂的上下班职工。船并不大，但早晚两班总是挤得厉害，有人甚至会因为抢跳而滑倒。韩渡向航运站提出，把发船时间错开十五分钟，并增加一班只允许站立不稳的老人和带小孩乘客先上的“优先船”。一开始有人反对，觉得这样会打乱工厂的班车接驳。韩渡带着几个月的上下客记录去说明：拥挤并不是因为船少，而是因为所有人被要求在同一分钟到达码头。试点之后，平均等待时间并没有明显变长，摔伤和争吵却少了。工厂也把接驳时间改成弹性的十分钟区间，不再卡着点关车门。有游客建议把渡船改成观光路线，提高票价。韩渡没有同意。他说，这条航线的价值在于稳定地服务对岸的劳动者，而不是把通勤的位置让给周末的相机。现在，他仍坚持亲自在跳板边扶一把。他觉得，安全的渡运靠的不是口号，而是把高峰时的每一分钟安排清楚。",
+              "passage_on_item": 65,
+              "scope": [
+                65,
+                68
+              ],
+              "scope_label": "65-68",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "经营豪华游轮观光"
+                },
+                {
+                  "letter": "B",
+                  "text": "负责维修跨江大桥"
+                },
+                {
+                  "letter": "C",
+                  "text": "开通勤渡船并改进上下客"
+                },
+                {
+                  "letter": "D",
+                  "text": "管理对岸工厂的招聘"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r65.jpg"
+              ]
+            },
+            {
+              "number": 66,
+              "type": "reading_mcq",
+              "stem": "他提出了什么改进办法？",
+              "passage": "渡船船长韩渡在同一条城市河道上跑了十五年，专门运送对岸工厂的上下班职工。船并不大，但早晚两班总是挤得厉害，有人甚至会因为抢跳而滑倒。韩渡向航运站提出，把发船时间错开十五分钟，并增加一班只允许站立不稳的老人和带小孩乘客先上的“优先船”。一开始有人反对，觉得这样会打乱工厂的班车接驳。韩渡带着几个月的上下客记录去说明：拥挤并不是因为船少，而是因为所有人被要求在同一分钟到达码头。试点之后，平均等待时间并没有明显变长，摔伤和争吵却少了。工厂也把接驳时间改成弹性的十分钟区间，不再卡着点关车门。有游客建议把渡船改成观光路线，提高票价。韩渡没有同意。他说，这条航线的价值在于稳定地服务对岸的劳动者，而不是把通勤的位置让给周末的相机。现在，他仍坚持亲自在跳板边扶一把。他觉得，安全的渡运靠的不是口号，而是把高峰时的每一分钟安排清楚。",
+              "passage_on_item": 65,
+              "scope": [
+                65,
+                68
+              ],
+              "scope_label": "65-68",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "取消所有晚班渡船"
+                },
+                {
+                  "letter": "B",
+                  "text": "错开发船时间并增设优先船"
+                },
+                {
+                  "letter": "C",
+                  "text": "把码头改成收费停车场"
+                },
+                {
+                  "letter": "D",
+                  "text": "要求所有人同时到达"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r65.jpg"
+              ]
+            },
+            {
+              "number": 67,
+              "type": "reading_mcq",
+              "stem": "他用记录主要说明了什么？",
+              "passage": "渡船船长韩渡在同一条城市河道上跑了十五年，专门运送对岸工厂的上下班职工。船并不大，但早晚两班总是挤得厉害，有人甚至会因为抢跳而滑倒。韩渡向航运站提出，把发船时间错开十五分钟，并增加一班只允许站立不稳的老人和带小孩乘客先上的“优先船”。一开始有人反对，觉得这样会打乱工厂的班车接驳。韩渡带着几个月的上下客记录去说明：拥挤并不是因为船少，而是因为所有人被要求在同一分钟到达码头。试点之后，平均等待时间并没有明显变长，摔伤和争吵却少了。工厂也把接驳时间改成弹性的十分钟区间，不再卡着点关车门。有游客建议把渡船改成观光路线，提高票价。韩渡没有同意。他说，这条航线的价值在于稳定地服务对岸的劳动者，而不是把通勤的位置让给周末的相机。现在，他仍坚持亲自在跳板边扶一把。他觉得，安全的渡运靠的不是口号，而是把高峰时的每一分钟安排清楚。",
+              "passage_on_item": 65,
+              "scope": [
+                65,
+                68
+              ],
+              "scope_label": "65-68",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "拥挤来自同一时刻集中到达"
+                },
+                {
+                  "letter": "B",
+                  "text": "河道已经不能再通航"
+                },
+                {
+                  "letter": "C",
+                  "text": "工人都不愿意坐船"
+                },
+                {
+                  "letter": "D",
+                  "text": "记录显示没有人滑倒过"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r65.jpg"
+              ]
+            },
+            {
+              "number": 68,
+              "type": "reading_mcq",
+              "stem": "面对改成观光线的建议，他怎么看？",
+              "passage": "渡船船长韩渡在同一条城市河道上跑了十五年，专门运送对岸工厂的上下班职工。船并不大，但早晚两班总是挤得厉害，有人甚至会因为抢跳而滑倒。韩渡向航运站提出，把发船时间错开十五分钟，并增加一班只允许站立不稳的老人和带小孩乘客先上的“优先船”。一开始有人反对，觉得这样会打乱工厂的班车接驳。韩渡带着几个月的上下客记录去说明：拥挤并不是因为船少，而是因为所有人被要求在同一分钟到达码头。试点之后，平均等待时间并没有明显变长，摔伤和争吵却少了。工厂也把接驳时间改成弹性的十分钟区间，不再卡着点关车门。有游客建议把渡船改成观光路线，提高票价。韩渡没有同意。他说，这条航线的价值在于稳定地服务对岸的劳动者，而不是把通勤的位置让给周末的相机。现在，他仍坚持亲自在跳板边扶一把。他觉得，安全的渡运靠的不是口号，而是把高峰时的每一分钟安排清楚。",
+              "passage_on_item": 65,
+              "scope": [
+                65,
+                68
+              ],
+              "scope_label": "65-68",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻改成高价观光航线"
+                },
+                {
+                  "letter": "B",
+                  "text": "停止接驳，让工人自己过河"
+                },
+                {
+                  "letter": "C",
+                  "text": "取消弹性到站时间"
+                },
+                {
+                  "letter": "D",
+                  "text": "继续服务通勤，不让给观光"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r65.jpg"
+              ]
+            },
+            {
+              "number": 69,
+              "type": "reading_mcq",
+              "stem": "档案馆新的开放方式是什么？",
+              "passage": "市档案馆从前只在工作日白天对专业查阅者开放，普通家庭很难进去查找自己的家谱和老照片。去年，馆里开始每月第一个周六举办“开放日”，提前预约的居民可以在开放书库里，由馆员带领查阅已解密的户籍、土地和旧报纸。为了避免损坏资料，开放日只提供复制件和经保护处理的副本，原件仍在恒温库里。查阅前要经过简短说明：怎样戴手套、哪些页面不能折叠、拍下来的影像不得用于商业炒作。出乎意料的是，来的人不只是老人。不少青年带着问题来：老房子的门牌为什么变了，某一支亲戚何时迁出。馆员并不代替他们下结论，而是教他们如何按年代和地名交叉检索。有人担心开放会导致资料流失。馆长说，真正的风险不是被人看见，而是长期锁在库里、没有人再认识这些名字。只要规则清楚，开放反而让更多人懂得爱惜。这项安排说明，档案若只为少数研究者存在，就会慢慢失去与城市记忆的联系。",
+              "passage_on_item": 69,
+              "scope": [
+                69,
+                72
+              ],
+              "scope_label": "69-72",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "每天可自由入库翻原件"
+                },
+                {
+                  "letter": "B",
+                  "text": "只向旅游团出售老照片"
+                },
+                {
+                  "letter": "C",
+                  "text": "把档案全部转移到国外"
+                },
+                {
+                  "letter": "D",
+                  "text": "每月预约开放日查阅副本"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r69.jpg"
+              ]
+            },
+            {
+              "number": 70,
+              "type": "reading_mcq",
+              "stem": "为保护资料，开放日有什么要求？",
+              "passage": "市档案馆从前只在工作日白天对专业查阅者开放，普通家庭很难进去查找自己的家谱和老照片。去年，馆里开始每月第一个周六举办“开放日”，提前预约的居民可以在开放书库里，由馆员带领查阅已解密的户籍、土地和旧报纸。为了避免损坏资料，开放日只提供复制件和经保护处理的副本，原件仍在恒温库里。查阅前要经过简短说明：怎样戴手套、哪些页面不能折叠、拍下来的影像不得用于商业炒作。出乎意料的是，来的人不只是老人。不少青年带着问题来：老房子的门牌为什么变了，某一支亲戚何时迁出。馆员并不代替他们下结论，而是教他们如何按年代和地名交叉检索。有人担心开放会导致资料流失。馆长说，真正的风险不是被人看见，而是长期锁在库里、没有人再认识这些名字。只要规则清楚，开放反而让更多人懂得爱惜。这项安排说明，档案若只为少数研究者存在，就会慢慢失去与城市记忆的联系。",
+              "passage_on_item": 69,
+              "scope": [
+                69,
+                72
+              ],
+              "scope_label": "69-72",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "允许把原件带回家"
+                },
+                {
+                  "letter": "B",
+                  "text": "鼓励把影像用于商业炒作"
+                },
+                {
+                  "letter": "C",
+                  "text": "只提供副本并先说明规则"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消手套等所有限制"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r69.jpg"
+              ]
+            },
+            {
+              "number": 71,
+              "type": "reading_mcq",
+              "stem": "馆员如何帮助前来的青年？",
+              "passage": "市档案馆从前只在工作日白天对专业查阅者开放，普通家庭很难进去查找自己的家谱和老照片。去年，馆里开始每月第一个周六举办“开放日”，提前预约的居民可以在开放书库里，由馆员带领查阅已解密的户籍、土地和旧报纸。为了避免损坏资料，开放日只提供复制件和经保护处理的副本，原件仍在恒温库里。查阅前要经过简短说明：怎样戴手套、哪些页面不能折叠、拍下来的影像不得用于商业炒作。出乎意料的是，来的人不只是老人。不少青年带着问题来：老房子的门牌为什么变了，某一支亲戚何时迁出。馆员并不代替他们下结论，而是教他们如何按年代和地名交叉检索。有人担心开放会导致资料流失。馆长说，真正的风险不是被人看见，而是长期锁在库里、没有人再认识这些名字。只要规则清楚，开放反而让更多人懂得爱惜。这项安排说明，档案若只为少数研究者存在，就会慢慢失去与城市记忆的联系。",
+              "passage_on_item": 69,
+              "scope": [
+                69,
+                72
+              ],
+              "scope_label": "69-72",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "教检索方法，不代下结论"
+                },
+                {
+                  "letter": "B",
+                  "text": "直接替每个家庭写好家谱"
+                },
+                {
+                  "letter": "C",
+                  "text": "拒绝青年进入书库"
+                },
+                {
+                  "letter": "D",
+                  "text": "只回答房屋买卖价格"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r69.jpg"
+              ]
+            },
+            {
+              "number": 72,
+              "type": "reading_mcq",
+              "stem": "馆长如何看待开放的风险？",
+              "passage": "市档案馆从前只在工作日白天对专业查阅者开放，普通家庭很难进去查找自己的家谱和老照片。去年，馆里开始每月第一个周六举办“开放日”，提前预约的居民可以在开放书库里，由馆员带领查阅已解密的户籍、土地和旧报纸。为了避免损坏资料，开放日只提供复制件和经保护处理的副本，原件仍在恒温库里。查阅前要经过简短说明：怎样戴手套、哪些页面不能折叠、拍下来的影像不得用于商业炒作。出乎意料的是，来的人不只是老人。不少青年带着问题来：老房子的门牌为什么变了，某一支亲戚何时迁出。馆员并不代替他们下结论，而是教他们如何按年代和地名交叉检索。有人担心开放会导致资料流失。馆长说，真正的风险不是被人看见，而是长期锁在库里、没有人再认识这些名字。只要规则清楚，开放反而让更多人懂得爱惜。这项安排说明，档案若只为少数研究者存在，就会慢慢失去与城市记忆的联系。",
+              "passage_on_item": 69,
+              "scope": [
+                69,
+                72
+              ],
+              "scope_label": "69-72",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "开放必然造成资料流失"
+                },
+                {
+                  "letter": "B",
+                  "text": "规则清楚才更能让人爱惜"
+                },
+                {
+                  "letter": "C",
+                  "text": "档案只应供少数专家使用"
+                },
+                {
+                  "letter": "D",
+                  "text": "应当停止所有预约"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r69.jpg"
+              ]
+            },
+            {
+              "number": 73,
+              "type": "reading_mcq",
+              "stem": "梁秋主要在推进什么做法？",
+              "passage": "中学食堂营养师梁秋把每周菜单和一座城郊农场对上了号。农场按学校的时间表种植当季蔬菜，食堂则保证在收获后两天内用完叶菜，减少长途冷藏和大量库存。开始时，供货并不稳定：一场雨就可能让菠菜减产。梁秋没有立刻改回大批发市场，而是和农场约定“可替换清单”——同类营养、味道相近的菜可以替换，但必须提前一天通知，并在菜单上写明。为了让学生接受不那么“常见”的菜，食堂每周留一档讲解：这种菜为什么出现在本周，蛋白质和纤维从哪里来。讲解很短，却比单纯要求“不许剩菜”更有效。有供应商愿意以更低价格提供反季蔬菜。梁秋拒绝了。她认为，学校食堂首先要稳定和可追溯，而不是把成本压到看不清来源。一年后，学生的剩菜量下降，农场也因为有了固定订单而敢把一部分地从单一作物改成轮作。梁秋认为营养工作不只是算卡路里，还要让桌上的菜和土地上的季节对得上。",
+              "passage_on_item": 73,
+              "scope": [
+                73,
+                76
+              ],
+              "scope_label": "73-76",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "让菜单衔接附近农场当季菜"
+                },
+                {
+                  "letter": "B",
+                  "text": "把食堂承包给最短途的快餐店"
+                },
+                {
+                  "letter": "C",
+                  "text": "停止供应一切蔬菜"
+                },
+                {
+                  "letter": "D",
+                  "text": "只使用进口冷冻食品"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r73.jpg"
+              ]
+            },
+            {
+              "number": 74,
+              "type": "reading_mcq",
+              "stem": "遇到供货不稳时，她怎么处理？",
+              "passage": "中学食堂营养师梁秋把每周菜单和一座城郊农场对上了号。农场按学校的时间表种植当季蔬菜，食堂则保证在收获后两天内用完叶菜，减少长途冷藏和大量库存。开始时，供货并不稳定：一场雨就可能让菠菜减产。梁秋没有立刻改回大批发市场，而是和农场约定“可替换清单”——同类营养、味道相近的菜可以替换，但必须提前一天通知，并在菜单上写明。为了让学生接受不那么“常见”的菜，食堂每周留一档讲解：这种菜为什么出现在本周，蛋白质和纤维从哪里来。讲解很短，却比单纯要求“不许剩菜”更有效。有供应商愿意以更低价格提供反季蔬菜。梁秋拒绝了。她认为，学校食堂首先要稳定和可追溯，而不是把成本压到看不清来源。一年后，学生的剩菜量下降，农场也因为有了固定订单而敢把一部分地从单一作物改成轮作。梁秋认为营养工作不只是算卡路里，还要让桌上的菜和土地上的季节对得上。",
+              "passage_on_item": 73,
+              "scope": [
+                73,
+                76
+              ],
+              "scope_label": "73-76",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "立刻改回大批发市场"
+                },
+                {
+                  "letter": "B",
+                  "text": "雨天也必须交原定品种"
+                },
+                {
+                  "letter": "C",
+                  "text": "约定可替换清单并提前说明"
+                },
+                {
+                  "letter": "D",
+                  "text": "取消全部菜单公示"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r73.jpg"
+              ]
+            },
+            {
+              "number": 75,
+              "type": "reading_mcq",
+              "stem": "她怎样帮助学生接受不常见的菜？",
+              "passage": "中学食堂营养师梁秋把每周菜单和一座城郊农场对上了号。农场按学校的时间表种植当季蔬菜，食堂则保证在收获后两天内用完叶菜，减少长途冷藏和大量库存。开始时，供货并不稳定：一场雨就可能让菠菜减产。梁秋没有立刻改回大批发市场，而是和农场约定“可替换清单”——同类营养、味道相近的菜可以替换，但必须提前一天通知，并在菜单上写明。为了让学生接受不那么“常见”的菜，食堂每周留一档讲解：这种菜为什么出现在本周，蛋白质和纤维从哪里来。讲解很短，却比单纯要求“不许剩菜”更有效。有供应商愿意以更低价格提供反季蔬菜。梁秋拒绝了。她认为，学校食堂首先要稳定和可追溯，而不是把成本压到看不清来源。一年后，学生的剩菜量下降，农场也因为有了固定订单而敢把一部分地从单一作物改成轮作。梁秋认为营养工作不只是算卡路里，还要让桌上的菜和土地上的季节对得上。",
+              "passage_on_item": 73,
+              "scope": [
+                73,
+                76
+              ],
+              "scope_label": "73-76",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "延长冷藏时间，大量囤菜"
+                },
+                {
+                  "letter": "B",
+                  "text": "用罚款解决剩菜"
+                },
+                {
+                  "letter": "C",
+                  "text": "改成只讲解美食节目"
+                },
+                {
+                  "letter": "D",
+                  "text": "短时讲解当季菜营养来源"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r73.jpg"
+              ]
+            },
+            {
+              "number": 76,
+              "type": "reading_mcq",
+              "stem": "面对低价反季菜，她的态度是？",
+              "passage": "中学食堂营养师梁秋把每周菜单和一座城郊农场对上了号。农场按学校的时间表种植当季蔬菜，食堂则保证在收获后两天内用完叶菜，减少长途冷藏和大量库存。开始时，供货并不稳定：一场雨就可能让菠菜减产。梁秋没有立刻改回大批发市场，而是和农场约定“可替换清单”——同类营养、味道相近的菜可以替换，但必须提前一天通知，并在菜单上写明。为了让学生接受不那么“常见”的菜，食堂每周留一档讲解：这种菜为什么出现在本周，蛋白质和纤维从哪里来。讲解很短，却比单纯要求“不许剩菜”更有效。有供应商愿意以更低价格提供反季蔬菜。梁秋拒绝了。她认为，学校食堂首先要稳定和可追溯，而不是把成本压到看不清来源。一年后，学生的剩菜量下降，农场也因为有了固定订单而敢把一部分地从单一作物改成轮作。梁秋认为营养工作不只是算卡路里，还要让桌上的菜和土地上的季节对得上。",
+              "passage_on_item": 73,
+              "scope": [
+                73,
+                76
+              ],
+              "scope_label": "73-76",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "接受低价反季菜以节约成本"
+                },
+                {
+                  "letter": "B",
+                  "text": "拒收来源不清的低价反季菜"
+                },
+                {
+                  "letter": "C",
+                  "text": "把农场订单全部取消"
+                },
+                {
+                  "letter": "D",
+                  "text": "不再关心剩菜数量"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r73.jpg"
+              ]
+            },
+            {
+              "number": 77,
+              "type": "reading_mcq",
+              "stem": "合作社最近做了什么决定？",
+              "passage": "沿海的盐田合作社近来做了一个看似“不挣钱”的决定：把一部分盐田恢复成浅水栖息地，留给迁徙水鸟停歇，并严格限制参观人数和靠近距离。此前，有投资人建议把这些闲置盐田填平，改成度假木屋。社员大会没有通过。理由很具体：这块湿地是候鸟南北移动的中途站点，一旦填平，附近渔塘的虫害和水质都会受影响，盐业本身也会失去潮汐缓冲。现在，合作社只在观鸟季节开放两条架高步道，预约名额很少，讲解员会说明哪些区域不能进入。门票收入全部用于巡护和水质监测，而不是用来扩大建设用地。有人觉得这样一来游客太少，宣传上吃亏。理事长说，盐田首先是生产和文化景观，不是靠人多取胜的公园。把鸟留住，其实也是把未来的盐和鱼留住。试行一年后，记录到的鸟种有所增加，周边渔户的投诉不增反降。这项安排说明，保护不一定要彻底停产，关键是把生产和栖息的界限划清楚，并且真正守住。",
+              "passage_on_item": 77,
+              "scope": [
+                77,
+                80
+              ],
+              "scope_label": "77-80",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "把全部盐田填平建度假村"
+                },
+                {
+                  "letter": "B",
+                  "text": "取消合作社，改由公司经营"
+                },
+                {
+                  "letter": "C",
+                  "text": "全年无限制对游客开放"
+                },
+                {
+                  "letter": "D",
+                  "text": "部分盐田改作栖息地并限参观"
+                }
+              ],
+              "answer": "b64:RA==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r77.jpg"
+              ]
+            },
+            {
+              "number": 78,
+              "type": "reading_mcq",
+              "stem": "大会为什么没有同意填平盐田？",
+              "passage": "沿海的盐田合作社近来做了一个看似“不挣钱”的决定：把一部分盐田恢复成浅水栖息地，留给迁徙水鸟停歇，并严格限制参观人数和靠近距离。此前，有投资人建议把这些闲置盐田填平，改成度假木屋。社员大会没有通过。理由很具体：这块湿地是候鸟南北移动的中途站点，一旦填平，附近渔塘的虫害和水质都会受影响，盐业本身也会失去潮汐缓冲。现在，合作社只在观鸟季节开放两条架高步道，预约名额很少，讲解员会说明哪些区域不能进入。门票收入全部用于巡护和水质监测，而不是用来扩大建设用地。有人觉得这样一来游客太少，宣传上吃亏。理事长说，盐田首先是生产和文化景观，不是靠人多取胜的公园。把鸟留住，其实也是把未来的盐和鱼留住。试行一年后，记录到的鸟种有所增加，周边渔户的投诉不增反降。这项安排说明，保护不一定要彻底停产，关键是把生产和栖息的界限划清楚，并且真正守住。",
+              "passage_on_item": 77,
+              "scope": [
+                77,
+                80
+              ],
+              "scope_label": "77-80",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "木屋能带来最高的短期门票"
+                },
+                {
+                  "letter": "B",
+                  "text": "社员已经不再生产盐"
+                },
+                {
+                  "letter": "C",
+                  "text": "填平会破坏候鸟停歇和水质"
+                },
+                {
+                  "letter": "D",
+                  "text": "投资人答应保护全部鸟类"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r77.jpg"
+              ]
+            },
+            {
+              "number": 79,
+              "type": "reading_mcq",
+              "stem": "目前的参观和收入如何安排？",
+              "passage": "沿海的盐田合作社近来做了一个看似“不挣钱”的决定：把一部分盐田恢复成浅水栖息地，留给迁徙水鸟停歇，并严格限制参观人数和靠近距离。此前，有投资人建议把这些闲置盐田填平，改成度假木屋。社员大会没有通过。理由很具体：这块湿地是候鸟南北移动的中途站点，一旦填平，附近渔塘的虫害和水质都会受影响，盐业本身也会失去潮汐缓冲。现在，合作社只在观鸟季节开放两条架高步道，预约名额很少，讲解员会说明哪些区域不能进入。门票收入全部用于巡护和水质监测，而不是用来扩大建设用地。有人觉得这样一来游客太少，宣传上吃亏。理事长说，盐田首先是生产和文化景观，不是靠人多取胜的公园。把鸟留住，其实也是把未来的盐和鱼留住。试行一年后，记录到的鸟种有所增加，周边渔户的投诉不增反降。这项安排说明，保护不一定要彻底停产，关键是把生产和栖息的界限划清楚，并且真正守住。",
+              "passage_on_item": 77,
+              "scope": [
+                77,
+                80
+              ],
+              "scope_label": "77-80",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "门票用于扩建建设用地"
+                },
+                {
+                  "letter": "B",
+                  "text": "门票用于巡护和水质监测"
+                },
+                {
+                  "letter": "C",
+                  "text": "步道可以随意走进栖息核心区"
+                },
+                {
+                  "letter": "D",
+                  "text": "开放时间没有预约限制"
+                }
+              ],
+              "answer": "b64:Qg==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r77.jpg"
+              ]
+            },
+            {
+              "number": 80,
+              "type": "reading_mcq",
+              "stem": "理事长和试行结果说明了什么？",
+              "passage": "沿海的盐田合作社近来做了一个看似“不挣钱”的决定：把一部分盐田恢复成浅水栖息地，留给迁徙水鸟停歇，并严格限制参观人数和靠近距离。此前，有投资人建议把这些闲置盐田填平，改成度假木屋。社员大会没有通过。理由很具体：这块湿地是候鸟南北移动的中途站点，一旦填平，附近渔塘的虫害和水质都会受影响，盐业本身也会失去潮汐缓冲。现在，合作社只在观鸟季节开放两条架高步道，预约名额很少，讲解员会说明哪些区域不能进入。门票收入全部用于巡护和水质监测，而不是用来扩大建设用地。有人觉得这样一来游客太少，宣传上吃亏。理事长说，盐田首先是生产和文化景观，不是靠人多取胜的公园。把鸟留住，其实也是把未来的盐和鱼留住。试行一年后，记录到的鸟种有所增加，周边渔户的投诉不增反降。这项安排说明，保护不一定要彻底停产，关键是把生产和栖息的界限划清楚，并且真正守住。",
+              "passage_on_item": 77,
+              "scope": [
+                77,
+                80
+              ],
+              "scope_label": "77-80",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "保护不必停产，但须守住界限"
+                },
+                {
+                  "letter": "B",
+                  "text": "只有彻底停产才能谈保护"
+                },
+                {
+                  "letter": "C",
+                  "text": "游客越多保护效果越好"
+                },
+                {
+                  "letter": "D",
+                  "text": "宣传比栖息地更重要"
+                }
+              ],
+              "answer": "b64:QQ==",
+              "answer_mode": "fixed_letter",
+              "pictures": [
+                "images/r77.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "写作",
+      "item_count": 2,
+      "item_range": [
+        81,
+        82
+      ],
+      "time": "45分钟",
+      "section_max_items": 2,
+      "points_per_item": null,
+      "section_max_points": null,
+      "parts": [
+        {
+          "id": "writing-1",
+          "name": "第一部分",
+          "item_range": [
+            81,
+            81
+          ],
+          "item_count": 1,
+          "instructions": "应用文写作。",
+          "example": {
+            "label": "例",
+            "prompt": "学校图书馆将调整周末开放时间。请写一则通知，说明调整原因、新的开放时段、还书和自习的安排，以及对读者的具体要求。字数不少于150字。",
+            "model_answer": "各位读者：因本学期周末到馆人数明显增加，图书馆自下周六起调整开放时间：周六、周日上午8:30至晚上9:00开放，周五闭馆时间仍为晚8:00。还书可在一楼大厅的自助设备办理，不必排队到柜台。自习区座位请勿用物品长时间占座，离开超过三十分钟将被清理。新读者请携带学生证或借书证入馆，校外人员需在门口登记。如有疑问，可向一楼咨询台询问。请相互转告，合理安排到馆时间。"
+          },
+          "items": [
+            {
+              "number": 81,
+              "type": "应用文写作",
+              "stem": "你所在的单位计划进行为期一周的电梯检修。请写一则内部通知，说明检修时间、通行安排和对同事的具体要求。字数不少于150字。",
+              "prompt": "你所在的单位计划进行为期一周的电梯检修。请写一则内部通知，说明检修时间、通行安排和对同事的具体要求。字数不少于150字。",
+              "min_chars": 150,
+              "pictures": [],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5ZCE6YOo6Zeo5ZCM5LqL77ya5Li65L+d6Zqc6L+Q6KGM5a6J5YWo77yM5YWs5Y+45a6a5LqO5LiL5ZGo5LiA6Iez5ZGo5LqU5a+5QeW6p+S4pOmDqOWuoueUqOeUteair+i/m+ihjOW5tOW6puajgOS/ruOAguacn+mXtO+8jOWuoueUqOeUteair+WBnOatouS9v+eUqO+8jOivt+aUuei1sOalvOair+aIlkLluqfotKfov5DnlLXmoq/vvIjku4XpmZDov5DpgIHorr7lpIfvvIzkuI3kvZzkuLrkuIrkuIvnj63pgJrpgZPvvInjgILooYzliqjkuI3kvr/nmoTlkIzkuovlj6/kuo7mr4/lpKk4OjMw44CBMTI6MDDlkowxNzowMO+8jOWcqOS4gOalvOacjeWKoeWPsOeZu+iusO+8jOeUseWuieS/neS6uuWRmOWNj+WKqeS9v+eUqOWkh+eUqOmAmumBk+OAguajgOS/ruWPr+iDveS6p+eUn+efreaXtuWZqumfs++8jOivt+aPkOWJjeWuieaOkumcgOimgeWuiemdmeeOr+Wig+eahOS8muiuruOAguWQhOmDqOmXqOivt+S6juacrOWRqOWbm+WJjeWQkee7vOWQiOWKnuWFrOWupOaKpemAgemcgOWNj+WKqemAmuihjOeahOS6uuWRmOWQjeWNleOAgue7meW3peS9nOW4puadpeS4jeS+v++8jOivt+S6iOeQhuino+OAgue7vOWQiOWKnuWFrOWupOOAgg=="
+              ],
+              "grading": "Open response. Model text is printed in the answer booklet."
+            }
+          ]
+        },
+        {
+          "id": "writing-2",
+          "name": "第二部分",
+          "item_range": [
+            82,
+            82
+          ],
+          "item_count": 1,
+          "instructions": "话题作文。",
+          "example": {
+            "label": "例",
+            "prompt": "请以“沉默与表达”为题，写一篇不少于300字的作文，谈谈你对二者关系的看法。",
+            "model_answer": "沉默与表达\n沉默常常被看成不够主动，表达则被鼓励成一种必须随时展示的能力。其实二者各有用处。该说的时候不说，问题会在误会里变大；不该说的时候偏要说满，又可能打断别人正在进行的思考，或者把还没想清楚的判断说成结论。更恰当的态度，不是把沉默当成性格缺陷，也不是把表达当成表演，而是先判断眼前这件事需要哪一种。讨论方案时，把关键信息说清楚，是对共同工作的负责；听到不成熟的想法，先留下一点空白，让对方把句子补完，也是一种尊重。一个人如果只会表达、不会停顿，听上去很有力量，却很难真正听见别人。若只会沉默、从不说明自己的边界，合作也会卡在猜测里。沉默与表达轮替使用，交流才能既有内容，也有分寸。把想说的话先在心里理一遍，再决定开口还是再等一等，沉默与表达就能真正互相补足。"
+          },
+          "items": [
+            {
+              "number": 82,
+              "type": "话题作文",
+              "stem": "有人认为“选择越多，人就越自由”，也有人觉得选择过多只会让人更加疲惫。请谈谈你的看法，字数不少于300字。",
+              "prompt": "有人认为“选择越多，人就越自由”，也有人觉得选择过多只会让人更加疲惫。请谈谈你的看法，字数不少于300字。",
+              "topic": "便利与选择",
+              "min_chars": 300,
+              "pictures": [],
+              "options": [],
+              "answer": null,
+              "answer_mode": "text_input",
+              "model_answers": [
+                "b64:5L6/5Yip5LiO6YCJ5oupCumAieaLqeWkmu+8jOmAmuW4uOiiq+eci+aIkOiHqueUseeahOivgeaYju+8muWPr+S7pemAieS4jeWQjOeahOW3peS9nOOAgei3r+e6v+OAgea2iOi0ueaWueW8j++8jOS4jeW/heiiq+WNleS4gOeahOWuieaOkue7keS9j+OAguS+v+WIqeeahOekvuS8muS5n+eahOehruaPkOS+m+S6huabtOWkmuWHuuWPo++8jOiuqeS6uuS4jeW/heWcqOS4gOajteagkeS4iuaKiui3r+i1sOatu+OAguWPr+aYr++8jOW9k+mAieaLqeWkmuWIsOmcgOimgeS4jeaWreavlOi+g+OAgeino+mHiuWSjOWPjeaClOaXtu+8jOiHqueUseS8muWPmOaIkOS4gOenjea2iOiAl+OAgumdouWvueWHoOS5jueci+S4jeWujOeahOebruW9le+8jOS6uuW+gOW+gOS4jeaYr+abtOa4healmuiHquW3seimgeS7gOS5iO+8jOiAjOaYr+abtOaLheW/g+mAiemUme+8jOaKiuaXtumXtOiAl+WcqOW5tuS4jeWinuWKoOi0qOmHj+eahOeKueixq+S4iuOAgui/meagt+eahOWkmu+8jOW5tuS4jeetieS6juabtOiHqueUseOAggrmiJHmm7TmhL/mhI/miorigJzmnInlvpfpgInigJ3lkozigJzpgInlvpfov4fmnaXigJ3liIblvIDnnIvjgILlnKjlhbPplK7nmoTkuovmg4XkuIrvvIzkv53nlZnnnJ/mraPkuI3lkIznmoTpgZPot6/mmK/ph43opoHnmoTvvIzlm6DkuLrlroPlhbPns7vliLDkuIDkuKrkurrog73lkKbmjInoh6rlt7HnmoTliKTmlq3nlJ/mtLvjgILlnKjml6XluLjnmoTlsI/kuovkuIrvvIzpgILlvZPlh4/lsJHml6DmhI/kuYnnmoTpgInpobnvvIzlj43ogIzog73miorms6jmhI/lipvov5jnu5nmm7Tph43opoHnmoTlhrPlrprjgILoh6rnlLHkuI3mmK/miormiYDmnInlj6/og73mgKfpg73mkYrlnKjpnaLliY3vvIzogIzmmK/nn6XpgZPlk6rkupvpgInmi6nlgLzlvpforqTnnJ/lr7nlvoXvvIzlk6rkupvlj6/ku6XkuqTnu5nkuaDmg6/lkozop4TliJnjgILpgInmi6nlupTlvZPkuLrkurrmnI3liqHvvIzogIzkuI3mmK/miorkurrpgLzov5vml6DkvJHmraLnmoTmr5TovoPph4zjgII="
+              ],
+              "grading": "Open response. Model essay is printed in the answer booklet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers_obfuscation": "b64"
+}

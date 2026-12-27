@@ -7,11 +7,11 @@
 3. 图片放在同一目录的 `images/` 下，`exam.json` 里用相对路径 `images/...`。
 4. 在 `exams/catalog.json` 的 `exams` 数组中追加一项，写明 `level`、`set`、`path`、`image_base`。
 
-笔试页：`exam.html?level=4&set=1`（第 1–70 题）  
+笔试页：`exam.html?level=1&set=1` 至 `exam.html?level=6&set=10`  
 口试页：`oral.html?level=3&set=1` 至 `oral.html?level=6&set=10`（会话口试，题号从 1 开始）  
 口试数据：`exams/oral/hsk{level}/{set}/oral.json`  
 目录页：`exam-index.html`
 
-客观题答案（第 1–64 题的 `answer` / `answer_text`）以及书写、口语的 `model_answers` 使用 `b64:` 前缀的 Base64（UTF-8）保存。页面在交卷前不会显示这些内容。例题答案可以保持明文，因为试卷上本来就会印出例题。
+客观题答案（`answer` / `answer_text` / `completed_character`）以及书写的 `model_answers` 使用 `b64:` 前缀的 Base64（UTF-8）保存。页面在交卷前不会显示这些内容。例题答案可以保持明文，因为试卷上本来就会印出例题。
 
 笔试音频继续使用站点根目录已有的 MP3，不要把这些 MP3 复制进 `exams/`。口试音频使用会话站点上的 MP3 地址，写在各套 `oral.json` 中。

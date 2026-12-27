@@ -3,6 +3,7 @@
   "set": 1,
   "title": "HSK 3.0 四级 全真模拟试卷（一）",
   "language": "zh",
+  "exam_kind": "written",
   "item_count": 70,
   "structure_page": {
     "source": "问题 booklet page titled 考试结构",
@@ -13,18 +14,23 @@
       "合计",
       "时长"
     ],
-    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null.",
-    "total_items": 75,
-    "total_time": "全部考试时间约为80分钟。"
+    "note": "The 考试结构 page prints item counts and section time. It does not print points. points_per_item and section_max_points are therefore null. The printed total includes the separate speaking exam, which is not in this written bundle.",
+    "total_items": 70,
+    "total_time": "全部考试时间约为80分钟。",
+    "printed_total_including_speaking": 75
   },
   "scoring": {
     "points_printed_on_structure_page": false,
     "points_per_item": null,
-    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-64 by exact letter match. Items 65-75 are open responses with model answers and are not letter-scored."
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-64 by exact letter match. Items 65-70 are open responses with model answers and are not letter-scored.",
+    "objective_item_range": [
+      1,
+      64
+    ]
   },
   "audio": {
     "player_page": "https://yanchunnu.github.io/-/hsk-listening.html?level=4&set=1",
-    "player_wiring": "hsk-listening.html: for level=4 set=1 the full button plays hsk4-set01-full.mp3; the part list is part1, part2, part3 named 听力 第一部分, 听力 第二部分, 口语. Because a full file exists, the player sets audio src to the filename relative to the Pages site, so the hosted URL is https://yanchunnu.github.io/-/<file>. The same bytes are also at https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
+    "player_wiring": "hsk-listening.html plays hsk4-set01-full.mp3 for the full button and lists the part files. Hosted URL is https://yanchunnu.github.io/-/<file>. Same bytes: https://raw.githubusercontent.com/yanchunnu/-/main/<file>.",
     "tracks": [
       {
         "file": "hsk4-set01-full.mp3",
@@ -61,12 +67,7 @@
           29,
           30,
           31,
-          32,
-          71,
-          72,
-          73,
-          74,
-          75
+          32
         ],
         "duration_sec": 1750.392,
         "bytes": 14003468,
@@ -130,147 +131,59 @@
         "url_player": "https://yanchunnu.github.io/-/hsk4-set01-part2.mp3",
         "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-part2.mp3",
         "src": "hsk4-set01-part2.mp3"
-      },
-      {
-        "file": "hsk4-set01-part3.mp3",
-        "role": "口语",
-        "covers_questions": [
-          71,
-          72,
-          73,
-          74,
-          75
-        ],
-        "duration_sec": 540.324,
-        "bytes": 4322924,
-        "player_wired": true,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-part3.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-part3.mp3",
-        "src": "hsk4-set01-part3.mp3"
       }
     ],
-    "extra_hosted_not_in_player_list": [
-      {
-        "file": "hsk4-set01-l1.mp3",
-        "role": "hosted extra, not listed by the player",
-        "covers_questions": null,
-        "duration_sec": 381.312,
-        "bytes": 3050732,
-        "player_wired": false,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-l1.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-l1.mp3"
-      },
-      {
-        "file": "hsk4-set01-l2.mp3",
-        "role": "hosted extra, not listed by the player",
-        "covers_questions": null,
-        "duration_sec": 503.88,
-        "bytes": 4031276,
-        "player_wired": false,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-l2.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-l2.mp3"
-      },
-      {
-        "file": "hsk4-set01-s1.mp3",
-        "role": "hosted extra, not listed by the player",
-        "covers_questions": null,
-        "duration_sec": 167.424,
-        "bytes": 1339628,
-        "player_wired": false,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-s1.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-s1.mp3"
-      },
-      {
-        "file": "hsk4-set01-s2.mp3",
-        "role": "hosted extra, not listed by the player",
-        "covers_questions": null,
-        "duration_sec": 144.816,
-        "bytes": 1158764,
-        "player_wired": false,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-s2.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-s2.mp3"
-      },
-      {
-        "file": "hsk4-set01-s3.mp3",
-        "role": "hosted extra, not listed by the player",
-        "covers_questions": null,
-        "duration_sec": 286.824,
-        "bytes": 2294828,
-        "player_wired": false,
-        "url_player": "https://yanchunnu.github.io/-/hsk4-set01-s3.mp3",
-        "url_raw": "https://raw.githubusercontent.com/yanchunnu/-/main/hsk4-set01-s3.mp3"
-      }
-    ],
-    "timestamp_source": "SenseVoice alignment log for set 01. start_sec is the start of the spoken question-number cue (一。 … 十四。, 十五。 … 三十二。, 第七十一题。 … 第七十五题。).",
-    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on hsk4-set01-full.mp3. part_track_start_sec is on the matching part track."
+    "timestamp_source": "SenseVoice alignment log. start_sec is the start of the spoken question-number cue.",
+    "timestamp_note": "Times are seconds from the start of that track. full_track_start_sec is on the full mp3. part_track_start_sec is on the matching listening part track. The full track includes the speaking section after listening."
   },
   "images": [
     {
-      "file": "images/writing_example.png",
+      "file": "images/writing_example.jpg",
       "used_by": "书写 第一部分 例",
       "width": 380,
       "height": 175,
-      "source": "illustration embedded in the shipped question booklet"
+      "bytes": 7972,
+      "source": "embedded image in the shipped question booklet"
     },
     {
       "file": "images/w65.jpg",
       "used_by": 65,
-      "width": 1536,
-      "height": 1024,
-      "source": "source set PDF, original resolution"
+      "width": 430,
+      "height": 287,
+      "bytes": 25875,
+      "source": "embedded image in the shipped question booklet"
     },
     {
       "file": "images/w66.jpg",
       "used_by": 66,
-      "width": 1536,
-      "height": 1024,
-      "source": "source set PDF, original resolution"
+      "width": 431,
+      "height": 287,
+      "bytes": 24982,
+      "source": "embedded image in the shipped question booklet"
     },
     {
       "file": "images/w67.jpg",
       "used_by": 67,
-      "width": 1448,
-      "height": 1086,
-      "source": "source set PDF, original resolution"
+      "width": 430,
+      "height": 324,
+      "bytes": 25829,
+      "source": "embedded image in the shipped question booklet"
     },
     {
       "file": "images/w68.jpg",
       "used_by": 68,
-      "width": 1536,
-      "height": 1024,
-      "source": "source set PDF, original resolution"
+      "width": 431,
+      "height": 288,
+      "bytes": 35876,
+      "source": "embedded image in the shipped question booklet"
     },
     {
       "file": "images/w69.jpg",
       "used_by": 69,
-      "width": 1536,
-      "height": 1024,
-      "source": "source set PDF, original resolution"
-    },
-    {
-      "file": "images/oral73_strip.jpg",
-      "used_by": 73,
-      "width": 1902,
-      "height": 827,
-      "source": "source set PDF, original three-panel strip"
-    },
-    {
-      "file": "images/oral73_panel1.jpg",
-      "used_by": 73,
-      "label": "图1",
-      "note": "crop of the left panel of oral73_strip.jpg"
-    },
-    {
-      "file": "images/oral73_panel2.jpg",
-      "used_by": 73,
-      "label": "图2",
-      "note": "crop of the middle panel of oral73_strip.jpg"
-    },
-    {
-      "file": "images/oral73_panel3.jpg",
-      "used_by": 73,
-      "label": "图3",
-      "note": "crop of the right panel of oral73_strip.jpg"
+      "width": 430,
+      "height": 287,
+      "bytes": 21985,
+      "source": "embedded image in the shipped question booklet"
     }
   ],
   "sections": [
@@ -296,7 +209,6 @@
           ],
           "item_count": 14,
           "instructions": "听对话，选择正确答案。每题听一次。",
-          "audio_track": "part1",
           "blocks": [
             {
               "range_label": "第1-7题",
@@ -310,9 +222,9 @@
                 "printed_for": "第1-7题",
                 "transcript": [
                   "女：礼堂的讲座满了，我们还能进去吗？",
-                  "男：一楼大厅会同时播放，那里还有空位。"
+                  "男：一楼大厅会同时播放，那里还有空位。",
+                  "问：男的建议去哪儿听讲座？"
                 ],
-                "stem": "问：男的建议去哪儿听讲座？",
                 "options": [
                   {
                     "letter": "A",
@@ -349,9 +261,9 @@
                   "男：你好，我想借这本杂志，可以带回家吗？",
                   "女：对不起，杂志只能在阅览室看，不能借出去。",
                   "男：那我可以复印其中几页吗？",
-                  "女：可以，复印机在二楼电梯旁边。"
+                  "女：可以，复印机在二楼电梯旁边。",
+                  "问：复印机在哪儿？"
                 ],
-                "stem": "问：复印机在哪儿？",
                 "options": [
                   {
                     "letter": "A",
@@ -375,6 +287,7 @@
               }
             }
           ],
+          "audio_track": "part1",
           "items": [
             {
               "number": 1,
@@ -1010,7 +923,6 @@
           ],
           "item_count": 18,
           "instructions": "听短文，选择正确答案。每题听一次。",
-          "audio_track": "part2",
           "blocks": [
             {
               "range_label": "第15-20题",
@@ -1112,6 +1024,7 @@
               }
             }
           ],
+          "audio_track": "part2",
           "items": [
             {
               "number": 15,
@@ -1981,7 +1894,6 @@
       "section_max_items": 32,
       "points_per_item": null,
       "section_max_points": null,
-      "transition_page": "下面是阅读部分 / 请在阅读考试开始后作答",
       "parts": [
         {
           "id": "reading-1",
@@ -1992,7 +1904,6 @@
           ],
           "item_count": 10,
           "instructions": "请选择合适的词语填空。每个选项只能用一次。",
-          "type": "选词填空",
           "banks": [
             {
               "bank_id": "word_bank_0",
@@ -2037,10 +1948,11 @@
               ],
               "example": {
                 "label": "例",
-                "printed": "会议室（　C　）不能使用，大家改在二楼见面。",
                 "lines": [
                   "会议室临时不能使用，大家改在二楼见面。"
                 ],
+                "answer_text": "临时",
+                "answer": "C",
                 "options": [
                   {
                     "letter": "A",
@@ -2054,9 +1966,7 @@
                     "letter": "C",
                     "text": "临时"
                   }
-                ],
-                "answer": "C",
-                "answer_text": "临时"
+                ]
               }
             },
             {
@@ -2102,14 +2012,12 @@
               ],
               "example": {
                 "label": "例",
-                "printed_lines": [
-                  "A：表格上还有几项没填呢。",
-                  "B：别急，你再（　C　）检查一遍。"
-                ],
                 "lines": [
                   "A：表格上还有几项没填呢。",
                   "B：别急，你再仔细检查一遍。"
                 ],
+                "answer_text": "仔细",
+                "answer": "C",
                 "options": [
                   {
                     "letter": "A",
@@ -2123,12 +2031,11 @@
                     "letter": "C",
                     "text": "仔细"
                   }
-                ],
-                "answer": "C",
-                "answer_text": "仔细"
+                ]
               }
             }
           ],
+          "type": "选词填空",
           "items": [
             {
               "number": 33,
@@ -2550,7 +2457,6 @@
             "label": "例",
             "passage": "小叶在阳台种了几株薄荷。天气热的时候，她把叶子放进冰水里，水就有一股清香。",
             "stem": "小叶用薄荷做什么？",
-            "stem_printed_marker": "★",
             "options": [
               {
                 "letter": "A",
@@ -2843,8 +2749,7 @@
               ],
               "answer": "b64:Qw==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 51,
@@ -2857,7 +2762,7 @@
                 50,
                 51
               ],
-              "scope_label": "50–51",
+              "scope_label": "51",
               "options": [
                 {
                   "letter": "A",
@@ -2878,8 +2783,7 @@
               ],
               "answer": "b64:QQ==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 52,
@@ -2913,8 +2817,7 @@
               ],
               "answer": "b64:RA==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 53,
@@ -2927,7 +2830,7 @@
                 52,
                 53
               ],
-              "scope_label": "52–53",
+              "scope_label": "53",
               "options": [
                 {
                   "letter": "A",
@@ -2948,8 +2851,7 @@
               ],
               "answer": "b64:Qg==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 54,
@@ -2983,8 +2885,7 @@
               ],
               "answer": "b64:Qw==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 55,
@@ -2997,7 +2898,7 @@
                 54,
                 55
               ],
-              "scope_label": "54–55",
+              "scope_label": "55",
               "options": [
                 {
                   "letter": "A",
@@ -3018,8 +2919,7 @@
               ],
               "answer": "b64:RA==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 56,
@@ -3053,8 +2953,7 @@
               ],
               "answer": "b64:QQ==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             },
             {
               "number": 57,
@@ -3067,7 +2966,7 @@
                 56,
                 57
               ],
-              "scope_label": "56–57",
+              "scope_label": "57",
               "options": [
                 {
                   "letter": "A",
@@ -3088,8 +2987,7 @@
               ],
               "answer": "b64:Qg==",
               "answer_mode": "fixed_letter",
-              "pictures": [],
-              "shared_passage": true
+              "pictures": []
             }
           ]
         },
@@ -3102,7 +3000,6 @@
           ],
           "item_count": 7,
           "instructions": "请选择合适的句子填空。每个选项只能用一次。",
-          "type": "选句填空",
           "example": {
             "label": "例",
             "passage": "展览结束后，工作人员把用过的木板留下来，（　A　）。下次布置展厅时，这些材料仍然可以使用。",
@@ -3177,6 +3074,7 @@
               "range_label": "第61-64题"
             }
           ],
+          "type": "选句填空",
           "items": [
             {
               "number": 58,
@@ -3392,7 +3290,6 @@
       "section_max_items": 6,
       "points_per_item": null,
       "section_max_points": null,
-      "transition_page": "下面是写作部分 / 请在写作考试开始后作答",
       "parts": [
         {
           "id": "writing-1",
@@ -3408,7 +3305,7 @@
             "hint": "量",
             "model_answer": "她正在用尺子量丝带的长度。",
             "pictures": [
-              "images/writing_example.png"
+              "images/writing_example.jpg"
             ]
           },
           "items": [
@@ -3428,7 +3325,7 @@
                 "b64:5aW55q2j5Zyo55So5biD5pOm5qGM5a2Q44CC",
                 "b64:5aW55oqK5qGM5a2Q5pOm5bmy5YeA5LqG44CC"
               ],
-              "grading": "Open response. Compare with the model sentences; there is no fixed letter. The printed task asks for one sentence using the given word and the picture. Two model sentences are given in the answer booklet."
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
             },
             {
               "number": 66,
@@ -3446,7 +3343,7 @@
                 "b64:5LuW5q2j5Zyo5Li65LiA5L2N6ICB5Lq65byA6Zeo44CC",
                 "b64:5LuW5Li66ICB5Lq65om2552A6Zeo77yM6K6p5aW55YWI6L+b5Y6744CC"
               ],
-              "grading": "Open response. Compare with the model sentences; there is no fixed letter. The printed task asks for one sentence using the given word and the picture. Two model sentences are given in the answer booklet."
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
             },
             {
               "number": 67,
@@ -3464,7 +3361,7 @@
                 "b64:5aW55oqK5aSW5aWX5oyC5Zyo5aKZ5LiK44CC",
                 "b64:5aW55q2j5Zyo5oyC5aSW5aWX44CC"
               ],
-              "grading": "Open response. Compare with the model sentences; there is no fixed letter. The printed task asks for one sentence using the given word and the picture. Two model sentences are given in the answer booklet."
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
             },
             {
               "number": 68,
@@ -3482,7 +3379,7 @@
                 "b64:5LuW5o6o552A6LSt54mp6L2m5Lmw5Lic6KW/44CC",
                 "b64:5LuW5q2j5Zyo6LaF5biC6YeM5o6o6LSt54mp6L2m44CC"
               ],
-              "grading": "Open response. Compare with the model sentences; there is no fixed letter. The printed task asks for one sentence using the given word and the picture. Two model sentences are given in the answer booklet."
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
             },
             {
               "number": 69,
@@ -3500,7 +3397,7 @@
                 "b64:5aW55q2j5Zyo6K6k55yf5aGr5YaZ6KGo5qC844CC",
                 "b64:5aW55Z2Q5Zyo5qGM5a2Q5YmN5aGr5YaZ6KGo5qC844CC"
               ],
-              "grading": "Open response. Compare with the model sentences; there is no fixed letter. The printed task asks for one sentence using the given word and the picture. Two model sentences are given in the answer booklet."
+              "grading": "Open response. Compare with the model sentences; there is no fixed letter."
             }
           ]
         },
@@ -3532,7 +3429,7 @@
               "model_answers": [
                 "b64:5oiR5Y2w6LGh5pyA5rex55qE5pyL5Y+L5Y+r5bCP6Zuo44CC5oiR5Lus5piv5Zyo5LiA5qyh5a2m5qCh5rS75Yqo5Lit6K6k6K+G55qE44CC5aW55oCn5qC85byA5pyX77yM5YGa5LqL5Lmf5b6I6K6k55yf44CC5Y675bm077yM5oiR56ys5LiA5qyh5Y+C5Yqg5rGJ6K+t5Y+j6K+t5q+U6LWb77yM5b+D6YeM5Y2B5YiG57Sn5byg44CC5bCP6Zuo5q+P5aSp6Zmq5oiR57uD5Lmg77yM6ICQ5b+D5Zyw5oyH5Ye65oiR55qE6ZSZ6K+v77yM6L+Y6byT5Yqx5oiR5LiN6KaB5pS+5byD44CC5pyA5ZCO77yM5oiR6aG65Yip5a6M5oiQ5LqG5q+U6LWb44CC6Jm954S25rKh5pyJ6I635aWW77yM5L2G5oiR5q+U5Lul5YmN6Ieq5L+h5aSa5LqG44CC546w5Zyo5oiR5Lus5LiN5Zyo5ZCM5LiA5omA5a2m5qCh77yM5Y2057uP5bi46IGU57O744CC5aW56K6p5oiR5piO55m977yM55yf5q2j55qE5pyL5Y+L5Lya5Zyo5L2g6YGH5Yiw5Zuw6Zq+5pe257uZ5L2g5pSv5oyB44CC"
               ],
-              "grading": "Open response. Model essay is the 写作参考 text from the answer booklet. Minimum length printed: 不少于80字."
+              "grading": "Open response. Model essay is the reference text from the answer booklet. Minimum length printed: 不少于80字."
             }
           ]
         }
