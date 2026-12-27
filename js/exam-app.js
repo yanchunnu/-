@@ -1379,6 +1379,10 @@
       gain.connect(ctx.destination);
       osc.start();
       setTimeout(function () { osc.stop(); ctx.close(); }, 700);
+      if (needsAccess(Number(els.level.value), Number(els.set.value))) {
+        showAccessGate();
+        return;
+      }
       const packed = await Data.loadExam(Number(els.level.value), Number(els.set.value), state.catalog);
       const track = ((packed.exam.audio && packed.exam.audio.tracks) || []).find(function (t) {
         return t.file && t.file.indexOf("-part1.mp3") !== -1;
@@ -1389,6 +1393,10 @@
       setTimeout(function () { sample.pause(); }, 3500);
       els.startStatus.textContent = "如果能听到提示音和试音片段，说明耳机正常。";
     } catch (err) {
+      if (accessDenied(err)) {
+        showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+        return;
+      }
       els.startStatus.textContent = "请点击后再试一次耳机测试。";
     }
   }
@@ -1402,13 +1410,48 @@
     state.items.forEach(function (b) { state.byNumber[b.item.number] = b; });
   }
 
+  function accessDenied(err) {
+    return err && (err.code === "LOCKED" || err.code === "FORBIDDEN");
+  }
+
+  function showAccessGate(message) {
+    els.start.classList.add("hidden");
+    els.exam.classList.remove("active");
+    let gate = document.getElementById("access-gate-root");
+    if (!gate) {
+      gate = document.createElement("div");
+      gate.id = "access-gate-root";
+      document.querySelector("main.wrap").appendChild(gate);
+    }
+    window.HskAccess.renderGate(gate, {
+      message: message || "",
+      onSuccess: function () { location.reload(); }
+    });
+  }
+
+  function needsAccess(level, set) {
+    return window.HskAccess && window.HskAccess.isPaidSet(set) && !window.HskAccess.coversLevel(level);
+  }
+
   async function beginExam(fromRestore) {
     state.level = Number(els.level.value);
     state.set = Number(els.set.value);
+    if (needsAccess(state.level, state.set)) {
+      showAccessGate();
+      return;
+    }
     state.name = els.name.value.trim();
     state.practice = els.practice.checked;
     localStorage.setItem("hsk-exam-name", state.name);
-    loadExamState(await Data.loadExam(state.level, state.set, state.catalog));
+    try {
+      loadExamState(await Data.loadExam(state.level, state.set, state.catalog));
+    } catch (err) {
+      if (accessDenied(err)) {
+        showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+        return;
+      }
+      throw err;
+    }
     if (!fromRestore) {
       state.answers = {};
       state.texts = {};
@@ -1456,6 +1499,10 @@
     updateRules();
     const savedName = localStorage.getItem("hsk-exam-name") || "";
     els.name.value = savedName;
+    if (needsAccess(level, set)) {
+      showAccessGate();
+      return;
+    }
     const saved = Store.loadProgress(level, set);
     if (saved && saved.started) {
       const resume = await new Promise(function (resolve) {
@@ -1473,7 +1520,15 @@
         els.set.value = String(set);
         els.name.value = saved.name || savedName;
         els.practice.checked = Boolean(saved.practice);
-        loadExamState(await Data.loadExam(level, set, state.catalog));
+        try {
+          loadExamState(await Data.loadExam(level, set, state.catalog));
+        } catch (err) {
+          if (accessDenied(err)) {
+            showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+            return;
+          }
+          throw err;
+        }
         restore(saved);
         state.level = level;
         state.set = set;
@@ -1492,6 +1547,10 @@
   }
 
   init().catch(function (err) {
+    if (accessDenied(err)) {
+      showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+      return;
+    }
     els.startStatus.textContent = "试卷加载失败：" + err.message;
   });
 })();

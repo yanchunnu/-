@@ -888,13 +888,49 @@
     }
   }
 
+  function accessDenied(err) {
+    return err && (err.code === "LOCKED" || err.code === "FORBIDDEN");
+  }
+
+  function showAccessGate(message) {
+    els.start.classList.add("hidden");
+    els.exam.classList.remove("active");
+    let gate = document.getElementById("access-gate-root");
+    if (!gate) {
+      gate = document.createElement("div");
+      gate.id = "access-gate-root";
+      document.querySelector("main.wrap").appendChild(gate);
+    }
+    window.HskAccess.renderGate(gate, {
+      message: message || "",
+      onSuccess: function () { location.reload(); }
+    });
+  }
+
+  function needsAccess(level, set) {
+    return window.HskAccess && window.HskAccess.isPaidSet(set) && !window.HskAccess.coversLevel(level);
+  }
+
   async function beginOral(saved) {
     state.level = Number(els.level.value);
     state.set = Number(els.set.value);
+    if (needsAccess(state.level, state.set)) {
+      showAccessGate();
+      return;
+    }
     state.name = els.name.value.trim();
     state.practice = els.practice.checked;
     localStorage.setItem("hsk-exam-name", state.name);
-    const packed = await Data.loadOralExam(state.level, state.set, state.catalog);
+    let packed;
+    try {
+      packed = await Data.loadOralExam(state.level, state.set, state.catalog);
+    } catch (err) {
+      if (accessDenied(err)) {
+        showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+        return;
+      }
+      throw err;
+    }
     state.exam = packed.exam;
     state.entry = packed.entry;
     state.items = collectOralItems(state.exam);
@@ -963,6 +999,10 @@
     els.level.onchange();
     if ([].slice.call(els.set.options).some(function (o) { return Number(o.value) === set; })) els.set.value = String(set);
     els.name.value = localStorage.getItem("hsk-exam-name") || "";
+    if (needsAccess(level, set)) {
+      showAccessGate();
+      return;
+    }
     const saved = Store.loadOralProgress(level, set);
     if (saved && saved.started) {
       const resume = await new Promise(function (resolve) {
@@ -986,6 +1026,10 @@
   }
 
   init().catch(function (err) {
+    if (accessDenied(err)) {
+      showAccessGate(err.code === "FORBIDDEN" ? "이용코드가 유효하지 않습니다. 다시 입력하세요." : "");
+      return;
+    }
     els.startStatus.textContent = "口试卷加载失败：" + err.message;
   });
 })();

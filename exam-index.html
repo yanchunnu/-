@@ -12,11 +12,16 @@
       <div class="brand-mark">HSK</div>
       <div>HSK 3.0 模拟考试</div>
     </div>
+    <div class="clock-mini access-header-actions">
+      <button type="button" class="btn btn-ghost" id="access-open-btn">이용코드 입력</button>
+      <a class="btn" id="access-buy-header" href="https://hanzhong-edu.apps.grok.bot" target="_blank" rel="noopener">이용권 구매하기</a>
+    </div>
   </header>
   <main class="wrap">
     <section class="card start-card">
       <h1>可用试卷</h1>
-      <p class="lead">笔试开放一级至六级各十套。口试使用单独的会话模拟试题，开放三级至六级各十套。</p>
+      <p class="lead">笔试开放一级至六级各十套。口试使用单独的会话模拟试题，开放三级至六级各十套。각 급수 1세트는 무료 체험이며, 2–10세트는 이용코드가 필요합니다.</p>
+      <p id="access-summary" class="status-line"></p>
       <h2>笔试</h2>
       <div id="written-list" class="catalog-groups">正在加载目录…</div>
       <h2>口试</h2>
@@ -24,8 +29,10 @@
     </section>
   </main>
   <p class="footer-note">学习用模拟考试 · 静态页面，无需登录</p>
+  <script src="assets/access.js"></script>
   <script>
     const LEVEL_NAMES = { 1: "一级", 2: "二级", 3: "三级", 4: "四级", 5: "五级", 6: "六级" };
+    const Access = window.HskAccess;
     function fail(id) {
       document.getElementById(id).textContent = "目录加载失败，请刷新页面。";
     }
@@ -40,7 +47,41 @@
         return { level: Number(key), name: LEVEL_NAMES[key] || (key + "级"), rows: groups[key] };
       });
     }
-    fetch("exams/catalog.json").then(function (res) { return res.json(); }).then(function (catalog) {
+    function unlocked(level, set) {
+      return !Access.isPaidSet(set) || Access.coversLevel(level);
+    }
+    function setAction(level, set, enterLabel) {
+      if (!Access.isPaidSet(set)) return "무료 체험";
+      if (Access.coversLevel(level)) return enterLabel;
+      return "<span class='lock-mark' aria-hidden='true'>🔒</span> 잠김";
+    }
+    function bindSetLink(anchor, href, level, set) {
+      const open = unlocked(level, set);
+      anchor.href = Access.withMock(href);
+      if (!open) {
+        anchor.classList.add("locked");
+        anchor.addEventListener("click", function (ev) {
+          ev.preventDefault();
+          Access.openModal({
+            onSuccess: function () { location.reload(); }
+          });
+        });
+      }
+    }
+    function updateSummary() {
+      const record = Access.readAccess();
+      const el = document.getElementById("access-summary");
+      if (record && record.code && !Access.coversLevel((record.levels || [])[0])) {
+        Access.clearAccess();
+      }
+      const current = Access.readAccess();
+      if (current && current.code && (current.levels || []).some(function (lv) { return Access.coversLevel(lv); })) {
+        el.textContent = "이용코드가 적용되었습니다. 대상 급수: " + current.levels.join(", ") + " · 만료 " + current.expires_at;
+      } else {
+        el.textContent = "1세트는 무료 체험입니다. 2–10세트를 이용하려면 이용코드를 입력하세요.";
+      }
+    }
+    function renderWritten(catalog) {
       const root = document.getElementById("written-list");
       root.innerHTML = "";
       groupByLevel(catalog.exams || []).forEach(function (group) {
@@ -54,16 +95,16 @@
         group.rows.forEach(function (exam) {
           const written = document.createElement("a");
           written.className = "set-link";
-          written.href = "exam.html?level=" + exam.level + "&set=" + exam.set;
-          written.innerHTML = "<span><strong>" + (exam.set_name || "") + " · 笔试</strong><br>" + (exam.level_name || group.name) + " · 听力、阅读" + (exam.level === 1 ? "" : "、书写") + " · " + (exam.written_item_count || exam.item_count || "") + " 题</span><span>进入笔试</span>";
+          written.innerHTML = "<span><strong>" + (exam.set_name || "") + " · 笔试</strong><br>" + (exam.level_name || group.name) + " · 听力、阅读" + (exam.level === 1 ? "" : "、书写") + " · " + (exam.written_item_count || exam.item_count || "") + " 题</span><span>" + setAction(exam.level, exam.set, "进入笔试") + "</span>";
+          bindSetLink(written, "exam.html?level=" + exam.level + "&set=" + exam.set, exam.level, exam.set);
           list.appendChild(written);
         });
         box.appendChild(list);
         root.appendChild(box);
       });
       if (!(catalog.exams || []).length) root.textContent = "暂无笔试试卷。";
-    }).catch(function () { fail("written-list"); });
-    fetch("exams/oral/catalog.json").then(function (res) { return res.json(); }).then(function (catalog) {
+    }
+    function renderOral(catalog) {
       const root = document.getElementById("oral-list");
       root.innerHTML = "";
       groupByLevel(catalog.oral_exams || []).forEach(function (group) {
@@ -77,15 +118,22 @@
         group.rows.forEach(function (exam) {
           const oral = document.createElement("a");
           oral.className = "set-link";
-          oral.href = "oral.html?level=" + exam.level + "&set=" + exam.set;
-          oral.innerHTML = "<span><strong>" + (exam.set_name || "") + " · 口试</strong><br>口语 · 第1–" + (exam.oral_item_count || 5) + "题 · " + (exam.oral_item_count || 5) + " 题</span><span>进入口试</span>";
+          oral.innerHTML = "<span><strong>" + (exam.set_name || "") + " · 口试</strong><br>口语 · 第1–" + (exam.oral_item_count || 5) + "题 · " + (exam.oral_item_count || 5) + " 题</span><span>" + setAction(exam.level, exam.set, "进入口试") + "</span>";
+          bindSetLink(oral, "oral.html?level=" + exam.level + "&set=" + exam.set, exam.level, exam.set);
           list.appendChild(oral);
         });
         box.appendChild(list);
         root.appendChild(box);
       });
       if (!(catalog.oral_exams || []).length) root.textContent = "暂无口试试卷。";
-    }).catch(function () { fail("oral-list"); });
+    }
+    document.getElementById("access-open-btn").onclick = function () {
+      Access.openModal({ onSuccess: function () { location.reload(); } });
+    };
+    document.getElementById("access-buy-header").href = Access.PURCHASE_URL;
+    updateSummary();
+    fetch("exams/catalog.json").then(function (res) { return res.json(); }).then(renderWritten).catch(function () { fail("written-list"); });
+    fetch("exams/oral/catalog.json").then(function (res) { return res.json(); }).then(renderOral).catch(function () { fail("oral-list"); });
   </script>
 </body>
 </html>

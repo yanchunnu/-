@@ -779,6 +779,18 @@ label.field select {
   border-radius: 8px;
   background: #fff;
 }
+.set-link.locked { background: #f7f3e8; }
+.lock-mark { margin-right: 4px; }
+.access-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.access-header-actions .btn { text-decoration: none; display: inline-block; }
+.access-card { width: min(440px, 100%); }
+.access-card .field { margin: 12px 0; }
+.access-gate .btn-ghost { text-decoration: none; display: inline-block; }
 
 @media (max-width: 980px) {
   .picture-row, .picture-options, .picture-bank { grid-template-columns: 1fr; }
