@@ -91,6 +91,13 @@
       if (item.pictures && item.pictures.length) {
         html += "<tr class='" + (row.ok ? "right" : "wrong") + "'><td></td><td colspan='3'>" + picturesHtml(item, entry) + "</td></tr>";
       }
+      if (item.image_completed || item.image_partial) {
+        html += "<tr class='" + (row.ok ? "right" : "wrong") + "'><td></td><td colspan='3'>";
+        if (item.image_partial) html += "<img class='picture' src='" + escapeHtml(Data.imageUrl(entry, item.image_partial)) + "' alt='第" + item.number + "题'> ";
+        if (item.image_completed) html += "<img class='picture' src='" + escapeHtml(Data.imageUrl(entry, item.image_completed)) + "' alt='第" + item.number + "题完成'> ";
+        html += "正确答案：" + escapeHtml(row.correct || "") + (item.completed_word || item.answer_text ? "　" + escapeHtml(item.completed_word || item.answer_text) : "");
+        html += "</td></tr>";
+      }
       if (!row.ok && row.section === "listening" && row.transcript && row.transcript.length) {
         html += "<tr class='wrong'><td></td><td colspan='3'>听力原文：<br>" + row.transcript.map(escapeHtml).join("<br>") + (item.stem ? "<br>" + escapeHtml(item.stem) : "") + "</td></tr>";
       }
