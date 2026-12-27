@@ -391,6 +391,91 @@ label.field select {
   color: var(--green-dark);
 }
 
+.component-fill { margin-top: 4px; }
+
+.component-bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 22px;
+  margin: 8px 0 18px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.component-bank span { white-space: nowrap; }
+
+.component-fill-row {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) 88px;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.component-fill-row.current { outline: 2px solid var(--green); background: #f7fbf1; }
+
+.component-fill-label { font-weight: 700; }
+
+.component-fill-images {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.component-fill-images img {
+  height: 78px;
+  width: auto;
+  border: 1px solid #7ea0d6;
+  background: #fff;
+}
+
+.component-arrow {
+  color: #5d6758;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+
+.component-answer-box {
+  min-width: 42px;
+  min-height: 42px;
+  border: 2px solid #2c3328;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  background: #fff;
+}
+
+.component-letter-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.component-letter-picks button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  font-weight: 700;
+}
+
+.component-letter-picks button.selected {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+
+@media (max-width: 980px) {
+  .component-fill-row { grid-template-columns: 56px minmax(0, 1fr); }
+  .component-letter-picks, .component-answer-box { grid-column: 2; justify-content: flex-start; }
+}
+
 .catalog-groups { display: grid; gap: 18px; }
 
 .catalog-level h3 {

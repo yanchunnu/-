@@ -22,7 +22,7 @@
   "scoring": {
     "points_printed_on_structure_page": false,
     "points_per_item": null,
-    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-55 by exact letter match. Items 51-55 also have the completed character in answer_text. Items 56-60 are text input; compare with answer.",
+    "note": "No point values are printed on the 考试结构 page or in the answer booklet for this set. Auto-grade items 1-55 by exact letter match. Items 51-55 choose one component letter from the shared bank; answer_text is the completed word. Items 56-60 are text input; compare with answer.",
     "objective_item_range": [
       1,
       55
@@ -422,6 +422,102 @@
       "height": 212,
       "bytes": 14884,
       "source": "embedded image in the shipped question booklet"
+    },
+    {
+      "file": "images/w1_example_partial.png",
+      "used_by": "书写 第一部分 例如",
+      "width": 294,
+      "height": 207,
+      "bytes": 6440,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_example_completed.png",
+      "used_by": "书写 第一部分 例如",
+      "width": 294,
+      "height": 207,
+      "bytes": 6616,
+      "source": "rendered pinyin grid, completed form"
+    },
+    {
+      "file": "images/w1_51_partial.png",
+      "used_by": 51,
+      "width": 294,
+      "height": 207,
+      "bytes": 6653,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_51_completed.png",
+      "used_by": 51,
+      "width": 294,
+      "height": 207,
+      "bytes": 7539,
+      "source": "rendered pinyin grid, completed form"
+    },
+    {
+      "file": "images/w1_52_partial.png",
+      "used_by": 52,
+      "width": 294,
+      "height": 207,
+      "bytes": 6696,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_52_completed.png",
+      "used_by": 52,
+      "width": 294,
+      "height": 207,
+      "bytes": 6910,
+      "source": "rendered pinyin grid, completed form"
+    },
+    {
+      "file": "images/w1_53_partial.png",
+      "used_by": 53,
+      "width": 294,
+      "height": 207,
+      "bytes": 7262,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_53_completed.png",
+      "used_by": 53,
+      "width": 294,
+      "height": 207,
+      "bytes": 8244,
+      "source": "rendered pinyin grid, completed form"
+    },
+    {
+      "file": "images/w1_54_partial.png",
+      "used_by": 54,
+      "width": 294,
+      "height": 207,
+      "bytes": 7205,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_54_completed.png",
+      "used_by": 54,
+      "width": 294,
+      "height": 207,
+      "bytes": 7567,
+      "source": "rendered pinyin grid, completed form"
+    },
+    {
+      "file": "images/w1_55_partial.png",
+      "used_by": 55,
+      "width": 294,
+      "height": 207,
+      "bytes": 4786,
+      "source": "rendered pinyin grid, partial form"
+    },
+    {
+      "file": "images/w1_55_completed.png",
+      "used_by": 55,
+      "width": 294,
+      "height": 207,
+      "bytes": 6352,
+      "source": "rendered pinyin grid, completed form"
     }
   ],
   "sections": [
@@ -3308,168 +3404,285 @@
             55
           ],
           "item_count": 5,
-          "instructions": "选择合适的汉字部件，写出完整的汉字。",
+          "instructions": "从下面的部件中选出合适的一个，补全词语。",
           "example": {
-            "label": "例",
-            "printed": "日 ＋（月）→ 明",
-            "pinyin": "míng",
-            "completed_character": "明"
+            "label": "例如",
+            "word": "红色",
+            "pinyin": [
+              "hóng",
+              "sè"
+            ],
+            "given_char_index": 0,
+            "given_component": "纟",
+            "position": "left",
+            "missing_component": "工",
+            "answer": "D",
+            "completed_word": "红色",
+            "image_partial": "images/w1_example_partial.png",
+            "image_completed": "images/w1_example_completed.png"
           },
           "items": [
             {
               "number": 51,
-              "type": "部件选择写汉字",
-              "stem": "hǎo",
-              "pinyin": "hǎo",
-              "given_component": "女",
-              "layout": "left_right",
-              "missing_position": "right",
-              "options": [
-                {
-                  "letter": "A",
-                  "text": "口",
-                  "pinyin": "kǒu"
-                },
-                {
-                  "letter": "B",
-                  "text": "又",
-                  "pinyin": "yòu"
-                },
-                {
-                  "letter": "C",
-                  "text": "子",
-                  "pinyin": "zǐ"
-                }
+              "type": "部件选择填空",
+              "stem": "jiào shì",
+              "word": "教室",
+              "pinyin": [
+                "jiào",
+                "shì"
               ],
-              "answer": "b64:Qw==",
-              "answer_text": "b64:5aW9",
-              "completed_character": "b64:5aW9",
-              "answer_mode": "letter_and_character",
-              "pictures": []
-            },
-            {
-              "number": 52,
-              "type": "部件选择写汉字",
-              "stem": "mā",
-              "pinyin": "mā",
-              "given_component": "女",
-              "layout": "left_right",
-              "missing_position": "right",
+              "incomplete_index": 1,
+              "shown_component": "宀",
+              "position": "top",
+              "missing_component": "至",
               "options": [
                 {
                   "letter": "A",
-                  "text": "马",
-                  "pinyin": "mǎ"
+                  "text": "几"
                 },
                 {
                   "letter": "B",
-                  "text": "亻",
-                  "pinyin": "rén"
+                  "text": "至"
                 },
                 {
                   "letter": "C",
-                  "text": "女",
-                  "pinyin": "nǚ"
-                }
-              ],
-              "answer": "b64:QQ==",
-              "answer_text": "b64:5aaI",
-              "completed_character": "b64:5aaI",
-              "answer_mode": "letter_and_character",
-              "pictures": []
-            },
-            {
-              "number": 53,
-              "type": "部件选择写汉字",
-              "stem": "men",
-              "pinyin": "men",
-              "given_component": "亻",
-              "layout": "left_right",
-              "missing_position": "right",
-              "options": [
-                {
-                  "letter": "A",
-                  "text": "门",
-                  "pinyin": "mén"
+                  "text": "寸"
                 },
                 {
-                  "letter": "B",
-                  "text": "女",
-                  "pinyin": "nǚ"
+                  "letter": "D",
+                  "text": "工"
                 },
                 {
-                  "letter": "C",
-                  "text": "人",
-                  "pinyin": "rén"
-                }
-              ],
-              "answer": "b64:QQ==",
-              "answer_text": "b64:5Lus",
-              "completed_character": "b64:5Lus",
-              "answer_mode": "letter_and_character",
-              "pictures": []
-            },
-            {
-              "number": 54,
-              "type": "部件选择写汉字",
-              "stem": "tā",
-              "pinyin": "tā",
-              "given_component": "亻",
-              "layout": "left_right",
-              "missing_position": "right",
-              "options": [
-                {
-                  "letter": "A",
-                  "text": "木",
-                  "pinyin": "mù"
+                  "letter": "E",
+                  "text": "卖"
                 },
                 {
-                  "letter": "B",
-                  "text": "也",
-                  "pinyin": "yě"
-                },
-                {
-                  "letter": "C",
-                  "text": "人",
-                  "pinyin": "rén"
+                  "letter": "F",
+                  "text": "欠"
                 }
               ],
               "answer": "b64:Qg==",
-              "answer_text": "b64:5LuW",
-              "completed_character": "b64:5LuW",
-              "answer_mode": "letter_and_character",
-              "pictures": []
+              "answer_text": "b64:5pWZ5a6k",
+              "completed_word": "b64:5pWZ5a6k",
+              "answer_mode": "letter",
+              "pictures": [],
+              "image_partial": "images/w1_51_partial.png",
+              "image_completed": "images/w1_51_completed.png"
             },
             {
-              "number": 55,
-              "type": "部件选择写汉字",
-              "stem": "shén",
-              "pinyin": "shén",
-              "given_component": "亻",
-              "layout": "left_right",
-              "missing_position": "right",
+              "number": 52,
+              "type": "部件选择填空",
+              "stem": "guò lái",
+              "word": "过来",
+              "pinyin": [
+                "guò",
+                "lái"
+              ],
+              "incomplete_index": 0,
+              "shown_component": "辶",
+              "position": "enclosure",
+              "missing_component": "寸",
               "options": [
                 {
                   "letter": "A",
-                  "text": "十",
-                  "pinyin": "shí"
+                  "text": "几"
                 },
                 {
                   "letter": "B",
-                  "text": "寸",
-                  "pinyin": "cùn"
+                  "text": "至"
                 },
                 {
                   "letter": "C",
-                  "text": "马",
-                  "pinyin": "mǎ"
+                  "text": "寸"
+                },
+                {
+                  "letter": "D",
+                  "text": "工"
+                },
+                {
+                  "letter": "E",
+                  "text": "卖"
+                },
+                {
+                  "letter": "F",
+                  "text": "欠"
+                }
+              ],
+              "answer": "b64:Qw==",
+              "answer_text": "b64:6L+H5p2l",
+              "completed_word": "b64:6L+H5p2l",
+              "answer_mode": "letter",
+              "pictures": [],
+              "image_partial": "images/w1_52_partial.png",
+              "image_completed": "images/w1_52_completed.png"
+            },
+            {
+              "number": 53,
+              "type": "部件选择填空",
+              "stem": "huān yíng",
+              "word": "欢迎",
+              "pinyin": [
+                "huān",
+                "yíng"
+              ],
+              "incomplete_index": 0,
+              "shown_component": "又",
+              "position": "left",
+              "missing_component": "欠",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "几"
+                },
+                {
+                  "letter": "B",
+                  "text": "至"
+                },
+                {
+                  "letter": "C",
+                  "text": "寸"
+                },
+                {
+                  "letter": "D",
+                  "text": "工"
+                },
+                {
+                  "letter": "E",
+                  "text": "卖"
+                },
+                {
+                  "letter": "F",
+                  "text": "欠"
+                }
+              ],
+              "answer": "b64:Rg==",
+              "answer_text": "b64:5qyi6L+O",
+              "completed_word": "b64:5qyi6L+O",
+              "answer_mode": "letter",
+              "pictures": [],
+              "image_partial": "images/w1_53_partial.png",
+              "image_completed": "images/w1_53_completed.png"
+            },
+            {
+              "number": 54,
+              "type": "部件选择填空",
+              "stem": "jī chǎng",
+              "word": "机场",
+              "pinyin": [
+                "jī",
+                "chǎng"
+              ],
+              "incomplete_index": 0,
+              "shown_component": "木",
+              "position": "left",
+              "missing_component": "几",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "几"
+                },
+                {
+                  "letter": "B",
+                  "text": "至"
+                },
+                {
+                  "letter": "C",
+                  "text": "寸"
+                },
+                {
+                  "letter": "D",
+                  "text": "工"
+                },
+                {
+                  "letter": "E",
+                  "text": "卖"
+                },
+                {
+                  "letter": "F",
+                  "text": "欠"
                 }
               ],
               "answer": "b64:QQ==",
-              "answer_text": "b64:5LuA",
-              "completed_character": "b64:5LuA",
-              "answer_mode": "letter_and_character",
-              "pictures": []
+              "answer_text": "b64:5py65Zy6",
+              "completed_word": "b64:5py65Zy6",
+              "answer_mode": "letter",
+              "pictures": [],
+              "image_partial": "images/w1_54_partial.png",
+              "image_completed": "images/w1_54_completed.png"
+            },
+            {
+              "number": 55,
+              "type": "部件选择填空",
+              "stem": "dú shū",
+              "word": "读书",
+              "pinyin": [
+                "dú",
+                "shū"
+              ],
+              "incomplete_index": 0,
+              "shown_component": "讠",
+              "position": "left",
+              "missing_component": "卖",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "几"
+                },
+                {
+                  "letter": "B",
+                  "text": "至"
+                },
+                {
+                  "letter": "C",
+                  "text": "寸"
+                },
+                {
+                  "letter": "D",
+                  "text": "工"
+                },
+                {
+                  "letter": "E",
+                  "text": "卖"
+                },
+                {
+                  "letter": "F",
+                  "text": "欠"
+                }
+              ],
+              "answer": "b64:RQ==",
+              "answer_text": "b64:6K+75Lmm",
+              "completed_word": "b64:6K+75Lmm",
+              "answer_mode": "letter",
+              "pictures": [],
+              "image_partial": "images/w1_55_partial.png",
+              "image_completed": "images/w1_55_completed.png"
+            }
+          ],
+          "answer_mode": "letter",
+          "bank": [
+            {
+              "letter": "A",
+              "text": "几"
+            },
+            {
+              "letter": "B",
+              "text": "至"
+            },
+            {
+              "letter": "C",
+              "text": "寸"
+            },
+            {
+              "letter": "D",
+              "text": "工"
+            },
+            {
+              "letter": "E",
+              "text": "卖"
+            },
+            {
+              "letter": "F",
+              "text": "欠"
             }
           ]
         },

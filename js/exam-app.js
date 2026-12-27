@@ -358,6 +358,7 @@
       });
       if (block && block.example && bundle.item.number === block.item_range[0]) return block.example;
     }
+    if (bundle.item.type === "部件选择填空" || bundle.item.image_partial) return null;
     if (part.example && bundle.item.number === part.item_range[0]) return part.example;
     if (part.banks) {
       const bank = part.banks.find(function (b) {
@@ -741,6 +742,98 @@
     return Boolean(item.min_chars) || item.type === "写短文" || item.type === "看图写作" || item.type === "话题作文" || item.type === "应用文写作";
   }
 
+  function isComponentFill(item, part) {
+    return item.type === "部件选择填空" || Boolean(item.image_partial);
+  }
+
+  function renderComponentFill(bundle) {
+    const part = bundle.part;
+    const box = document.createElement("div");
+    box.className = "component-fill";
+    const bank = part.bank || bundle.item.options || [];
+    const bankRow = document.createElement("div");
+    bankRow.className = "component-bank";
+    bank.forEach(function (op) {
+      const span = document.createElement("span");
+      span.textContent = op.letter + " " + (op.text || "");
+      bankRow.appendChild(span);
+    });
+    box.appendChild(bankRow);
+
+    const example = part.example;
+    if (example) {
+      const row = document.createElement("div");
+      row.className = "component-fill-row";
+      const label = document.createElement("div");
+      label.className = "component-fill-label";
+      label.textContent = example.label || "例如";
+      const images = document.createElement("div");
+      images.className = "component-fill-images";
+      if (example.image_partial) {
+        const partial = document.createElement("img");
+        partial.src = imageSrc(example.image_partial);
+        partial.alt = "例题";
+        images.appendChild(partial);
+      }
+      const arrow = document.createElement("span");
+      arrow.className = "component-arrow";
+      arrow.textContent = "⇢";
+      images.appendChild(arrow);
+      if (example.image_completed) {
+        const done = document.createElement("img");
+        done.src = imageSrc(example.image_completed);
+        done.alt = "例题答案";
+        images.appendChild(done);
+      }
+      const ans = document.createElement("div");
+      ans.className = "component-answer-box";
+      ans.textContent = example.answer || "";
+      row.appendChild(label);
+      row.appendChild(images);
+      row.appendChild(ans);
+      box.appendChild(row);
+    }
+
+    (part.items || []).forEach(function (item) {
+      const row = document.createElement("div");
+      row.className = "component-fill-row" + (item.number === state.current ? " current" : "");
+      row.onclick = function () { goTo(item.number); };
+      const label = document.createElement("div");
+      label.className = "component-fill-label";
+      label.textContent = item.number + ".";
+      const images = document.createElement("div");
+      images.className = "component-fill-images";
+      if (item.image_partial) {
+        const partial = document.createElement("img");
+        partial.src = imageSrc(item.image_partial);
+        partial.alt = "第" + item.number + "题";
+        images.appendChild(partial);
+      }
+      const picks = document.createElement("div");
+      picks.className = "component-letter-picks";
+      (item.options || bank).forEach(function (op) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = op.letter;
+        btn.title = op.letter + " " + (op.text || "");
+        if (state.answers[item.number] === op.letter) btn.classList.add("selected");
+        btn.onclick = function (ev) {
+          ev.stopPropagation();
+          state.answers[item.number] = op.letter;
+          state.current = item.number;
+          persist();
+          renderAll();
+        };
+        picks.appendChild(btn);
+      });
+      row.appendChild(label);
+      row.appendChild(images);
+      row.appendChild(picks);
+      box.appendChild(row);
+    });
+    return box;
+  }
+
   function renderComponentWriting(bundle) {
     const item = bundle.item;
     const box = document.createElement("div");
@@ -921,17 +1014,21 @@
       els.question.insertAdjacentHTML("beforeend", "<details class='example-box'><summary>查看例题</summary>" + renderExample(example).replace("<div class='example-box'>", "<div>").replace(/<\/div>$/, "</div>") + "</details>");
     }
 
-    const num = document.createElement("div");
-    num.className = "q-number";
-    num.textContent = String(item.number);
-    els.question.appendChild(num);
+    if (!isComponentFill(item, part)) {
+      const num = document.createElement("div");
+      num.className = "q-number";
+      num.textContent = String(item.number);
+      els.question.appendChild(num);
+    }
 
     const showStem = section.id !== "listening" || item.stem_printed;
-    if (showStem && item.type !== "reading_mcq" && item.type !== "部件选择写汉字" && item.type !== "拼音写词语" && item.type !== "拼音写汉字" && !isOpenWriting(item) && item.type !== "选词填空" && item.type !== "选句填空" && item.type !== "段落排序" && item.type !== "picture_bank_choice" && item.type !== "response_bank_choice" && item.type !== "句子匹配") {
+    if (showStem && item.type !== "reading_mcq" && item.type !== "部件选择写汉字" && item.type !== "部件选择填空" && item.type !== "拼音写词语" && item.type !== "拼音写汉字" && !isOpenWriting(item) && item.type !== "选词填空" && item.type !== "选句填空" && item.type !== "段落排序" && item.type !== "picture_bank_choice" && item.type !== "response_bank_choice" && item.type !== "句子匹配") {
       els.question.appendChild(renderPrintedStem(item));
     }
 
-    if (item.type === "picture_choice" || item.type === "dialogue_mcq" || item.type === "passage_mcq" || item.type === "question_response_mcq" || item.type === "sentence_question_mcq") {
+    if (isComponentFill(item, part)) {
+      els.question.appendChild(renderComponentFill(bundle));
+    } else if (item.type === "picture_choice" || item.type === "dialogue_mcq" || item.type === "passage_mcq" || item.type === "question_response_mcq" || item.type === "sentence_question_mcq") {
       els.question.appendChild(renderOptions(item));
     } else if (item.type === "picture_bank_choice") {
       els.question.appendChild(renderSharedBank(bundle, true));

@@ -20,6 +20,7 @@
           item.answer = revealValue(item.answer);
           item.answer_text = revealValue(item.answer_text);
           item.completed_character = revealValue(item.completed_character);
+          item.completed_word = revealValue(item.completed_word);
           item.model_answers = revealValue(item.model_answers);
           item.model_answer = revealValue(item.model_answer);
         });
